@@ -24,3 +24,15 @@ dist-ssr
 *.sw?
 .vercel
 .env*.local
+
+# Security — Septemia R-09 / L-0001..L-0005
+.claude/settings.json
+.claude/settings.local.json
+.credentials/
+.mcp.json
+!.mcp.json.example
+.env
+.env.local
+.env.*.local
+!.env.example
+
