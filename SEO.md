@@ -53,7 +53,7 @@ The first guides address narrow tasks with a buying-adjacent intent. Each guide 
 | `/blog/forward-business-calls-when-busy` | how to forward business calls when busy | Busy-line overflow |
 | `/blog/mot-booking-call-script` | MOT booking call script | Garage enquiries |
 
-The [topic queue](content/seo/topics.json) contains 12 clusters, including narrower prompts around EICR, roofing, letting agent viewings and group bookings, and broader buying guides on call cover and AI receptionist pricing. The cluster labels describe query specificity. UK monthly search volume and competition estimates still need confirmation. [Google Keyword Planner](https://support.google.com/google-ads/answer/3022575)
+The [topic queue](content/seo/topics.json) covers narrow tasks around EICR, roofing, letting agent viewings and group bookings, and broader buying guides on call cover and AI receptionist pricing. The cluster labels describe query specificity. UK monthly search volume and competition estimates still need confirmation. [Google Keyword Planner](https://support.google.com/google-ads/answer/3022575)
 
 Review the UK Search Console page and query report over the previous 90 days. Start with relevant queries that already generate impressions and sit near page one. Improve the matching page and combine closely overlapping topics in one article. Track impressions, clicks and average position at page and query level alongside WhatsApp drafts opened and enquiries received. [Google Search Console Performance report](https://support.google.com/webmasters/answer/7576553)
 

@@ -299,6 +299,435 @@
           "note": "The site explains that callers keep the existing number and forwarded calls can be answered. Published monthly service is £399 and setup is £450. Annual service is £2,500 with setup included. Integrations depend on the agreed configuration."
         }
       ]
+    },
+    {
+      "slug": "mot-retest-booking-call-checklist",
+      "title": "An MOT retest enquiry checklist for garages",
+      "query": "MOT retest booking call checklist",
+      "relatedQueries": [
+        "failed MOT retest call script",
+        "what details to take for an MOT retest"
+      ],
+      "cluster": "long-tail",
+      "intent": "A garage receptionist needs to pass a retest request to a service adviser.",
+      "category": "Call Handling Guides",
+      "angle": "Use a call where a vehicle was repaired elsewhere. Ask for registration, previous test date and centre, repair status and callback. Have a service adviser check what can be booked. Give no retest deadlines, fee, eligibility or vehicle safety advice.",
+      "sources": [
+        {
+          "label": "GOV.UK guide to retesting after an MOT repair",
+          "url": "https://www.gov.uk/getting-an-mot/retests",
+          "note": "GOV.UK distinguishes vehicles left at a test centre for repair from vehicles taken away. The previous test and repair circumstances matter when the adviser reviews a retest request."
+        }
+      ],
+      "industry": "garages"
+    },
+    {
+      "slug": "salon-appointment-cancellation-phone-script",
+      "title": "A salon phone script for cancellations and rebooking",
+      "query": "salon appointment cancellation phone script",
+      "relatedQueries": [
+        "salon rescheduling phone script",
+        "salon reception cancelling an appointment"
+      ],
+      "cluster": "long-tail",
+      "intent": "A salon team needs to handle changes to an existing appointment during busy periods.",
+      "category": "Call Handling Guides",
+      "angle": "Give scripts for finding the appointment, distinguishing cancellation from a request to move, recording alternative time windows and confirming the diary update. Do not give cancellation fees, policy advice or promises on availability.",
+      "sources": [
+        {
+          "label": "Square UK appointment cancellation and rescheduling features",
+          "url": "https://squareup.com/gb/en/appointments/features/cancellation-policy",
+          "note": "Square UK describes configurable cancellation and rescheduling windows in its booking product. The timing rules belong to the individual booking setup."
+        }
+      ],
+      "industry": "beauty-salons"
+    },
+    {
+      "slug": "ev-chargepoint-quote-call-checklist",
+      "title": "An EV chargepoint quote enquiry checklist for electricians",
+      "query": "EV chargepoint quote call checklist",
+      "relatedQueries": [
+        "EV charger installer reception phone script",
+        "home chargepoint enquiry checklist"
+      ],
+      "cluster": "long-tail",
+      "intent": "An electrical installer needs enough initial information to call back about a home chargepoint survey.",
+      "category": "Call Handling Guides",
+      "angle": "Give a no-price script for postcode, broad parking situation, vehicle, property type and survey availability. Have an installer verify feasibility. Give no electrical installation, funding, permission, pricing or safety advice.",
+      "sources": [
+        {
+          "label": "Energy Saving Trust guide to charging electric vehicles",
+          "url": "https://energysavingtrust.org.uk/advice/charging-electric-vehicles/",
+          "note": "Energy Saving Trust distinguishes home and public charging, and explains driveway or garage parking as part of home chargepoint context."
+        }
+      ],
+      "industry": "electricians"
+    },
+    {
+      "slug": "restaurant-waitlist-callback-script",
+      "title": "A phone script for adding callers to a restaurant waitlist",
+      "query": "restaurant waitlist callback script",
+      "relatedQueries": [
+        "restaurant cancellation waitlist phone script",
+        "restaurant waitlist party size and callback"
+      ],
+      "cluster": "long-tail",
+      "intent": "A restaurant team needs to log flexible callers and contact them if a table frees up.",
+      "category": "Call Handling Guides",
+      "angle": "Use a requested slot that is already full. Capture party size, workable time window and callback details, then show who checks the waitlist and who confirms an available table. Make no estimated wait or availability promises.",
+      "sources": [
+        {
+          "label": "OpenTable UK restaurant waitlist features",
+          "url": "https://www.opentable.co.uk/restaurant-solutions/products/features/opentable-waitlist/",
+          "note": "OpenTable describes a dedicated restaurant waitlist with party information and notifications, separate from seating the party."
+        }
+      ],
+      "industry": "restaurants"
+    },
+    {
+      "slug": "letting-agent-rental-valuation-enquiry-script",
+      "title": "A rental valuation enquiry script for letting agents",
+      "query": "rental valuation enquiry phone script",
+      "relatedQueries": [
+        "landlord valuation call script",
+        "lettings valuation appointment intake"
+      ],
+      "cluster": "long-tail",
+      "intent": "A letting agent needs to capture a landlord valuation enquiry for the branch valuer.",
+      "category": "Call Handling Guides",
+      "angle": "Distinguish a landlord valuation request from a prospective tenant viewing. Gather postcode, property type and callback windows and pass them to the valuer. Keep the valuation request separate from an agreed visit and quote no rental figures or fees.",
+      "sources": [
+        {
+          "label": "Foxtons property valuation enquiry form",
+          "url": "https://www.foxtons.co.uk/valuations",
+          "note": "Foxtons starts its own valuation enquiry with the property postcode or address, before asking about the requested valuation."
+        }
+      ],
+      "industry": "estate-agents"
+    },
+    {
+      "slug": "missed-call-callback-list-for-trades",
+      "title": "How to organise a missed-call callback list for trades",
+      "query": "missed call callback list for trades",
+      "relatedQueries": [
+        "trade callback handover checklist",
+        "missed call follow up log for trade teams"
+      ],
+      "cluster": "long-tail",
+      "intent": "A small trades business wants a daytime callback queue with a clear owner.",
+      "category": "Call Handling Guides",
+      "angle": "Use an example row with call time, short reason, callback contact, owner, promised window and open or complete status. Show how a second colleague checks overdue callbacks. Keep it about managing the daytime queue rather than writing an after-hours greeting or setting up call forwarding.",
+      "sources": [
+        {
+          "label": "ICO data minimisation guidance",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO guidance says personal data should be adequate, relevant and limited to what is necessary for the purpose. Avoid claims about legal compliance or a required retention period."
+        }
+      ]
+    },
+    {
+      "slug": "dental-appointment-change-phone-script",
+      "title": "A dental reception script for changing or cancelling appointments",
+      "query": "dental appointment change phone script",
+      "relatedQueries": [
+        "reschedule dental appointment reception script",
+        "dental cancellation call handling checklist"
+      ],
+      "cluster": "long-tail",
+      "intent": "A dental reception team needs an administrative script for a change to an existing appointment.",
+      "category": "Call Handling Guides",
+      "angle": "Use a request to move an existing visit rather than a new booking or symptom enquiry. Ask for the minimum approved administrative identifiers, desired change and callback. Leave diary changes to authorised staff and use the practice's existing process for other requests. No clinical, eligibility or fee guidance.",
+      "sources": [
+        {
+          "label": "Croydon Health Services NHS Trust dentistry appointment contact details",
+          "url": "https://www.croydonhealthservices.nhs.uk/a-to-z-of-services/service/dentistry-and-maxillofacial-74/",
+          "note": "This local NHS service directs changes and cancellations to its team by phone or email. Use it as a local administrative example rather than a universal NHS rule."
+        }
+      ],
+      "industry": "dental-practices"
+    },
+    {
+      "slug": "garage-extra-work-approval-callback-script",
+      "title": "A garage callback script for additional work approval",
+      "query": "garage additional work approval callback script",
+      "relatedQueries": [
+        "garage service adviser extra work callback",
+        "car repair authorisation phone checklist"
+      ],
+      "cluster": "long-tail",
+      "intent": "An independent garage wants a clear phone handover when a job needs approval for additional work.",
+      "category": "Call Handling Guides",
+      "angle": "Use a service adviser preparing an update after a change in scope. Ensure the caller can identify the work order, record need for an adviser callback and state who confirms scope, price and approval. Show pending and approved example labels. Give no diagnosis, repair instructions, consumer legal advice or fee claims.",
+      "sources": [
+        {
+          "label": "The Motor Ombudsman customer guidance on additional work",
+          "url": "https://www.themotorombudsman.org/knowledge/garage-say-they-need-to-do-more-work-than-was-agreed/",
+          "note": "The Motor Ombudsman explains that additional work can arise after diagnosis. Keep the appointment team's operational handover distinct from the customer agreeing to the additional work."
+        }
+      ],
+      "industry": "garages"
+    },
+    {
+      "slug": "business-phone-hunt-group-handover-checklist",
+      "title": "A business phone hunt group handover checklist",
+      "query": "business phone hunt group handover checklist",
+      "relatedQueries": [
+        "shared business phone ring group checklist",
+        "office hunt group call coverage"
+      ],
+      "cluster": "long-tail",
+      "intent": "A business arranging several staff phones to cover one number needs to set handover responsibilities.",
+      "category": "Call Handling Guides",
+      "angle": "Compare an example with the front desk and a backup team. List the main line, staff order, no-answer owner, lunchtime test and person who confirms routing with the provider. Keep the guide about multi-person cover rather than a single busy-line forward. Avoid setup codes, time limits or availability assumptions.",
+      "sources": [
+        {
+          "label": "BT Business guide to Cloud Voice Hunt Groups",
+          "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/hunt-groups-for-bt-cloud-voice-and-how-to-use-them/",
+          "note": "BT Business documents a hunt group as one way to share calls from a single business number among staff phones. Features depend on the provider and product."
+        }
+      ]
+    },
+    {
+      "slug": "letting-agent-maintenance-report-phone-checklist",
+      "title": "A letting agent phone checklist for routine maintenance reports",
+      "query": "letting agent maintenance report phone checklist",
+      "relatedQueries": [
+        "tenant maintenance call intake script",
+        "letting agent repairs handover by phone"
+      ],
+      "cluster": "long-tail",
+      "intent": "A property manager needs a repeatable way to receive routine maintenance calls from existing tenants.",
+      "category": "Call Handling Guides",
+      "angle": "Use an example of a still-usable stiff cupboard door. Capture property reference, an observation, a callback and convenient access windows, then show how the property team records the issue and follows up. Keep urgent concerns to the agency-approved route and give no repair, access rights or legal advice.",
+      "sources": [
+        {
+          "label": "GOV.UK guide for tenants on reporting repairs in England",
+          "url": "https://www.gov.uk/government/publications/how-to-rent-a-safe-home/how-to-rent-a-safe-home",
+          "note": "This England-specific tenant guide suggests reporting repairs to the landlord or property agent and putting concerns in writing. Use only as context for an administrative report and follow-up acknowledgment."
+        }
+      ],
+      "industry": "estate-agents"
+    },
+    {
+      "slug": "trade-voicemail-callback-message-script",
+      "title": "A voicemail message script for returning trade enquiries",
+      "query": "trade voicemail callback message script",
+      "relatedQueries": [
+        "what to say when a customer misses your callback",
+        "plumber callback voicemail example"
+      ],
+      "cluster": "long-tail",
+      "intent": "A tradesperson returning an earlier call needs a short message if the caller cannot answer.",
+      "category": "Call Handling Guides",
+      "angle": "Write a return-call voicemail with business name, callback number or expected second attempt and a simple action the caller can take. Use a neutral message without the customer address, job details or an invented promise. Leave outbound marketing, staff rota and voicemail setup out.",
+      "sources": [
+        {
+          "label": "BT Business guide to Cloud Voice voicemail",
+          "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/use-voicemail/using-voicemail-on-bt-cloud-voice/",
+          "note": "BT Business documents voicemail as a route when incoming calls are unavailable or unanswered on its phone system. The example script is for an unanswered return call and contains no private job details."
+        }
+      ]
+    },
+    {
+      "slug": "vet-new-client-registration-phone-checklist",
+      "title": "A phone checklist for new vet client registration enquiries",
+      "query": "vet new client registration phone checklist",
+      "relatedQueries": [
+        "veterinary reception registration enquiry script",
+        "vet practice branch registration callback"
+      ],
+      "cluster": "long-tail",
+      "intent": "A veterinary practice needs to route a request from an owner who is not yet registered.",
+      "category": "Call Handling Guides",
+      "angle": "Use an owner choosing between branches. Take intended practice, pet type, name and a callback as locally required. Have staff confirm the registration route and availability before marking the enquiry complete. Leave pet symptoms, history, treatment, emergencies, records transfers, payment and medication outside the guide.",
+      "sources": [
+        {
+          "label": "Medivet new client registration guide",
+          "url": "https://www.medivetgroup.com/client-registration/",
+          "note": "Medivet starts new client registration by choosing a local practice and using that practice page. Use it as one example of branch-specific administration."
+        }
+      ],
+      "industry": "vets"
+    },
+    {
+      "slug": "gym-day-pass-enquiry-phone-script",
+      "title": "A gym reception script for day pass enquiries",
+      "query": "gym day pass enquiry phone script",
+      "relatedQueries": [
+        "gym visitor pass phone checklist",
+        "gym reception day pass callback"
+      ],
+      "cluster": "long-tail",
+      "intent": "A gym team wants to handle questions from visitors planning a one-off session.",
+      "category": "Call Handling Guides",
+      "angle": "Capture the intended club, preferred visit date, callback and any facility they wish staff to check. Confirm the local pass process before promising admission. Distinguish a day pass enquiry from a membership tour and do not quote prices or make activity or eligibility recommendations.",
+      "sources": [
+        {
+          "label": "The Gym Group UK day pass information",
+          "url": "https://www.thegymgroup.com/gym-memberships/day-passes/",
+          "note": "The Gym Group describes day passes for a chosen gym and date. The provider's product illustrates why a reception team should ask which location and visit date the caller has in mind."
+        }
+      ]
+    },
+    {
+      "slug": "tool-hire-availability-enquiry-call-checklist",
+      "title": "A tool hire availability enquiry checklist",
+      "query": "tool hire availability enquiry call checklist",
+      "relatedQueries": [
+        "tool hire phone quote checklist",
+        "equipment hire collection enquiry script"
+      ],
+      "cluster": "long-tail",
+      "intent": "A hire desk needs to capture availability requests while staff check equipment and dates.",
+      "category": "Call Handling Guides",
+      "angle": "Give a script for equipment name as provided by the caller, hire dates, branch or delivery area and callback. Keep quote, stock hold and confirmed hire separate and hand equipment selection to the desk. No equipment operation, ID handling, pricing or suitability advice.",
+      "sources": [
+        {
+          "label": "HSS ProService marketplace quote workflow",
+          "url": "https://www.hssproservice.com/features/quotes",
+          "note": "This hire marketplace allows a quote request before ordering, with some enquiries routed to an operations team that checks details with sellers."
+        }
+      ]
+    },
+    {
+      "slug": "window-cleaning-quote-phone-script",
+      "title": "A window cleaning quote phone script",
+      "query": "window cleaning quote phone script",
+      "relatedQueries": [
+        "window cleaning quote call checklist",
+        "domestic window cleaning enquiry intake"
+      ],
+      "cluster": "long-tail",
+      "intent": "A domestic window cleaning service needs the basic scope of a new quote enquiry.",
+      "category": "Call Handling Guides",
+      "angle": "Contrast a first clean with an ongoing round. Ask for postcode, property type, approximate window count, one-off or recurring request and callback. Have the team decide what to inspect or quote. Do not request photographs with identifying information, give work-at-height advice or quote prices.",
+      "sources": [
+        {
+          "label": "Clear Glass domestic window cleaning quote form",
+          "url": "https://clearglass-windowcleaning.co.uk/contact/",
+          "note": "This Northamptonshire provider asks for postcode, property type and approximate windows and doors in its quote enquiry. Use the fields as a real intake example rather than a standard for all cleaners."
+        }
+      ]
+    },
+    {
+      "slug": "parcel-collection-enquiry-phone-checklist",
+      "title": "A parcel collection enquiry checklist for a courier desk",
+      "query": "parcel collection enquiry phone checklist",
+      "relatedQueries": [
+        "courier pickup booking script",
+        "parcel collection request call guide"
+      ],
+      "cluster": "long-tail",
+      "intent": "A local courier desk needs the details to assess a collection request before quoting or confirming.",
+      "category": "Call Handling Guides",
+      "angle": "Use a small shop requesting a business-address pickup. Record pickup postcode, proposed date, parcel count, contact and whether a booking reference already exists. Route suitability or delivery promises to dispatch and avoid pricing, restricted-goods or safe-place advice.",
+      "sources": [
+        {
+          "label": "Royal Mail Parcel Collect booking process",
+          "url": "https://www.royalmail.com/collection",
+          "note": "Royal Mail gives customers a separate process to arrange a parcel collection from an address. Use this as one real example of booking the pickup separately from postage."
+        }
+      ]
+    },
+    {
+      "slug": "home-removals-survey-booking-phone-script",
+      "title": "A phone script for booking a home removals survey",
+      "query": "removals survey booking phone script",
+      "relatedQueries": [
+        "removals pre move survey call",
+        "removals company survey booking intake"
+      ],
+      "cluster": "long-tail",
+      "intent": "A removals company needs to take an enquiry and arrange a survey before quoting.",
+      "category": "Call Handling Guides",
+      "angle": "Capture origin and destination postcode, approximate move date and suitable survey times. Explain that staff will confirm a remote or in-person survey separately and that a survey request is not a quote or confirmed moving date.",
+      "sources": [
+        {
+          "label": "Bournes virtual removals survey booking",
+          "url": "https://www.bournesmoves.com/en/book-a-video-survey",
+          "note": "Bournes offers a scheduled virtual pre-move survey in which a consultant guides a walkthrough before the company prepares a quote."
+        }
+      ]
+    },
+    {
+      "slug": "self-storage-unit-size-enquiry-checklist",
+      "title": "A self-storage phone checklist for unit size enquiries",
+      "query": "self storage unit size phone enquiry checklist",
+      "relatedQueries": [
+        "storage reception unit size enquiry script",
+        "self storage branch availability callback"
+      ],
+      "cluster": "long-tail",
+      "intent": "A storage branch needs to understand a caller's space request before proposing an available unit.",
+      "category": "Call Handling Guides",
+      "angle": "Ask about approximate volume or object types, preferred location, move-in date, expected duration and access needs. Describe how staff check these details and call back. Give no unit size calculation, price, guarantee or restricted-goods advice.",
+      "sources": [
+        {
+          "label": "Access Self Storage UK information on storage size and duration",
+          "url": "https://www.accessstorage.com/self-storage/self-storage-prices",
+          "note": "Access Self Storage notes selected size and duration among factors for a storage enquiry. The branch should verify available units and any specific access requirements."
+        }
+      ]
+    },
+    {
+      "slug": "hotel-accessibility-enquiry-phone-script",
+      "title": "A hotel reception script for accessibility enquiries",
+      "query": "hotel accessibility enquiry phone script",
+      "relatedQueries": [
+        "hotel accessible room enquiry callback",
+        "hotel reception accessibility request checklist"
+      ],
+      "cluster": "long-tail",
+      "intent": "A hotel receptionist needs to record specific facility requests for staff to check before a booking.",
+      "category": "Call Handling Guides",
+      "angle": "Record the hotel, dates, callback and requested access features in the caller's own words. Show how staff check the exact facilities and availability before confirming. Do not request medical details, give legal guidance or promise any feature.",
+      "sources": [
+        {
+          "label": "Premier Inn guidance on checking accessible facilities",
+          "url": "https://www.premierinn.com/gb/en/terms/disabled-access.html",
+          "note": "Premier Inn explains exact facilities can vary by hotel and recommends checking with the property about specific facility availability. This is a property-level enquiry example."
+        }
+      ]
+    },
+    {
+      "slug": "print-shop-quote-phone-checklist",
+      "title": "A print shop phone checklist for quoting custom jobs",
+      "query": "print shop quotation phone checklist",
+      "relatedQueries": [
+        "custom print quote call form",
+        "print job quote request intake script"
+      ],
+      "cluster": "long-tail",
+      "intent": "A print shop needs a clear handover from phone reception to production when a custom quote is requested.",
+      "category": "Call Handling Guides",
+      "angle": "Use an example of short-run event flyers. Ask for size, stock, finish, quantity, artwork readiness and requested deadline, then show what the production team checks. Distinguish a deadline requested by the customer from a confirmed turnaround and do not quote charges.",
+      "sources": [
+        {
+          "label": "Print Zoo custom print quotation form",
+          "url": "https://www.printzoo.uk/pages/custom-print-quote",
+          "note": "This UK printer asks for size, material, finish, quantity and deadline before quoting. Use these request fields as an example of checking the production specification."
+        }
+      ]
+    },
+    {
+      "slug": "office-cleaning-site-survey-enquiry-script",
+      "title": "An office cleaning phone script for arranging a site survey",
+      "query": "office cleaning site survey enquiry script",
+      "relatedQueries": [
+        "commercial cleaning site visit phone checklist",
+        "office cleaning quote survey enquiry"
+      ],
+      "cluster": "long-tail",
+      "intent": "A commercial cleaning provider needs to book a walk-through enquiry with the right site contact.",
+      "category": "Call Handling Guides",
+      "angle": "Take office address, approximate floor area, requested cleaning frequency, site contact and suitable survey windows. Mark the survey and the quote as separate stages. Do not request access codes or offer chemicals, staff schedules, fees or turnaround advice.",
+      "sources": [
+        {
+          "label": "Irwell Commercial Cleaning office quote process",
+          "url": "https://irwellcommercialcleaning.co.uk/quote/",
+          "note": "This commercial provider asks about site address, floor area, frequency and access times and describes its site visit as part of preparing a written quote."
+        }
+      ]
     }
   ]
 }
