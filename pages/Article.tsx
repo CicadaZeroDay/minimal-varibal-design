@@ -6,6 +6,17 @@ import Breadcrumb from '../components/blog/Breadcrumb';
 import { getArticleBySlug, getRelatedArticles } from '../lib/articles';
 import { Article as ArticleType } from '../content/articles/types';
 import { ArrowRight, Loader2 } from 'lucide-react';
+import { domain, industries, industryPath } from '../src/industries';
+
+function currentArticleBody(content: string) {
+  return content.replace(/<p\b[^>]*>([\s\S]*?)<\/p>/gi, (paragraph, html: string) => {
+    const text = html.replace(/<[^>]*>/g, '').trim();
+    const oldDemo = /enter your phone number above/i.test(text);
+    const oldOffer = /^(?:No Missed Calls (?:offers|works)|3\. Try an AI receptionist)/i.test(text)
+      && /40%/i.test(text) && /full refund/i.test(text);
+    return oldDemo || oldOffer ? '' : paragraph;
+  });
+}
 
 const Article: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -24,6 +35,7 @@ const Article: React.FC = () => {
       }
 
       setIsLoading(true);
+      setNotFound(false);
       try {
         const articleData = await getArticleBySlug(slug);
         if (!articleData) {
@@ -59,14 +71,19 @@ const Article: React.FC = () => {
       const ogTitle = document.querySelector('meta[property="og:title"]');
       const ogDescription = document.querySelector('meta[property="og:description"]');
       const ogImage = document.querySelector('meta[property="og:image"]');
-      const ogUrl = document.querySelector('meta[property="og:url"]');
+      let ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
 
       if (ogTitle) ogTitle.setAttribute('content', `${article.title} | No Missed Calls`);
       if (ogDescription) ogDescription.setAttribute('content', article.description);
       if (ogImage && article.featuredImage) {
         ogImage.setAttribute('content', `https://nomissedcalls.uk${article.featuredImage}`);
       }
-      if (ogUrl) ogUrl.setAttribute('content', `https://nomissedcalls.uk/blog/${article.slug}`);
+      if (!ogUrl) {
+        ogUrl = document.createElement('meta');
+        ogUrl.setAttribute('property', 'og:url');
+        document.head.append(ogUrl);
+      }
+      ogUrl.content = `${domain}/blog/${article.slug}`;
 
       // Update Twitter tags
       const twitterTitle = document.querySelector('meta[name="twitter:title"]');
@@ -80,10 +97,13 @@ const Article: React.FC = () => {
       }
 
       // Update canonical URL
-      let canonical = document.querySelector('link[rel="canonical"]');
-      if (canonical) {
-        canonical.setAttribute('href', `https://nomissedcalls.uk/blog/${article.slug}`);
+      let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+      if (!canonical) {
+        canonical = document.createElement('link');
+        canonical.rel = 'canonical';
+        document.head.append(canonical);
       }
+      canonical.href = `${domain}/blog/${article.slug}`;
     }
   }, [article]);
 
@@ -102,6 +122,8 @@ const Article: React.FC = () => {
   if (!article) {
     return <Navigate to="/blog" replace />;
   }
+
+  const industry = industries.find((item) => item.articleSlug === article.slug);
 
   // JSON-LD structured data for article
   const jsonLd = {
@@ -192,7 +214,7 @@ const Article: React.FC = () => {
             <div className="article-content mb-16 text-[#E4E4E7] leading-relaxed">
               <div
                 className="space-y-6"
-                dangerouslySetInnerHTML={{ __html: article.content }}
+                dangerouslySetInnerHTML={{ __html: currentArticleBody(article.content) }}
                 style={{
                   fontSize: '18px',
                   lineHeight: '1.75'
@@ -218,18 +240,21 @@ const Article: React.FC = () => {
             <div className="glow-card-animated rounded-2xl p-8 mb-16">
               <div className="relative z-10 text-center">
                 <h3 className="text-2xl font-bold mb-4">
-                  Ready to Stop Missing Calls?
+                  Set up AI call answering for your business
                 </h3>
                 <p className="text-[#A1A1AA] mb-6">
-                  Get a free demo call from Sophie, our AI receptionist. See how she handles bookings in 30 seconds.
+                  Tell us when calls go unanswered. We’ll help you work out what to capture and who should follow up.
                 </p>
-                <Link
-                  to="/"
+                <a
+                  href="/#setup"
                   className="inline-flex items-center gap-2 px-8 py-4 bg-[#0066FF] text-white rounded-xl font-bold text-lg hover:bg-[#0052CC] transition-all glow-border"
                 >
-                  Get Demo Call
+                  Request a setup
                   <ArrowRight className="w-5 h-5" />
-                </Link>
+                </a>
+                <a className="nmc-quiet-link mx-auto mt-4 flex w-fit" href={industry ? industryPath(industry.slug) : '/industries'}>
+                  {industry ? industry.heading : 'Explore the industry guides'}
+                </a>
               </div>
             </div>
 

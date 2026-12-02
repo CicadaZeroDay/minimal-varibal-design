@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/drive/12jdlNuEJtQHH1ZBKhV6_ue
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+Set `VITE_WHATSAPP_NUMBER` to the digits of the WhatsApp enquiry number in international format, without a plus sign. The setup form opens a pre-filled WhatsApp message for the visitor to send. If the number is absent or invalid, visitors can contact sales by email.

@@ -58,6 +58,13 @@ const Blog: React.FC = () => {
     if (metaDescription) {
       metaDescription.setAttribute('content', 'Expert insights on AI receptionists, missed calls recovery, and growing your UK business.');
     }
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.append(canonical);
+    }
+    canonical.href = 'https://nomissedcalls.uk/blog';
   }, []);
 
   // Filter articles by category
@@ -86,6 +93,7 @@ const Blog: React.FC = () => {
               <p className="text-xl text-[#A1A1AA] max-w-2xl mx-auto leading-relaxed">
                 Expert insights on AI receptionists, recovering missed calls, and growing your UK business.
               </p>
+              <a className="nmc-quiet-link" href="/industries">Browse industry guides</a>
             </div>
 
             {/* Breadcrumbs */}

@@ -1,149 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>No Missed Calls | AI Receptionist for UK Businesses</title>
-
-    <!-- Primary Meta Tags -->
-    <meta name="description" content="24/7 AI receptionist that speaks like a native, books appointments, and never puts customers on hold. Demo call in 30 seconds.">
-    <meta name="keywords" content="AI receptionist, virtual receptionist UK, automated booking, missed calls solution, 24/7 answering service, AI phone answering">
-    <meta name="author" content="No Missed Calls">
-    <meta name="robots" content="index, follow">
-
-    <!-- Open Graph / Facebook -->
+    <!-- page-metadata -->
+    <title>AI Receptionist &amp; Phone Answering for UK Businesses | No Missed Calls</title>
+    <meta name="description" content="Answer calls when your team is busy or closed. No Missed Calls takes enquiries, captures booking requests and sends call details to your UK business.">
+    <link rel="canonical" href="https://nomissedcalls.uk/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nomissedcalls.uk/">
-    <meta property="og:title" content="No Missed Calls | AI Receptionist for UK Businesses">
-    <meta property="og:description" content="24/7 AI receptionist for UK businesses. Native British voice, instant answering, automatic bookings. Every missed call costs you £47.">
+    <meta property="og:title" content="AI Receptionist &amp; Phone Answering for UK Businesses | No Missed Calls">
+    <meta property="og:description" content="Answer calls when your team is busy or closed. No Missed Calls takes enquiries, captures booking requests and sends call details to your UK business.">
+    <meta name="twitter:title" content="AI Receptionist &amp; Phone Answering for UK Businesses | No Missed Calls">
+    <meta name="twitter:description" content="Answer calls when your team is busy or closed. No Missed Calls takes enquiries, captures booking requests and sends call details to your UK business.">
+    <!-- /page-metadata -->
     <meta property="og:image" content="https://nomissedcalls.uk/og-image.webp">
     <meta property="og:site_name" content="No Missed Calls">
     <meta property="og:locale" content="en_GB">
-
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://nomissedcalls.uk/">
-    <meta name="twitter:title" content="No Missed Calls | AI Receptionist for UK Businesses">
-    <meta name="twitter:description" content="24/7 AI receptionist for UK businesses. Native British voice, instant answering, automatic bookings.">
     <meta name="twitter:image" content="https://nomissedcalls.uk/og-image.webp">
-
-    <!-- Technical SEO -->
-    <link rel="canonical" href="https://nomissedcalls.uk/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <meta name="theme-color" content="#0A0A0B">
-
-    <!-- Critical CSS for faster first paint -->
-    <style>
-      body{background:#0A0A0B;color:#fff;font-family:Inter,system-ui,sans-serif;margin:0;-webkit-font-smoothing:antialiased}
-      .hero-gradient{background:radial-gradient(ellipse at top,#111113 0%,#0A0A0B 70%)}
-      nav{position:fixed;top:0;left:0;right:0;z-index:50}
-      h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:800;line-height:1.1}
-      .text-shimmer{background:linear-gradient(90deg,#0066FF,#8B5CF6,#0066FF);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent}
-    </style>
-
-    <!-- Preconnect to third-party origins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://qzlmknwmmfbzjqwzurzz.supabase.co">
-    <link rel="dns-prefetch" href="https://flagcdn.com">
-    <link rel="dns-prefetch" href="https://va.vercel-scripts.com">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
-
-    <!-- JSON-LD Structured Data -->
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+      <style>
+        #root .nmc-enquiry-form { display: none; }
+        #root .nmc-enquiry-noscript { display: block; }
+      </style>
+    </noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "No Missed Calls",
-      "url": "https://nomissedcalls.uk",
-      "logo": "https://nomissedcalls.uk/logo.png",
-      "description": "AI receptionist for UK businesses - 24/7 phone answering with native British voice",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "GB"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "availableLanguage": "English"
-      }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "No Missed Calls",
-      "url": "https://nomissedcalls.uk"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "How much does No Missed Calls cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Monthly: £399/month + £450 one-time setup. Annual: £2,500/year with FREE setup (save £2,288). No long contracts. Cancel anytime."
+          "@type": "Organization",
+          "@id": "https://nomissedcalls.uk/#organization",
+          "name": "No Missed Calls",
+          "url": "https://nomissedcalls.uk/",
+          "logo": "https://nomissedcalls.uk/apple-touch-icon.png",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "email": "sales@nomissedcalls.uk",
+            "telephone": "+44 7476 947803",
+            "areaServed": "GB",
+            "availableLanguage": "English"
           }
         },
         {
-          "@type": "Question",
-          "name": "Does it really sound human?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our AI uses native British voices with natural speech patterns. 94% of callers don't realise they're talking to AI."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if I'm not happy?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "40% booking increase in 30 days or full refund. No questions asked. We only win if you win."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long to get started?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "48 hours from signup to live. We do all the setup. You just forward your calls."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What types of businesses do you work with?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hair salons, beauty shops, restaurants, dental practices, auto repair, trades, and any service business that takes bookings by phone."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can the AI handle complex questions?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sophie handles bookings, FAQs, business hours, and common queries. For complex issues, she takes a message and you get an instant notification."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What about my existing phone number?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You keep it. Just set up call forwarding when you're busy or closed. Easy to toggle on/off."
-          }
+          "@type": "WebSite",
+          "@id": "https://nomissedcalls.uk/#website",
+          "name": "No Missed Calls",
+          "url": "https://nomissedcalls.uk/",
+          "inLanguage": "en-GB",
+          "publisher": { "@id": "https://nomissedcalls.uk/#organization" }
         }
       ]
     }
     </script>
-
   </head>
   <body class="text-white selection:bg-cb-primary selection:text-white">
     <div id="root"></div>
