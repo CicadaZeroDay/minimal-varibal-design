@@ -1,8 +1,6 @@
 name: Write SEO drafts with DeepSeek
 
 on:
-  schedule:
-    - cron: "17 9 * * 1,4"
   workflow_dispatch:
     inputs:
       slug:

@@ -39,7 +39,7 @@ function validateSource(source, index, slug) {
   };
 }
 
-async function loadQueue() {
+export async function loadQueue() {
   const { topics } = JSON.parse(await readFile(join(root, 'content/seo/topics.json'), 'utf8'));
   if (!Array.isArray(topics) || !topics.length) throw new Error('The SEO topic queue is empty or invalid.');
   const slugs = new Set();
@@ -98,7 +98,7 @@ function assertFields(value, names, field) {
   }
 }
 
-function validateDraft(input) {
+export function validateDraft(input) {
   assertFields(input, ['description', 'sections'], 'DeepSeek response');
   const description = plainText(input.description, 'Description', 70, 165);
   if (!Array.isArray(input.sections) || input.sections.length < 3 || input.sections.length > 7) {
@@ -132,9 +132,7 @@ function validateDraft(input) {
   return { description, sections };
 }
 
-async function generate(topic, apiKey) {
-  const { slug, query, title, intent, category, industry, angle, sources } = topic;
-  const brief = { query, title, intent, category, industry, angle, sourceNotes: sources.map(({ note }) => note) };
+export async function requestDeepSeek(system, input, apiKey, maxTokens = 2800) {
   const response = await fetch(endpoint, {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
@@ -143,10 +141,10 @@ async function generate(topic, apiKey) {
       thinking: { type: 'disabled' },
       temperature: 0.4,
       response_format: { type: 'json_object' },
-      max_tokens: 2800,
+      max_tokens: maxTokens,
       messages: [
-        { role: 'system', content: editorialPrompt },
-        { role: 'user', content: JSON.stringify(brief) },
+        { role: 'system', content: system },
+        { role: 'user', content: JSON.stringify(input) },
       ],
     }),
     redirect: 'error',
@@ -158,12 +156,17 @@ async function generate(topic, apiKey) {
   if (reply?.finish_reason !== 'stop' || typeof content !== 'string' || !content.trim() || content.length > 32_000) {
     throw new Error('DeepSeek did not return a complete draft.');
   }
-  let generated;
   try {
-    generated = JSON.parse(content);
+    return JSON.parse(content);
   } catch {
     throw new Error('DeepSeek did not return valid JSON.');
   }
+}
+
+export async function generate(topic, apiKey) {
+  const { slug, query, title, intent, category, industry, angle, sources } = topic;
+  const brief = { query, title, intent, category, industry, angle, sourceNotes: sources.map(({ note }) => note) };
+  const generated = await requestDeepSeek(editorialPrompt, brief, apiKey);
   return {
     slug,
     title,
@@ -215,7 +218,9 @@ async function main() {
   console.log(written ? `Saved ${topic.slug}.json for editorial review.` : `${topic.slug}.json was already created.`);
 }
 
-main().catch((error) => {
-  console.error(`SEO draft generation failed: ${error.message}`);
-  process.exitCode = 1;
-});
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(`SEO draft generation failed: ${error.message}`);
+    process.exitCode = 1;
+  });
+}
