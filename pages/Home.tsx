@@ -1,9 +1,10 @@
-import { ArrowDown, ArrowUpRight, CalendarCheck, Check, ClipboardList, PhoneCall } from 'lucide-react';
+import { ArrowUpRight, CalendarCheck, ClipboardList, PhoneCall, Play } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SetupEnquiry from '../components/SetupEnquiry';
 import IndustryLinks from '../components/IndustryLinks';
 import ContributionCalculator from '../components/ContributionCalculator';
+import CallFlow from '../components/CallFlow';
 
 const setupSteps = [
   { icon: PhoneCall, heading: 'Choose when we pick up', copy: 'Keep the business number your customers already know. Divert calls when you are busy, closed or unable to answer. Your team can continue picking up as usual.' },
@@ -29,7 +30,7 @@ export default function Home() {
               <p className="nmc-kicker">AI receptionist for UK businesses</p>
               <h1>Give every caller<br className="nmc-desktop-break" /> a chance to <em>book.</em></h1>
               <p className="nmc-intro">When you’re with a customer, on a job or closed for the day, No Missed Calls answers your business phone, collects the details and gives your team a clear next step.</p>
-              <a className="nmc-quiet-link" href="#how-it-works">See how it works <ArrowDown aria-hidden="true" size={17} /></a>
+              <a className="nmc-quiet-link" href="#how-it-works"><Play aria-hidden="true" size={16} /> Watch the call flow</a>
             </div>
             <SetupEnquiry source="/" />
           </div>
@@ -37,9 +38,10 @@ export default function Home() {
 
         <section className="nmc-section nmc-shell" id="how-it-works">
           <div className="nmc-section-heading">
-            <h2>How it works</h2>
-            <p>Decide when the receptionist answers, what it asks and who on your team gets each enquiry.</p>
+            <h2>While you work, the next call moves forward.</h2>
+            <p>See what the AI receptionist asks, what your team gets and when a call can go straight to an invoice.</p>
           </div>
+          <CallFlow />
           <div className="nmc-steps">
             {setupSteps.map(({ icon: Icon, heading, copy }) => (
               <div key={heading}>
@@ -48,16 +50,6 @@ export default function Home() {
                 <p>{copy}</p>
               </div>
             ))}
-          </div>
-          <div className="nmc-example-call">
-            <div>
-              <h3>What your team receives</h3>
-              <p>Example of an after-hours enquiry for a garage.</p>
-            </div>
-            <div className="nmc-call-summary">
-              <p><Check aria-hidden="true" size={17} /> MOT and service enquiry</p>
-              <p>Caller left a name, number and registration. Asked for an afternoon slot next week. Call back to confirm availability.</p>
-            </div>
           </div>
         </section>
 
