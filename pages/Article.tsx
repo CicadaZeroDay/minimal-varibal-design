@@ -2,10 +2,11 @@ import React, { useEffect, useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import SetupEnquiry from '../components/SetupEnquiry';
 import Breadcrumb from '../components/blog/Breadcrumb';
 import { getArticleBySlug, getRelatedArticles } from '../lib/articles';
 import { Article as ArticleType } from '../content/articles/types';
-import { ArrowRight, Loader2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import { domain, industries, industryPath } from '../src/industries';
 
 function currentArticleBody(content: string) {
@@ -236,26 +237,11 @@ const Article: React.FC = () => {
               </div>
             )}
 
-            {/* CTA */}
-            <div className="glow-card-animated rounded-2xl p-8 mb-16">
-              <div className="relative z-10 text-center">
-                <h3 className="text-2xl font-bold mb-4">
-                  Set up AI call answering for your business
-                </h3>
-                <p className="text-[#A1A1AA] mb-6">
-                  Tell us when calls go unanswered. We’ll help you work out what to capture and who should follow up.
-                </p>
-                <a
-                  href="/#setup"
-                  className="inline-flex items-center gap-2 px-8 py-4 bg-[#0066FF] text-white rounded-xl font-bold text-lg hover:bg-[#0052CC] transition-all glow-border"
-                >
-                  Request a setup
-                  <ArrowRight className="w-5 h-5" />
-                </a>
-                <a className="nmc-quiet-link mx-auto mt-4 flex w-fit" href={industry ? industryPath(industry.slug) : '/industries'}>
-                  {industry ? industry.heading : 'Explore the industry guides'}
-                </a>
-              </div>
+            <div className="mb-16">
+              <SetupEnquiry source={`/blog/${article.slug}`} industry={industry} />
+              <a className="nmc-quiet-link" href={industry ? industryPath(industry.slug) : '/industries'}>
+                {industry ? industry.heading : 'Explore the industry guides'}
+              </a>
             </div>
 
             {/* Related Articles */}

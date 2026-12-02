@@ -24,4 +24,18 @@ The initial sectors prioritise calls that can lead to a job, booking or instruct
 
 The guides use the target terms naturally in the page title, copy and relevant internal links. The build publishes their canonical URLs in `/sitemap.xml` alongside the existing blog URLs.
 
-Review each landing page in Search Console with the UK country filter, starting with impressions, clicks and actual queries. The analytics event `whatsapp_enquiry_open` records the page from which a visitor opens WhatsApp, with no submitted contact details. Count requests actually received in the WhatsApp inbox separately.
+## From search visit to enquiry
+
+Every industry guide puts the WhatsApp action near the opening, including on small screens. The home page and four matched guides show the caller, the questions the AI receptionist asks and what a customer or business can do next. The WhatsApp message includes the page and any selected industry. The visitor can add a callback number or email when they want the team to use a different contact.
+
+The design matches the action to the visitor’s intent and asks for contact details only when useful. [Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), [Google landing page guidance](https://support.google.com/google-ads/answer/6238826?hl=en), [GOV.UK form design](https://www.gov.uk/service-manual/design/form-structure)
+
+| Stage | Where to measure |
+| --- | --- |
+| UK Google search clicks by page and query | Search Console Performance, filtered to the UK |
+| Industry selected in the demo | Vercel Analytics `industry_demo_select` |
+| Setup link clicked from the demo | Vercel Analytics `setup_cta_click` |
+| WhatsApp opened | Vercel Analytics `whatsapp_enquiry_open` |
+| Enquiry received | Messages in the WhatsApp inbox, grouped using the page line where present |
+
+Custom analytics events contain the page and industry slug where available. The WhatsApp open event also records whether the visitor added a contact. The actual contact stays in the WhatsApp message. Count received messages separately from chat opens when assessing conversion. [Vercel custom events](https://vercel.com/docs/analytics/custom-events)

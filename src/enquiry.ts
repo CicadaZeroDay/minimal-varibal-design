@@ -1,6 +1,11 @@
 export const salesEmail = 'sales@nomissedcalls.uk';
 export const salesPhone = '+44 7476 947803';
 
+export interface EnquiryIndustry {
+  slug: string;
+  name: string;
+}
+
 export function normaliseContact(value: string) {
   const contact = value.trim();
   if (contact.length > 160) return null;
@@ -11,10 +16,11 @@ export function normaliseContact(value: string) {
   return /^(?:\+\d{8,15}|0\d{9,10})$/.test(phone) ? phone : null;
 }
 
-export function enquiryMessage(source: string, contact: string) {
+export function enquiryMessage(source: string, contact?: string, industry?: string) {
   return [
     "Hi, I'm interested in setting up an AI receptionist for my business.",
-    `My contact details are ${contact}.`,
+    ...(industry ? [`Industry: ${industry}`] : []),
+    ...(contact ? [`My contact details are ${contact}.`] : []),
     `Page: ${source}`,
   ].join('\n');
 }

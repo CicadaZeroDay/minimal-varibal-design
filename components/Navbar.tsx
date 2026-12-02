@@ -6,7 +6,8 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
   const home = pathname === '/';
-  const setup = home || pathname.startsWith('/industries') ? '#setup' : '/#setup';
+  const onArticle = pathname.startsWith('/blog/') && pathname !== '/blog/';
+  const setup = home || pathname.startsWith('/industries') || onArticle ? '#setup' : '/#setup';
 
   return (
     <header className="nmc-header">

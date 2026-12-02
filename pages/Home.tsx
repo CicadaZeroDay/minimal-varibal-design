@@ -1,10 +1,12 @@
 import { ArrowUpRight, CalendarCheck, ClipboardList, PhoneCall, Play } from 'lucide-react';
+import { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import SetupEnquiry from '../components/SetupEnquiry';
 import IndustryLinks from '../components/IndustryLinks';
 import ContributionCalculator from '../components/ContributionCalculator';
 import CallFlow from '../components/CallFlow';
+import type { EnquiryIndustry } from '../src/enquiry';
 
 const setupSteps = [
   { icon: PhoneCall, heading: 'Choose when we pick up', copy: 'Keep the business number your customers already know. Divert calls when you are busy, closed or unable to answer. Your team can continue picking up as usual.' },
@@ -20,6 +22,8 @@ const questions = [
 ];
 
 export default function Home() {
+  const [interestedIndustry, setInterestedIndustry] = useState<EnquiryIndustry>();
+
   return (
     <div className="nmc-site">
       <Navbar />
@@ -29,19 +33,19 @@ export default function Home() {
             <div>
               <p className="nmc-kicker">AI receptionist for UK businesses</p>
               <h1>Give every caller<br className="nmc-desktop-break" /> a chance to <em>book.</em></h1>
-              <p className="nmc-intro">When you’re with a customer, on a job or closed for the day, No Missed Calls answers your business phone, collects the details and gives your team a clear next step.</p>
+              <p className="nmc-intro">Keep your business number. When you’re busy or closed, the AI receptionist answers, captures what the caller needs and sends the details to your team.</p>
               <a className="nmc-quiet-link" href="#how-it-works"><Play aria-hidden="true" size={16} /> Watch the call flow</a>
             </div>
-            <SetupEnquiry source="/" />
+            <SetupEnquiry source="/" industry={interestedIndustry} />
           </div>
         </section>
 
         <section className="nmc-section nmc-shell" id="how-it-works">
           <div className="nmc-section-heading">
             <h2>While you work, the next call moves forward.</h2>
-            <p>See what the AI receptionist asks, what your team gets and when a call can go straight to an invoice.</p>
+            <p>Pick a business to see what the agent asks and what happens for the caller and your team.</p>
           </div>
-          <CallFlow />
+          <CallFlow source="/" onIndustryChange={setInterestedIndustry} />
           <div className="nmc-steps">
             {setupSteps.map(({ icon: Icon, heading, copy }) => (
               <div key={heading}>
