@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import IndustryLinks from '../components/IndustryLinks';
+import GuideLinks from '../components/GuideLinks';
 import SetupEnquiry from '../components/SetupEnquiry';
 import CallFlow from '../components/CallFlow';
 import ContributionCalculator from '../components/ContributionCalculator';
@@ -10,6 +11,7 @@ import OfferHero, { OfferSteps } from '../components/OfferHero';
 import { callFlowIndustries } from '../src/call-flow-industries';
 import { estimateContribution, pounds } from '../src/contribution';
 import { industries, industryPath } from '../src/industries';
+import { guideArticles } from '../src/guide-articles';
 import NotFound from './NotFound';
 
 export default function Industries() {
@@ -114,6 +116,7 @@ export default function Industries() {
             <a className="nmc-quiet-link" href={estimate ? '#profit' : '/#profit'}>Estimate the value with your own figures <ArrowUpRight aria-hidden="true" size={17} /></a>
           </div>
         </article>
+        <GuideLinks articles={guideArticles.filter((guide) => guide.industry === industry.slug).slice(0, 3)} />
         <section className="nmc-section">
           <h2>Other industry guides</h2>
           <IndustryLinks exclude={industry.slug} />

@@ -1,96 +1,17 @@
-# 📝 Настройка блога - Markdown система
+# Publishing UK search guides
 
-## ✅ Что было сделано
+`content/seo/topics.json` contains the ordered queue. Each topic has a distinct query, related wording, reader intent and short notes from public sources. DeepSeek receives the brief and notes. The generator attaches the reviewed source links from the queue.
 
-Создана система для хранения статей блога в **Markdown формате** вместо TypeScript объектов.
+## Drafts
 
-## 📁 Структура
+The [Write SEO drafts with DeepSeek workflow](https://github.com/CicadaZeroDay/minimal-varibal-design/actions/workflows/seo-drafts.yml) runs on Mondays and Thursdays at 09:17 UTC and supports a manual run with an optional topic slug. It uses the repository Actions secret `DEEPSEEK_API_KEY` and writes one draft per run to `content/articles/drafts/` on the `seo-drafts` branch. It skips topics with an existing draft or approved article. Drafts on this GitHub branch contain public material.
 
-```
-content/articles/
-├── README.md                    # Инструкции
-├── index.ts                     # Главный файл (гибридная система)
-├── types.ts                     # TypeScript интерфейсы
-├── legacy-articles.ts           # Старые статьи (для обратной совместимости)
-├── legacy-helpers.ts            # Функции для работы со старыми статьями
-└── *.md                         # Новые статьи в Markdown формате
-```
+For a local queue check, run `node scripts/generate-seo-draft.mjs --dry-run`. With the secret already in the process environment, omit `--dry-run` to generate a local draft, or pass `--slug <topic-slug>` to select a specific queued topic.
 
-## 🚀 Как добавить новую статью
+## Publish a reviewed guide
 
-### Шаг 1: Создайте Markdown файл
+1. Check the draft against its sources. Verify each factual claim and product capability, and check that every example is labelled. Edit the draft to give the target reader a practical script, checklist or decision they can use.
+2. Copy the reviewed JSON to `content/articles/approved/<slug>.json` on the publishing branch and add `publishedAt` with the actual publication date as `YYYY-MM-DD`. Keep the slug and filename equal.
+3. Run `npm run build`. The resulting guide has its own `/blog/<slug>` HTML with the body, canonical URL, metadata and Article structured data. The build adds the URL to the sitemap and links relevant guides from the blog and industry pages. Deploy the reviewed commit to Vercel to publish it.
 
-Создайте файл `content/articles/название-статьи.md`:
-
-```markdown
----
-title: "Название вашей статьи"
-description: "Краткое описание для SEO и превью"
-author: "NMC Team"
-publishedAt: "25 January 2025"
-category: "Case Studies"
-tags: ["tag1", "tag2", "tag3"]
-featuredImage: "/blog/image.jpg"
----
-
-## Заголовок раздела
-
-Текст статьи в Markdown формате...
-
-### Подзаголовок
-
-- Списки работают
-- Обычно
-- Как обычно
-
-**Жирный текст** и *курсив* тоже поддерживаются.
-
-> Цитаты тоже работают!
-
-[Ссылки](https://example.com) тоже поддерживаются.
-```
-
-### Шаг 2: Сохраните и закоммитьте
-
-Статья автоматически появится на сайте!
-
-## 📊 Преимущества Markdown
-
-✅ **Простота** - легко писать и редактировать  
-✅ **Версионирование** - все в Git  
-✅ **SEO** - хорошо индексируется поисковиками  
-✅ **Форматирование** - поддержка всех основных элементов  
-✅ **Не требует программирования** - можно писать в любом редакторе  
-
-## 🔄 Миграция существующих статей
-
-Существующие статьи остаются в `legacy-articles.ts` для обратной совместимости. 
-
-Чтобы мигрировать статью в Markdown:
-
-1. Скопируйте контент из `legacy-articles.ts`
-2. Конвертируйте HTML в Markdown (или оставьте как есть, система поддерживает оба формата)
-3. Создайте `.md` файл с frontmatter
-4. Удалите из `legacy-articles.ts` (опционально)
-
-## 🛠 Технические детали
-
-- **Парсинг**: `gray-matter` для frontmatter
-- **Конвертация**: `remark` + `remark-html` для Markdown → HTML
-- **Загрузка**: Vite `import.meta.glob()` для динамической загрузки
-- **Кеширование**: Статьи кешируются после первой загрузки
-
-## 📝 Пример полной статьи
-
-См. `content/articles/beauty-salon-case-study.md` для примера.
-
-## ❓ Вопросы?
-
-Если что-то не работает, проверьте:
-1. Правильность frontmatter (YAML формат)
-2. Что файл сохранен как `.md`
-3. Что файл находится в `content/articles/`
-
-
-
-
+The earlier blog articles still come from the existing Supabase blog, with the bundled legacy fallback.

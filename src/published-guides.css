@@ -1,0 +1,82 @@
+.nmc-published-guide {
+  max-width: 46rem;
+  padding-bottom: 3.25rem;
+}
+
+.nmc-published-guide h1 {
+  font-size: clamp(2rem, 5.8vw, 3.85rem);
+  line-height: 1.08;
+}
+
+.nmc-guide-byline {
+  font-size: .86rem;
+  color: var(--nmc-muted);
+}
+
+.nmc-published-guide .nmc-guide-section ul {
+  margin: .7rem 0 0 1.25rem;
+  list-style: disc;
+  color: var(--nmc-muted);
+}
+
+.nmc-published-guide .nmc-guide-section li {
+  padding-block: .25rem;
+  line-height: 1.6;
+}
+
+.nmc-guide-references a {
+  color: var(--nmc-lime);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+
+.nmc-published-guide .nmc-guide-action > p {
+  margin-bottom: .8rem;
+}
+
+.nmc-guide-action .nmc-enquiry-estimate {
+  max-width: 28rem;
+}
+
+.nmc-guide-links {
+  margin-block: 1.8rem;
+}
+
+.nmc-guide-links h2 {
+  font-size: clamp(1.35rem, 3vw, 1.9rem);
+  font-weight: 750;
+}
+
+.nmc-guide-links ul {
+  display: grid;
+  gap: .65rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.nmc-guide-links a {
+  display: grid;
+  gap: .35rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--nmc-border);
+  border-radius: .7rem;
+  background: var(--nmc-panel);
+  color: #fff;
+}
+
+.nmc-guide-links a:hover {
+  border-color: var(--nmc-lime);
+}
+
+.nmc-guide-links svg {
+  display: inline;
+  vertical-align: middle;
+  color: var(--nmc-lime);
+}
+
+.nmc-guide-links span {
+  color: var(--nmc-muted);
+  line-height: 1.45;
+  font-size: .9rem;
+}

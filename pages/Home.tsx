@@ -4,10 +4,12 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import OfferHero, { OfferSteps } from '../components/OfferHero';
 import IndustryLinks from '../components/IndustryLinks';
+import GuideLinks from '../components/GuideLinks';
 import ContributionCalculator from '../components/ContributionCalculator';
 import CallFlow from '../components/CallFlow';
 import Services from '../components/Services';
 import { answeringPrice, pounds } from '../src/contribution';
+import { guideArticles } from '../src/guide-articles';
 import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
 
 const questions = [
@@ -66,6 +68,7 @@ export default function Home() {
           </div>
           <IndustryLinks />
           <a href="/industries" className="nmc-quiet-link">All industry guides <ArrowUpRight aria-hidden="true" size={17} /></a>
+          <GuideLinks articles={guideArticles.slice(0, 3)} />
         </section>
 
         <section className="nmc-band" id="pricing">

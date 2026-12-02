@@ -1,0 +1,58 @@
+{
+  "slug": "forward-business-calls-when-busy",
+  "title": "How to forward business calls when your line is busy",
+  "description": "Set up call forwarding when your business line is busy or goes unanswered. Check which rules your provider supports and test who picks up each call.",
+  "publishedAt": "2026-12-02",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "Choose when another person should pick up",
+      "paragraphs": [
+        "If callers should reach a backup only when you’re already on the phone, look for a busy or engaged rule. If you want your team to have the first chance to answer, use a no-answer rule and choose a suitable ring time where your system allows it. Your customers can keep dialling the same business number while the forwarding rule decides where the call goes.",
+        "Decide who should answer each type of call. A small workshop might forward an engaged line to its service desk and send unanswered calls to its answering service after a short ring. A sole trader could use the same destination for both. Use a separate schedule for closed hours if your phone system supports time-based routing."
+      ]
+    },
+    {
+      "heading": "Check which phone product the number uses",
+      "paragraphs": [
+        "Find the product name in your provider’s portal or on your bill. Traditional business lines can have handset codes. Hosted systems often use settings in a browser. The exact way to turn on diversion, which rules can run together and any charges depend on your service.",
+        "BT Business, for example, gives different instructions for its phone-line Call Diversion feature and BT Cloud Voice. Its Cloud Voice guide lets users configure busy and no-answer forwarding in the portal and explains that forwarding all calls overrides other options. Use your provider’s instructions for the specific line you are changing."
+      ]
+    },
+    {
+      "heading": "Set a destination and keep a way to switch back",
+      "paragraphs": [
+        "Write down the current routing and voicemail settings before making a change. Add the destination number for the person or service you want to answer the call. Make sure the second number has its own way to take a message if it cannot pick up. Avoid sending it straight back to the original line, which can create a forwarding loop.",
+        "If you have a shared number that rings several people, confirm whether the rule belongs to the shared number or to one person’s extension. Ask your provider about any charges for the forwarded part of the call. Keep the steps to turn diversion off with the record of the original settings."
+      ]
+    },
+    {
+      "heading": "Test four scenarios from a different phone",
+      "paragraphs": [
+        "Use an outside mobile to dial the public business number. Tell your backup team that the calls are tests. Check what the caller hears and what notification or message your team receives on each route."
+      ],
+      "items": [
+        "Line free. Answer normally and check that your usual greeting and number still work.",
+        "Line busy. Stay on an active call while someone else dials. Confirm that call waiting or a ring group behaves as you expect before the caller reaches your backup.",
+        "No answer. Let the phone ring and time how long it takes to reach the backup. Check whether voicemail picks up first.",
+        "Business closed. Try the closed-hours route and confirm that someone can find the message the next working day."
+      ]
+    },
+    {
+      "heading": "Check what reaches the person who calls back",
+      "paragraphs": [
+        "Make one final test enquiry and include a different callback number from the one you dialled from. Confirm that the message reaches your team with that number, what the caller asked for and the agreed next step. That gives your team enough information to act when the real calls start coming through."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BT Business guidance on forwarding calls in Cloud Voice",
+      "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/"
+    },
+    {
+      "label": "BT Business phone-line Call Diversion instructions",
+      "url": "https://business.bt.com/help/article/phone-line-and-services/call-diversion/using-call-diversion-to-forward-calls/"
+    }
+  ]
+}

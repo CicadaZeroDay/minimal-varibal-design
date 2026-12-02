@@ -1,0 +1,55 @@
+{
+  "slug": "plumber-phone-answering-script",
+  "title": "A phone answering script for plumbers and heating engineers",
+  "description": "Use these phone scripts to take plumbing enquiries while you’re on a job. Capture the postcode, job details and callback number, then set a clear next step.",
+  "publishedAt": "2026-12-02",
+  "category": "Call Handling Guides",
+  "industry": "plumbers",
+  "sections": [
+    {
+      "heading": "Start with the postcode, job and best number",
+      "paragraphs": [
+        "Open with your business name and find out why the customer is calling. Ask for the full postcode of the property where the work is needed. Take a name and the best callback number. Read the postcode and number back before you close the call, especially if the customer is ringing from a work phone or on behalf of someone else.",
+        "A receptionist can say, ‘Thanks for calling. What do you need help with, and what’s the postcode for the job? What’s the best number for the engineer to call you back on?’ Ask for the full address when the job is being arranged. The postcode is usually enough for the first check against your service area."
+      ]
+    },
+    {
+      "heading": "Take a repair enquiry while you’re on site",
+      "paragraphs": [
+        "Ask the caller to describe what they have noticed in their own words. Find out when they first noticed it and whether they’re asking for a repair, a visit or a quote. Send those details to the person who can review the job. Where your team has set an urgent transfer route, make sure the receptionist knows when to use it and where to send the call if the first person is unavailable.",
+        "For a dripping tap, a handoff might read ‘Repair enquiry, kitchen tap dripping since yesterday, RG1, callback any time after 3 pm.’ Give the caller a callback window your team can meet. For example, ‘I’ll pass those details to the engineer and ask them to call you this afternoon.’"
+      ]
+    },
+    {
+      "heading": "Give boiler servicing its own set of questions",
+      "paragraphs": [
+        "For a routine boiler service, ask for the boiler make if the caller already knows it and find out which days work for them. Try ‘Is this a routine service, or has the boiler developed a problem? Are mornings or afternoons better for a visit?’ Send faults for review before offering a service slot. For domestic gas work in Great Britain, HSE says to use a Gas Safe registered engineer who is competent for the work involved.",
+        "Use ‘I’ve noted your preferred time. We’ll call to confirm the appointment’ if the diary is managed by your team. Confirm a booking during the call only when an eligible slot is available and your receptionist is authorised to reserve it."
+      ]
+    },
+    {
+      "heading": "Identify quote requests and calls about existing jobs",
+      "paragraphs": [
+        "For a quote, find out what the customer wants done, which property the work is for and when they would like to start. ‘Which room is the work in, and is there a date you’re working towards?’ is enough for a useful first message about a radiator move. Your team can ask for photos or arrange a survey on the callback if that would help with the quote.",
+        "If the customer already has a visit booked or wants an update on a job, capture the job reference if they have it. Forward the message to the person who owns the job so they can check the diary or job notes before calling back."
+      ]
+    },
+    {
+      "heading": "Test three calls before you divert your line",
+      "paragraphs": [
+        "Try the script during a quiet spell using three test calls. Check that the right person sees each notification, can understand it at a glance and knows what was promised to the caller."
+      ],
+      "items": [
+        "Local repair enquiry. Check that the team gets the postcode, the issue in the caller’s words and a valid callback number.",
+        "Routine boiler service. Check that a requested time stays pending until the diary shows it as booked.",
+        "Job outside your service area. Check that the caller hears your coverage rule and knows what will happen next."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "HSE guidance on domestic gas work and registered engineers",
+      "url": "https://www.hse.gov.uk/gas/domestic/faqownerocc.htm"
+    }
+  ]
+}

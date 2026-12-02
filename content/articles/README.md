@@ -1,56 +1,5 @@
-# Blog Articles
+# Blog articles
 
-## Формат хранения статей
+New UK search guides use reviewed JSON in `approved/`. The build creates an indexable HTML page from each approved file. The DeepSeek workflow keeps drafts on the `seo-drafts` branch until review.
 
-Статьи блога хранятся в двух форматах:
-
-### 1. Markdown файлы (рекомендуется) ✅
-
-Создайте файл `название-статьи.md` в этой папке с frontmatter:
-
-```markdown
----
-title: "Название статьи"
-description: "Краткое описание для SEO"
-author: "NMC Team"
-publishedAt: "25 January 2025"
-category: "Case Studies"
-tags: ["tag1", "tag2"]
-featuredImage: "/blog/image.jpg"
----
-
-## Заголовок
-
-Текст статьи в Markdown формате...
-
-- Списки
-- Работают
-- Обычно
-
-**Жирный текст** и *курсив* тоже поддерживаются.
-```
-
-### 2. TypeScript объекты (legacy)
-
-Старые статьи хранятся в `legacy-articles.ts` для обратной совместимости.
-
-## Как добавить новую статью
-
-1. Создайте файл `content/articles/название-статьи.md`
-2. Заполните frontmatter (метаданные)
-3. Напишите контент в Markdown
-4. Сохраните и закоммитьте
-
-Статья автоматически появится на сайте!
-
-## Преимущества Markdown
-
-- ✅ Легко писать и редактировать
-- ✅ Версионирование в Git
-- ✅ SEO-дружелюбно
-- ✅ Поддержка форматирования
-- ✅ Не требует знаний программирования
-
-
-
-
+See [Publishing UK search guides](../../BLOG_SETUP.md) for generation, review and deployment. The old Supabase blog uses `legacy-articles.ts` as a fallback.

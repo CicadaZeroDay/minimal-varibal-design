@@ -1,0 +1,63 @@
+{
+  "slug": "mot-booking-call-script",
+  "title": "An MOT booking call script for garages and test centres",
+  "description": "Use this MOT booking call script to collect the registration, preferred date and callback number. Keep booking requests separate from confirmed slots.",
+  "publishedAt": "2026-12-02",
+  "category": "Call Handling Guides",
+  "industry": "garages",
+  "sections": [
+    {
+      "heading": "Open with three questions the service desk can use",
+      "paragraphs": [
+        "Ask for the registration, the work the driver wants and the best callback number. A receptionist can say, ‘I can help with that. What’s the vehicle registration? Is it just the MOT, or would you like a service as well? What’s the best number to reach you on?’ Read the registration back to avoid sending the workshop to the wrong record.",
+        "The GOV.UK MOT checker uses the registration number to look up a vehicle’s current MOT status and expiry. If a caller is unsure when their MOT expires, collect the registration and agree who will check the date. Avoid guessing it during the call."
+      ]
+    },
+    {
+      "heading": "Ask for a date and a second choice",
+      "paragraphs": [
+        "Find out when the customer would like to bring the vehicle in. Ask whether there is a date they need to work around and if they can take another slot. ‘Would Tuesday morning work if Friday afternoon is full?’ gives the service desk another option without requiring a second call for availability.",
+        "If the driver wants an MOT and a service, check that the garage can accommodate both. A test bay slot on its own still leaves the service desk to arrange workshop time. Pass any question about a repair or warning light to the service desk so it can agree a separate next step with the driver."
+      ]
+    },
+    {
+      "heading": "Say whether the slot is requested or confirmed",
+      "paragraphs": [
+        "When taking a request, say ‘I’ve noted Friday morning. The service desk will call to check availability and confirm the appointment.’ Label the message as a request so the person who owns the diary knows what remains to be done.",
+        "If the receptionist can see and reserve a suitable slot in the live diary, confirm the date and time clearly. Include any agreed drop-off instructions. Record that the slot was confirmed so your colleagues see the same information the caller heard."
+      ]
+    },
+    {
+      "heading": "Use a standard handover for every MOT request",
+      "paragraphs": [
+        "A short handover is easier to read between jobs. Ask your service adviser to check each record before they commit the booking. If the same driver calls back, search by registration and callback number before telling them a new slot is available."
+      ],
+      "items": [
+        "Customer name, callback number and vehicle registration read back to the caller.",
+        "MOT only, MOT plus service, or another job to be discussed with the service desk.",
+        "First-choice slot, acceptable alternative and any date the caller needs to work around.",
+        "Requested or confirmed status, along with any callback or drop-off instructions given to the driver."
+      ]
+    },
+    {
+      "heading": "Check the booking route when a caller is outside your area",
+      "paragraphs": [
+        "In Great Britain, GOV.UK directs drivers to contact an approved MOT test centre to book a test. Northern Ireland has its own booking process through the Driver and Vehicle Agency. If a caller needs to book through another centre or service, direct them to the relevant official guidance and keep your own workshop diary for the tests and services you can provide."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "GOV.UK guide to booking an MOT",
+      "url": "https://www.gov.uk/getting-an-mot/booking-an-mot"
+    },
+    {
+      "label": "GOV.UK service to check a vehicle’s MOT status",
+      "url": "https://www.gov.uk/check-mot-status"
+    },
+    {
+      "label": "nidirect guide to booking a vehicle test in Northern Ireland",
+      "url": "https://www.nidirect.gov.uk/articles/guide-booking-your-mot-vehicle-test"
+    }
+  ]
+}

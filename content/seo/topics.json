@@ -1,0 +1,304 @@
+{
+  "researchDate": "2026-12-02",
+  "market": "GB",
+  "topics": [
+    {
+      "slug": "plumber-phone-answering-script",
+      "title": "A phone answering script for plumbers and heating engineers",
+      "query": "plumber phone answering script",
+      "relatedQueries": [
+        "plumbing call intake form",
+        "boiler service enquiry script"
+      ],
+      "cluster": "long-tail",
+      "intent": "Plumbers need a sample script for their reception cover.",
+      "category": "Call Handling Guides",
+      "angle": "Separate routine repairs, boiler service and quote callbacks. Give scripts for the opening question, service area and callback. Escalate safety concerns to the appropriate human process.",
+      "sources": [
+        {
+          "label": "HSE guidance on domestic gas work and registered engineers",
+          "url": "https://www.hse.gov.uk/gas/domestic/faqownerocc.htm",
+          "note": "Use the HSE principle that domestic gas work requiring competence is for a registered engineer. Keep safety advice out of the enquiry script."
+        }
+      ],
+      "industry": "plumbers"
+    },
+    {
+      "slug": "forward-business-calls-when-busy",
+      "title": "How to forward business calls when your line is busy",
+      "query": "how to forward business calls when busy",
+      "relatedQueries": [
+        "business phone busy call forwarding UK",
+        "call divert on busy vs no answer"
+      ],
+      "cluster": "long-tail",
+      "intent": "Owner needs to configure and test busy-line overflow.",
+      "category": "Call Handling Guides",
+      "angle": "Use a line-busy test and distinguish busy diversion, unanswered diversion and closed-hours routing.",
+      "sources": [
+        {
+          "label": "BT Business guidance on forwarding calls in Cloud Voice",
+          "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/",
+          "note": "BT Cloud Voice has different conditions for forwarding business calls."
+        },
+        {
+          "label": "BT Business phone-line Call Diversion instructions",
+          "url": "https://business.bt.com/help/article/phone-line-and-services/call-diversion/using-call-diversion-to-forward-calls/",
+          "note": "BT basic phone-line Call Diversion uses separate options; controls may depend on the product and line."
+        }
+      ]
+    },
+    {
+      "slug": "mot-booking-call-script",
+      "title": "An MOT booking call script for garages and test centres",
+      "query": "MOT booking call script",
+      "relatedQueries": [
+        "MOT booking checklist for garages",
+        "MOT receptionist phone script"
+      ],
+      "cluster": "long-tail",
+      "intent": "Garage wants a phone script for booking MOTs accurately.",
+      "category": "Call Handling Guides",
+      "angle": "Create a booking intake for registration, desired slot and callback. Distinguish request from confirmation and refer readers to official routes.",
+      "sources": [
+        {
+          "label": "GOV.UK guide to booking an MOT",
+          "url": "https://www.gov.uk/getting-an-mot/booking-an-mot",
+          "note": "GOV.UK says drivers can book directly with an approved MOT centre."
+        },
+        {
+          "label": "GOV.UK service to check a vehicle’s MOT status",
+          "url": "https://www.gov.uk/check-mot-status",
+          "note": "The GOV.UK status service lets users check current MOT status from the registration."
+        },
+        {
+          "label": "nidirect guide to booking a vehicle test in Northern Ireland",
+          "url": "https://www.nidirect.gov.uk/articles/guide-booking-your-mot-vehicle-test",
+          "note": "For Northern Ireland, nidirect explains a separate booking route."
+        }
+      ],
+      "industry": "garages"
+    },
+    {
+      "slug": "after-hours-phone-script-for-trades",
+      "query": "after hours phone script for trades",
+      "relatedQueries": [
+        "out of hours trade phone script",
+        "phone handover checklist for trades"
+      ],
+      "cluster": "long-tail",
+      "title": "An after-hours phone script for trades",
+      "intent": "Owner needs evening call cover and a workable handoff.",
+      "category": "Call Handling Guides",
+      "angle": "Build a rota, fallback contact, handoff deadline and clear callback wording. Distinguish available staff, closed hours and next-morning follow-up using an example shift. Keep emergency advice outside the script.",
+      "sources": [
+        {
+          "label": "BT Business call forwarding for Cloud Voice",
+          "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/",
+          "note": "BT Cloud Voice has separate forwarding options for busy calls, unanswered calls and all calls. Exact controls and eligibility depend on the phone system and line."
+        },
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ]
+    },
+    {
+      "slug": "electrician-eicr-booking-call-checklist",
+      "query": "electrician EICR booking call checklist",
+      "relatedQueries": [
+        "EICR enquiry script for electricians",
+        "what details to take for an EICR booking"
+      ],
+      "cluster": "long-tail",
+      "title": "An EICR booking call checklist for electricians",
+      "intent": "Electrical contractor wants enough details to schedule an EICR enquiry.",
+      "category": "Call Handling Guides",
+      "angle": "Use a caller example with several addresses. Capture address, number of properties, requested timing and authorised contact. Have the electrician confirm scope, price and availability. Avoid any legal timetable or obligation.",
+      "sources": [
+        {
+          "label": "NICEIC guide to Electrical Installation Condition Reports",
+          "url": "https://niceic.com/householders/electrical-services/electrical-installation-condition-reports/",
+          "note": "NICEIC describes EICRs as reports on the safety and condition of an electrical installation. Refer any technical question to the electrician."
+        },
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ],
+      "industry": "electricians"
+    },
+    {
+      "slug": "locksmith-callout-enquiry-checklist",
+      "query": "locksmith call out enquiry checklist",
+      "relatedQueries": [
+        "locksmith receptionist phone script",
+        "locksmith call handling checklist"
+      ],
+      "cluster": "long-tail",
+      "title": "A locksmith call-out enquiry checklist",
+      "intent": "Locksmith needs a triage script before calling back.",
+      "category": "Call Handling Guides",
+      "angle": "Use a routine lock repair and a lockout example. Identify broad job type, area, callback and availability, with the locksmith confirming eligibility, attendance and price. Avoid lock bypass details or advice for gaining entry.",
+      "sources": [
+        {
+          "label": "Master Locksmiths Association guide to choosing a locksmith",
+          "url": "https://www.locksmiths.co.uk/faq/choosing-a-locksmith/",
+          "note": "The MLA advises customers to check whom they are dealing with and clarify charges. Keep quote discussion with the locksmith or use their approved pricing."
+        },
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ],
+      "industry": "locksmiths"
+    },
+    {
+      "slug": "roofing-quote-enquiry-checklist",
+      "query": "roofing quote enquiry checklist",
+      "relatedQueries": [
+        "roofer call intake form",
+        "roofing survey booking phone script"
+      ],
+      "cluster": "long-tail",
+      "title": "A phone checklist for roofing quote enquiries",
+      "intent": "Roofer wants to turn an initial enquiry into a useful survey request.",
+      "category": "Call Handling Guides",
+      "angle": "Compare an observed leak with a planned replacement. Capture the area, property type, observed issue and availability. Separate a survey request from a completed quote and avoid diagnostic advice.",
+      "sources": [
+        {
+          "label": "NFRC guide to choosing a roofing contractor",
+          "url": "https://www.nfrc.co.uk/find-a-member/choosing-a-roofing-contractor/advice-on-choosing-a-contractor.html",
+          "note": "The NFRC advises homeowners on choosing a contractor and understanding what is covered in a quote. Use the intake to collect facts for a later survey or written quote."
+        },
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ],
+      "industry": "roofers"
+    },
+    {
+      "slug": "letting-agent-viewing-enquiry-script",
+      "query": "letting agent viewing enquiry call script",
+      "relatedQueries": [
+        "property viewing booking phone script",
+        "letting agent viewing enquiry checklist"
+      ],
+      "cluster": "long-tail",
+      "title": "A viewing enquiry call script for letting agents",
+      "intent": "Lettings team needs a script to capture and route viewing requests.",
+      "category": "Call Handling Guides",
+      "angle": "Capture property reference, two time windows and contact details. Include a property that is no longer available and clarify who confirms each slot. Keep applicant financial information out of initial reception intake.",
+      "sources": [
+        {
+          "label": "Propertymark guide to rental property viewings",
+          "url": "https://www.propertymark.co.uk/professional-standards/consumer-guides/tenants/rental-property-viewings.html",
+          "note": "Propertymark explains the tenant's viewing journey and the role of a viewing in evaluating a property. The guide supports using a clear property reference and viewing follow-up."
+        },
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ],
+      "industry": "estate-agents"
+    },
+    {
+      "slug": "restaurant-group-booking-call-script",
+      "query": "restaurant group booking call script",
+      "relatedQueries": [
+        "large party reservation phone checklist",
+        "restaurant group booking enquiry template"
+      ],
+      "cluster": "long-tail",
+      "title": "A group booking call script for restaurants",
+      "intent": "Restaurant needs a phone process for group reservations beyond normal tables.",
+      "category": "Call Handling Guides",
+      "angle": "Use a proposed group dinner with date, time, party size and contact. Show how to separate standard reservation requests from events and flag any question about deposits or accessibility for staff. Do not speculate about allergens or promise acceptance.",
+      "sources": [
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        }
+      ],
+      "industry": "restaurants"
+    },
+    {
+      "slug": "dental-practice-overflow-call-checklist",
+      "query": "dental practice overflow call booking checklist",
+      "relatedQueries": [
+        "dental receptionist overflow call script",
+        "dental appointment call handover"
+      ],
+      "cluster": "long-tail",
+      "title": "An overflow call checklist for dental practices",
+      "intent": "Practice manager needs to capture appointment requests safely when the desk is busy.",
+      "category": "Call Handling Guides",
+      "angle": "Focus on administrative routing, agreed minimum callback fields, missed appointment requests and handoff to trained staff. Give no advice about symptoms or treatment. Urgent calls follow practice-approved processes.",
+      "sources": [
+        {
+          "label": "ICO guidance on collecting only necessary information",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "note": "The ICO advises collecting and holding the personal data needed for a specific purpose. In a sample call script, keep intake limited to what staff need to act."
+        },
+        {
+          "label": "NHS guidance on urgent dental help",
+          "url": "https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/",
+          "note": "The NHS distinguishes urgent dental help from ordinary dental appointments. The guide should refer urgent enquiries to the practice's approved process rather than triaging symptoms."
+        }
+      ],
+      "industry": "dental-practices"
+    },
+    {
+      "slug": "out-of-hours-answering-service-for-small-businesses",
+      "query": "out of hours answering service for small businesses",
+      "relatedQueries": [
+        "out of hours telephone answering UK",
+        "after hours business phone answering"
+      ],
+      "cluster": "broader",
+      "title": "How to choose out-of-hours call answering for a small business",
+      "intent": "Buyer is comparing closed-hours telephone answering options.",
+      "category": "Call Handling Guides",
+      "angle": "Compare voicemail, staffed cover and an AI receptionist against what happens to the enquiry, out-of-hours availability, changes to the phone setup and ownership of follow-up. Give three buying questions and a plain coverage decision table in list form.",
+      "sources": [
+        {
+          "label": "BT Business call forwarding for Cloud Voice",
+          "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/",
+          "note": "BT Cloud Voice has separate forwarding options for busy calls, unanswered calls and all calls. Exact controls and eligibility depend on the phone system and line."
+        },
+        {
+          "label": "No Missed Calls service and pricing",
+          "url": "https://nomissedcalls.uk/",
+          "note": "The site explains that callers keep the existing number and forwarded calls can be answered. Published monthly service is £399 and setup is £450. Annual service is £2,500 with setup included. Integrations depend on the agreed configuration."
+        }
+      ]
+    },
+    {
+      "slug": "ai-receptionist-cost-uk",
+      "query": "AI receptionist cost UK",
+      "relatedQueries": [
+        "AI answering service prices UK",
+        "what does an AI receptionist cost for a small business"
+      ],
+      "cluster": "broader",
+      "title": "What does an AI receptionist cost in the UK?",
+      "intent": "UK buyer wants to budget without comparing incompatible fees.",
+      "category": "Call Handling Guides",
+      "angle": "Explain setup price, monthly or annual plans, usage caps where applicable and integration questions. Show a clearly labelled example of break-even using profit per completed paid job. Use only the current first-party plan prices in the evidence. Make no market-average or competitor price claims.",
+      "sources": [
+        {
+          "label": "No Missed Calls service and pricing",
+          "url": "https://nomissedcalls.uk/",
+          "note": "The site explains that callers keep the existing number and forwarded calls can be answered. Published monthly service is £399 and setup is £450. Annual service is £2,500 with setup included. Integrations depend on the agreed configuration."
+        }
+      ]
+    }
+  ]
+}

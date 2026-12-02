@@ -42,3 +42,19 @@ The design matches the action to the visitor’s intent and asks for contact det
 | Enquiry received | Messages in the WhatsApp inbox, grouped using the page line where present |
 
 Custom events contain the page and selected industry or service slug where available. The WhatsApp open event records whether the form included a contact and distinguishes estimate requests from the hero and calculator. Contact details and calculation inputs stay in the WhatsApp draft. Count received messages separately from chat opens when assessing conversion. [Vercel custom events](https://vercel.com/docs/analytics/custom-events)
+
+## UK organic search queue
+
+The first guides address narrow tasks with a buying-adjacent intent. Each guide gives the reader a script or checklist and links to the matching business page or WhatsApp estimate.
+
+| First guides | Search query | CTA context |
+| --- | --- | --- |
+| `/blog/plumber-phone-answering-script` | plumber phone answering script | Plumbing and heating enquiries |
+| `/blog/forward-business-calls-when-busy` | how to forward business calls when busy | Busy-line overflow |
+| `/blog/mot-booking-call-script` | MOT booking call script | Garage enquiries |
+
+The [topic queue](content/seo/topics.json) contains 12 clusters, including narrower prompts around EICR, roofing, letting agent viewings and group bookings, and broader buying guides on call cover and AI receptionist pricing. The cluster labels describe query specificity. UK monthly search volume and competition estimates still need confirmation. [Google Keyword Planner](https://support.google.com/google-ads/answer/3022575)
+
+Review the UK Search Console page and query report over the previous 90 days. Start with relevant queries that already generate impressions and sit near page one. Improve the matching page and combine closely overlapping topics in one article. Track impressions, clicks and average position at page and query level alongside WhatsApp drafts opened and enquiries received. [Google Search Console Performance report](https://support.google.com/webmasters/answer/7576553)
+
+DeepSeek generates drafts from curated public research notes. Check factual claims, original examples and usefulness for the searcher before copying a draft into the live collection. [Publishing workflow](BLOG_SETUP.md) · [Google guidance on AI-generated content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)

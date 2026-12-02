@@ -4,6 +4,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { AppContent } from '../App';
 import { domain, industries, industryPath } from '../src/industries';
+import { guideArticles, guidePath } from '../src/guide-articles';
 
 const outputDirectory = new URL('../dist/', import.meta.url);
 const rootElement = '<div id="root"></div>';
@@ -14,6 +15,11 @@ interface PageMetadata {
   description: string;
   type: 'website' | 'article';
   canonical?: string;
+}
+
+interface MarketingPage extends PageMetadata {
+  path: string;
+  lastmod?: string;
 }
 
 const industriesIndex = {
@@ -32,6 +38,16 @@ const industryPages = [
     type: 'article' as const,
   })),
 ];
+
+const publishedPages = guideArticles.map((article) => ({
+  path: guidePath(article.slug),
+  title: `${article.title} | No Missed Calls`,
+  description: article.description,
+  type: 'article' as const,
+  lastmod: article.publishedAt,
+}));
+
+const marketingPages: MarketingPage[] = [...industryPages, ...publishedPages];
 
 function escapeHtml(value: string): string {
   return value
@@ -95,8 +111,8 @@ if (!sitemap.includes('</urlset>')) {
   throw new Error('The copied sitemap does not contain a closing urlset.');
 }
 
-const sitemapEntries = industryPages.map(({ path }) => (
-  `  <url>\n    <loc>${escapeHtml(domain + path)}</loc>\n  </url>\n`
+const sitemapEntries = marketingPages.map(({ path, lastmod }) => (
+  `  <url>\n    <loc>${escapeHtml(domain + path)}</loc>\n${lastmod ? `    <lastmod>${escapeHtml(lastmod)}</lastmod>\n` : ''}  </url>\n`
 )).join('');
 
 // Legacy articles load from Supabase in the browser. Leave the canonical to the
@@ -107,12 +123,12 @@ const blogShell = withMetadata(template, {
   type: 'website',
 });
 
-await mkdir(new URL('industries/', outputDirectory), { recursive: true });
+await Promise.all(['industries/', 'blog/'].map((dir) => mkdir(new URL(dir, outputDirectory), { recursive: true })));
 await Promise.all([
   writeFile(indexFile, renderPage(template, '/')),
   writeFile(new URL('blog.html', outputDirectory), blogShell),
   writeFile(sitemapFile, sitemap.replace('</urlset>', `${sitemapEntries}</urlset>`)),
-  ...industryPages.map(({ path, ...metadata }) => (
+  ...marketingPages.map(({ path, ...metadata }) => (
     writeFile(
       new URL(`${path.slice(1)}.html`, outputDirectory),
       renderPage(withMetadata(template, { ...metadata, canonical: domain + path }), path),

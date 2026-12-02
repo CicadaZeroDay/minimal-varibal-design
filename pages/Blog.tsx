@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import BlogCard from '../components/blog/BlogCard';
+import GuideLinks from '../components/GuideLinks';
 import Breadcrumb from '../components/blog/Breadcrumb';
 import { getArticles, getCategories } from '../lib/articles';
 import { Article } from '../content/articles/types';
@@ -126,6 +127,8 @@ const Blog: React.FC = () => {
             </div>
           </div>
         </section>
+
+        <div className="nmc-shell"><GuideLinks /></div>
 
         {/* Articles Section */}
         <section className="pb-20">
