@@ -1,0 +1,71 @@
+{
+  "slug": "after-hours-phone-script-for-trades",
+  "title": "An after-hours phone script for trades",
+  "description": "Build an after-hours phone script for trades: rota, fallback contact, handoff deadline and clear callback wording for evening calls.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What an after-hours phone script should do",
+      "paragraphs": [
+        "An after-hours phone script for trades gives whoever answers the evening calls a short, repeatable way to capture the job, set expectations and pass it to the right person. It is not a sales pitch and it should not give safety or emergency advice. Its job is to record what the caller needs, say when they will hear back, and make sure the details reach someone who can act.",
+        "Keep the script to three parts: a greeting that says the office is closed, a short set of questions, and a clear close that states the callback window. Write it down, keep it by the phone and test it on a colleague before you rely on it."
+      ]
+    },
+    {
+      "heading": "Build the rota and fallback contact",
+      "paragraphs": [
+        "Decide who covers each evening and who steps in if they cannot. A simple weekly rota with a named backup is enough for most small firms. Give the backup the same script and the same handoff deadline.",
+        "Check how your phone system forwards calls. BT Cloud Voice, for example, has separate forwarding options for busy calls, unanswered calls and all calls, though the exact controls and eligibility depend on the system and line. Confirm your setup before you publish the rota.",
+        "If you use a call answering service, agree what it may do: take details, request an appointment, transfer a call or send a payment link where the tools and rules allow. A captured enquiry is not a confirmed booking, payment or sale, so the script should say someone will confirm."
+      ]
+    },
+    {
+      "heading": "The script itself",
+      "paragraphs": [
+        "Use plain wording and keep intake limited to what staff need to act. The ICO advises collecting and holding only the personal data needed for a specific purpose, so do not ask for extra details that no one will use.",
+        "Example wording, not a real customer call: \"Good evening, this is [business name]. The office is closed until [time] tomorrow. I can take your details so the team can call you back. Can I take your name, the best number, the postcode and a short description of the job?\"",
+        "Close with the callback window: \"Thank you. Someone will call you back by [time] tomorrow.\" Keep emergency advice outside the script and direct callers to the appropriate service instead."
+      ]
+    },
+    {
+      "heading": "Example shift and handoff deadline",
+      "paragraphs": [
+        "Example situation: a plumber covers Tuesday evening from 17:30 to 21:00, with a colleague as backup. Calls after 21:00 go to voicemail with the same greeting. The handoff deadline is 08:30 the next morning.",
+        "At 21:00 the person on cover sends the captured details to the office inbox and the backup. The office checks the list at 08:30, confirms which enquiries are bookings and calls each person back within the stated window.",
+        "This separates three states: staff available now, closed hours and next-morning follow-up. The caller always knows which one applies."
+      ]
+    },
+    {
+      "heading": "Checklist before you go live",
+      "paragraphs": [],
+      "items": [
+        "Write the greeting, questions and callback wording on one page",
+        "Name a cover person and a backup for each evening",
+        "Confirm forwarding settings for busy, unanswered and all calls",
+        "Agree the handoff deadline and where details are sent",
+        "Limit questions to the details staff need to act",
+        "Test the script with a colleague and time a sample call",
+        "Review captured calls weekly and update the wording"
+      ]
+    },
+    {
+      "heading": "Keep the script working",
+      "paragraphs": [
+        "Review the script after a few weeks. If callers keep asking the same question, add a short line that answers it without giving advice. If handoffs are late, move the deadline earlier or add a second check.",
+        "Keep a simple log of calls taken, whether they were passed on and whether the callback happened. That log shows where the rota or wording needs changing, and it keeps the after-hours cover useful rather than just a message service."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BT Business call forwarding for Cloud Voice",
+      "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/"
+    },
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "publishedAt": "2026-12-02",
+  "publication": "daily"
+}
