@@ -30,11 +30,12 @@ type Playback = 'waiting' | 'playing' | 'paused' | 'complete';
 
 interface CallFlowProps {
   source: string;
+  estimate?: boolean;
   initialIndustry?: CallFlowIndustry;
   onIndustryChange?: (industry: EnquiryIndustry) => void;
 }
 
-export default function CallFlow({ source, initialIndustry, onIndustryChange }: CallFlowProps) {
+export default function CallFlow({ source, estimate = false, initialIndustry, onIndustryChange }: CallFlowProps) {
   const industryInputId = useId();
   const consoleElement = useRef<HTMLDivElement>(null);
   const hasEntered = useRef(false);
@@ -120,7 +121,7 @@ export default function CallFlow({ source, initialIndustry, onIndustryChange }: 
 
   function requestSetup() {
     onIndustryChange?.(industry);
-    track('setup_cta_click', { page: source, industry: industry.slug, placement: 'call_flow' });
+    track('setup_cta_click', { page: source, industry: industry.slug, placement: 'call_flow', ...(estimate ? { intent: 'estimate' } : {}) });
   }
 
   const playbackLabel = {
@@ -288,7 +289,7 @@ export default function CallFlow({ source, initialIndustry, onIndustryChange }: 
           </div>
         )}
         <a className="nmc-button nmc-flow-cta" href="#setup" onClick={requestSetup}>
-          Ask about setup <ArrowRight aria-hidden="true" size={16} />
+          {estimate ? 'Get my estimate' : 'Ask about setup'} <ArrowRight aria-hidden="true" size={16} />
         </a>
       </div>
     </figure>

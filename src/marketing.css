@@ -19,11 +19,9 @@
 .nmc-menu a:hover, .nmc-menu a[aria-current] { color: #fff; }
 .nmc-menu .nmc-header-cta { display: inline-flex; gap: .4rem; align-items: center; padding: .7rem .85rem; border: 1px solid #6b8057; border-radius: .6rem; color: var(--nmc-lime); }
 .nmc-menu-toggle { display: none; padding: .5rem; }
-.nmc-hero { background: radial-gradient(ellipse at 68% 0%, #25334f 0%, #101521 46%, var(--nmc-bg) 78%); border-bottom: 1px solid var(--nmc-border); }
-.nmc-hero-grid { display: grid; grid-template-columns: 1.45fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(3.35rem, 6.5vw, 6rem); }
+.nmc-hero { background: radial-gradient(ellipse at 72% 0%, #233831 0%, #11191a 48%, var(--nmc-bg) 84%); border-bottom: 1px solid var(--nmc-border); }
 .nmc-kicker { margin-bottom: 1rem; color: var(--nmc-lime); font-size: .83rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
 .nmc-site h1 { font-size: clamp(2.75rem, 6.2vw, 5.6rem); line-height: 1; font-weight: 800; letter-spacing: -.066em; text-wrap: balance; }
-.nmc-hero h1 em { color: var(--nmc-lime); font-style: normal; }
 .nmc-site h2 { font-size: clamp(1.75rem, 3.5vw, 3rem); line-height: 1.1; font-weight: 750; letter-spacing: -.045em; text-wrap: balance; }
 .nmc-site h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.024em; }
 .nmc-intro { font-size: clamp(1.12rem, 1.7vw, 1.33rem); line-height: 1.62; color: var(--nmc-muted); max-width: 41rem; margin-block: 1.3rem; }
@@ -40,7 +38,7 @@
 .nmc-enquiry-details { font-size: .86rem; color: var(--nmc-muted); }
 .nmc-enquiry-details summary { padding-block: .38rem; cursor: pointer; }
 .nmc-enquiry-details label { display: block; margin: .2rem 0 .3rem; color: #fff; }
-.nmc-enquiry input, .nmc-calculator input { width: 100%; min-width: 0; border: 1px solid #555f77; border-radius: .6rem; background: #0c0f17; color: white; padding: .75rem .8rem; font-size: 1rem; }
+.nmc-enquiry input { width: 100%; min-width: 0; border: 1px solid #555f77; border-radius: .6rem; background: #0c0f17; color: white; padding: .75rem .8rem; font-size: 1rem; }
 .nmc-enquiry input[aria-invalid="true"] { border-color: #ffb1a9; }
 .nmc-enquiry .nmc-enquiry-error { margin: 0; color: #ffb1a9; font-size: .9rem; }
 .nmc-button { display: inline-flex; justify-content: center; align-items: center; gap: .5rem; width: fit-content; padding: .85rem 1.1rem; border: 1px solid transparent; border-radius: .6rem; background: var(--nmc-lime); color: #141e0d; font-size: 1rem; font-weight: 800; text-decoration: none; white-space: normal; }
@@ -50,10 +48,7 @@
 .nmc-section { padding-block: clamp(3.3rem, 7vw, 6rem); }
 #how-it-works { padding-block-start: clamp(2.8rem, 4vw, 4rem); }
 .nmc-section-heading { max-width: 38rem; }
-.nmc-section-heading p, .nmc-steps p, .nmc-closing p, .nmc-price dt { margin-top: .75rem; line-height: 1.65; color: var(--nmc-muted); }
-.nmc-steps { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2rem; gap: 1.25rem; }
-.nmc-steps > div { padding: 1.4rem; background: var(--nmc-panel); border: 1px solid var(--nmc-border); border-radius: .9rem; }
-.nmc-steps svg { color: var(--nmc-lime); margin-bottom: 1rem; }
+.nmc-section-heading p, .nmc-closing p, .nmc-price dt { margin-top: .75rem; line-height: 1.65; color: var(--nmc-muted); }
 .nmc-service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin-top: 2rem; }
 .nmc-service-grid article { display: flex; flex-direction: column; align-items: start; padding: clamp(1.15rem, 2.4vw, 1.55rem); border: 1px solid var(--nmc-border); border-radius: .85rem; background: #141b20; }
 .nmc-service-icon { display: grid; width: 2.45rem; aspect-ratio: 1; place-items: center; margin-bottom: .95rem; border: 1px solid #56705e; border-radius: .58rem; color: var(--nmc-lime); background: #223329; }
@@ -63,11 +58,6 @@
 .nmc-band { background: #11141d; border-block: 1px solid var(--nmc-border); }
 .nmc-profit-grid, .nmc-price, .nmc-faq { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
 .nmc-footnote { font-size: .83rem; }
-.nmc-calculator { display: grid; gap: .9rem; }
-.nmc-calculator-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
-.nmc-calculator-fields label { display: grid; align-content: space-between; gap: .4rem; font-size: .85rem; color: var(--nmc-muted); }
-.nmc-calculator output { display: grid; gap: .2rem; padding: 1rem; background: #192718; border-radius: .65rem; color: #e7f8e0; font-size: .89rem; }
-.nmc-calculator output strong { color: var(--nmc-lime); font-size: 2rem; line-height: 1.15; }
 .nmc-industry-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin-block: 1.65rem .7rem; }
 .nmc-industry-grid a { display: flex; min-height: 3.3rem; align-items: center; justify-content: space-between; gap: .55rem; padding: .8rem .9rem; line-height: 1.25; border: 1px solid var(--nmc-border); border-radius: .6rem; background: var(--nmc-panel); font-weight: 650; }
 .nmc-industry-grid a:hover { border-color: var(--nmc-lime); }
@@ -112,14 +102,13 @@
 .nmc-source a { text-decoration: underline; text-underline-offset: .2em; color: var(--nmc-lime); }
 
 @media (max-width: 52rem) {
-  .nmc-hero-grid, .nmc-profit-grid, .nmc-price, .nmc-faq, .nmc-guide-grid { grid-template-columns: 1fr; }
+  .nmc-profit-grid, .nmc-price, .nmc-faq, .nmc-guide-grid { grid-template-columns: 1fr; }
   .nmc-service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nmc-guide { padding-top: 1.2rem; }
   .nmc-guide .nmc-breadcrumb { margin-bottom: 1.1rem; }
   .nmc-guide-heading { gap: 1rem; }
   .nmc-guide-heading .nmc-intro { margin-block: .8rem .45rem; font-size: 1.05rem; line-height: 1.5; }
   .nmc-guide-heading .nmc-quiet-link { margin-top: .3rem; }
-  .nmc-desktop-break { display: none; }
   .nmc-header-inner { flex-wrap: wrap; }
   .nmc-menu-toggle { display: block; margin-left: auto; }
   .nmc-menu { display: none; flex-basis: 100%; align-items: stretch; flex-direction: column; gap: 0; padding: 0 0 .8rem; }
@@ -130,11 +119,11 @@
 
 @media (max-width: 37rem) {
   .nmc-shell { width: calc(100% - 2rem); }
-  .nmc-steps, .nmc-service-grid, .nmc-footer-main { grid-template-columns: 1fr; }
+  .nmc-service-grid, .nmc-footer-main { grid-template-columns: 1fr; }
   .nmc-industry-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nmc-closing { flex-direction: column; align-items: flex-start; }
 }
 
 @media (max-width: 22rem) {
-  .nmc-calculator-fields, .nmc-industry-grid { grid-template-columns: 1fr; }
+  .nmc-industry-grid { grid-template-columns: 1fr; }
 }

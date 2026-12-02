@@ -5,10 +5,11 @@ import { track } from '@vercel/analytics';
 import { enquiryMessage, normaliseContact, salesEmail, whatsAppLink } from '../src/enquiry';
 import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
 
-export default function SetupEnquiry({ source, industry, service }: {
+export default function SetupEnquiry({ source, industry, service, estimate = false }: {
   source: string;
   industry?: EnquiryIndustry;
   service?: EnquiryService;
+  estimate?: boolean;
 }) {
   const inputId = useId();
   const hintId = useId();
@@ -16,7 +17,7 @@ export default function SetupEnquiry({ source, industry, service }: {
   const contactDetails = useRef<HTMLDetailsElement>(null);
   const [contact, setContact] = useState('');
   const [error, setError] = useState(false);
-  const directMessage = enquiryMessage(source, { industry, service });
+  const directMessage = enquiryMessage(source, { industry, service, estimate });
   const directLink = whatsAppLink(directMessage);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -29,30 +30,37 @@ export default function SetupEnquiry({ source, industry, service }: {
       return;
     }
 
-    const message = enquiryMessage(source, { contact: validContact ?? undefined, industry, service });
+    const message = enquiryMessage(source, { contact: validContact ?? undefined, industry, service, estimate });
     const href = whatsAppLink(message);
     if (!href) return;
     track('whatsapp_enquiry_open', {
       page: source,
       ...(industry ? { industry: industry.slug } : {}),
       ...(service ? { service: service.slug } : {}),
+      ...(estimate ? { intent: 'estimate', placement: 'hero' } : {}),
       contact_added: Boolean(validContact),
     });
     window.location.assign(href);
   }
 
   return (
-    <section className="nmc-enquiry" id="setup" aria-labelledby="setup-heading">
-      <MessageCircle aria-hidden="true" className="nmc-enquiry-icon" />
-      <h2 id="setup-heading">Request a setup</h2>
+    <section className={estimate ? 'nmc-enquiry nmc-enquiry-estimate' : 'nmc-enquiry'} id="setup" aria-labelledby="setup-heading">
+      {!estimate && <MessageCircle aria-hidden="true" className="nmc-enquiry-icon" />}
+      <h2 id="setup-heading" className={estimate ? 'sr-only' : undefined}>{estimate ? 'Missed-call estimate' : 'Request a setup'}</h2>
       {directLink ? (
         <>
-          <p>{service ? <>Ask us about <strong>{service.name.toLowerCase()}</strong> for your business.</> : 'Tell us which calls you miss. We’ll show you what the AI receptionist could handle.'}</p>
+          {service ? (
+            <p>Ask us about <strong>{service.name.toLowerCase()}</strong> for your business.</p>
+          ) : !estimate && (
+            <p>Tell us which calls you miss. We’ll show you what the AI receptionist could handle.</p>
+          )}
           <form onSubmit={handleSubmit} className="nmc-enquiry-form">
             <button className="nmc-button" type="submit" aria-describedby={hintId}>
-              Continue in WhatsApp <ArrowUpRight aria-hidden="true" size={19} />
+              {estimate ? 'Get my missed-call estimate' : 'Continue in WhatsApp'} <ArrowUpRight aria-hidden="true" size={19} />
             </button>
-            <p id={hintId} className="nmc-enquiry-hint">Tap Send in WhatsApp to share your request.</p>
+            <p id={hintId} className="nmc-enquiry-hint">
+              {estimate ? 'Opens WhatsApp. Tap Send to ask for your estimate.' : 'Tap Send in WhatsApp to share your request.'}
+            </p>
             <details className="nmc-enquiry-details" ref={contactDetails}>
               <summary>Add a callback number or email</summary>
               <label htmlFor={inputId}>Phone number or email</label>
@@ -74,7 +82,7 @@ export default function SetupEnquiry({ source, industry, service }: {
               {error && <p id={errorId} role="alert" className="nmc-enquiry-error">Enter a valid phone number or email address.</p>}
             </details>
           </form>
-          <a className="nmc-enquiry-noscript" href={directLink}>Open WhatsApp to ask about setup</a>
+          <a className="nmc-enquiry-noscript" href={directLink}>{estimate ? 'Open WhatsApp to get an estimate' : 'Open WhatsApp to ask about setup'}</a>
         </>
       ) : (
         <p>Email <a href={`mailto:${salesEmail}?body=${encodeURIComponent(directMessage)}`}>{salesEmail}</a> to ask about your call setup.</p>

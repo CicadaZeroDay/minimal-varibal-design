@@ -1,3 +1,5 @@
+import { pounds, type EstimateFigures } from './contribution';
+
 export const salesEmail = 'sales@nomissedcalls.uk';
 export const salesPhone = '+44 7476 947803';
 
@@ -21,14 +23,27 @@ export function normaliseContact(value: string) {
   return /^(?:\+\d{8,15}|0\d{9,10})$/.test(phone) ? phone : null;
 }
 
-export function enquiryMessage(
-  source: string,
-  { contact, industry, service }: { contact?: string; industry?: EnquiryIndustry; service?: EnquiryService },
-) {
+export interface EnquiryDetails {
+  contact?: string;
+  industry?: EnquiryIndustry;
+  service?: EnquiryService;
+  estimate?: boolean;
+  figures?: EstimateFigures;
+}
+
+export function enquiryMessage(source: string, { contact, industry, service, estimate, figures }: EnquiryDetails) {
   return [
-    "Hi, I'm interested in setting up an AI receptionist for my business.",
+    estimate
+      ? 'Hi, could you help me estimate the value of missed calls for my business?'
+      : "Hi, I'm interested in setting up an AI receptionist for my business.",
     ...(industry ? [`Industry: ${industry.name}`] : []),
     ...(service ? [`Service: ${service.name}`] : []),
+    ...(figures ? [
+      'My estimate inputs (including any assumptions):',
+      `Missed enquiries per month: ${figures.leadCount}`,
+      `Share becoming paid jobs: ${figures.conversionPercent}%`,
+      `Profit per paid job after direct costs: ${pounds.format(figures.contributionPerJob)}`,
+    ] : []),
     ...(contact ? [`My contact details are ${contact}.`] : []),
     `Page: ${source}`,
   ].join('\n');

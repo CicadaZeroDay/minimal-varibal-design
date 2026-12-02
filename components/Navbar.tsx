@@ -6,6 +6,7 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const [mobileOpen, setMobileOpen] = useState(false);
   const home = pathname === '/';
+  const estimate = home || pathname === '/industries/plumbers';
   const onArticle = pathname.startsWith('/blog/') && pathname !== '/blog/';
   const setup = home || pathname.startsWith('/industries') || onArticle ? '#setup' : '/#setup';
 
@@ -33,7 +34,7 @@ export default function Navbar() {
           <a href={home ? '#pricing' : '/#pricing'} onClick={() => setMobileOpen(false)}>Pricing</a>
           <a href="/blog" aria-current={pathname === '/blog' ? 'page' : undefined}>Blog</a>
           <a href={setup} className="nmc-header-cta" onClick={() => setMobileOpen(false)}>
-            Request a setup <ArrowUpRight aria-hidden="true" size={16} />
+            {estimate ? 'Get an estimate' : 'Request a setup'} <ArrowUpRight aria-hidden="true" size={16} />
           </a>
         </nav>
       </div>

@@ -1,19 +1,14 @@
-import { ArrowUpRight, CalendarCheck, ClipboardList, PhoneCall, Play } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import SetupEnquiry from '../components/SetupEnquiry';
+import OfferHero, { OfferSteps } from '../components/OfferHero';
 import IndustryLinks from '../components/IndustryLinks';
 import ContributionCalculator from '../components/ContributionCalculator';
 import CallFlow from '../components/CallFlow';
 import Services from '../components/Services';
+import { answeringPrice, pounds } from '../src/contribution';
 import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
-
-const setupSteps = [
-  { icon: PhoneCall, heading: 'Choose when we pick up', copy: 'Keep the business number your customers already know. Divert calls when you are busy, closed or unable to answer. Your team can continue picking up as usual.' },
-  { icon: ClipboardList, heading: 'Tell us what to ask', copy: 'We set up a greeting, approved answers and the details you need to follow up. For example, the caller’s name, number, postcode and what they need help with.' },
-  { icon: CalendarCheck, heading: 'Get the details and follow up', copy: 'Your team gets a summary and a callback number. Depending on your setup, the receptionist can also request a slot or transfer calls to the right person.' },
-];
 
 const questions = [
   ['Can I keep my existing business number?', 'Yes. Customers keep calling the same number. We help you set up call forwarding with your phone provider for the hours or situations you want covered.'],
@@ -31,46 +26,38 @@ export default function Home() {
       <Navbar />
       <main>
         <section className="nmc-hero">
-          <div className="nmc-shell nmc-hero-grid">
-            <div>
-              <p className="nmc-kicker">AI receptionist for UK businesses</p>
-              <h1>Give every caller<br className="nmc-desktop-break" /> a chance to <em>book.</em></h1>
-              <p className="nmc-intro">Keep your business number. When you’re busy or closed, the AI receptionist answers, captures what the caller needs and sends the details to your team.</p>
-              <a className="nmc-quiet-link" href="#how-it-works"><Play aria-hidden="true" size={16} /> Watch the call flow</a>
-            </div>
-            <SetupEnquiry source="/" industry={interestedIndustry} service={interestedService} />
+          <div className="nmc-shell nmc-offer-shell">
+            <OfferHero
+              source="/"
+              category="AI call answering for UK businesses"
+              headline={<>Turn missed calls into <em>enquiries.</em></>}
+              description="Keep your number. We answer when you’re busy and send your team the caller’s details."
+              industry={interestedIndustry}
+              service={interestedService}
+            />
           </div>
         </section>
 
         <section className="nmc-section nmc-shell" id="how-it-works">
           <div className="nmc-section-heading">
-            <h2>While you work, the next call moves forward.</h2>
-            <p>Pick a business to see what the agent asks and what happens for the caller and your team.</p>
+            <h2>See how we handle a call</h2>
+            <p>Pick your industry to see what we ask and what your team gets.</p>
           </div>
-          <CallFlow source="/" onIndustryChange={setInterestedIndustry} />
-          <div className="nmc-steps">
-            {setupSteps.map(({ icon: Icon, heading, copy }) => (
-              <div key={heading}>
-                <Icon aria-hidden="true" size={25} />
-                <h3>{heading}</h3>
-                <p>{copy}</p>
-              </div>
-            ))}
-          </div>
+          <CallFlow source="/" estimate onIndustryChange={setInterestedIndustry} />
+          <OfferSteps />
         </section>
-
-        <Services onSelect={setInterestedService} />
 
         <section id="profit">
           <div className="nmc-section nmc-shell nmc-profit-grid">
             <div className="nmc-section-heading">
-              <h2>What are missed calls worth to your business?</h2>
-              <p>Start with new enquiries you currently miss. Count the jobs that actually go ahead, subtract their direct costs and then deduct the cost of answering the calls.</p>
-              <p className="nmc-footnote">Illustrative figures. Use your own conversion rate and costs. Allow separately for setup fees, tax and any other overheads.</p>
+              <h2>How many jobs would cover the cost?</h2>
+              <p>Enter your numbers to see what the extra work could add after the answering fee.</p>
             </div>
-            <ContributionCalculator />
+            <ContributionCalculator source="/" industry={interestedIndustry} service={interestedService} />
           </div>
         </section>
+
+        <Services onSelect={setInterestedService} />
 
         <section className="nmc-section nmc-shell" id="industries">
           <div className="nmc-section-heading">
@@ -85,11 +72,12 @@ export default function Home() {
           <div className="nmc-section nmc-shell nmc-price">
             <div className="nmc-section-heading">
               <h2>Pricing</h2>
-              <p>Tell us how you take calls today. We’ll confirm which features fit and what the setup will cost before you decide.</p>
+              <p>We agree your call coverage and any integrations before setup.</p>
             </div>
             <dl>
-              <div><dt>Monthly</dt><dd>£399 per month + £450 setup</dd></div>
-              <div><dt>Annual</dt><dd>£2,500 per year, setup included</dd></div>
+              <div><dt>First month</dt><dd>{pounds.format(answeringPrice.monthly + answeringPrice.setup)} <small>{pounds.format(answeringPrice.monthly)} service + {pounds.format(answeringPrice.setup)} setup</small></dd></div>
+              <div><dt>Ongoing monthly</dt><dd>{pounds.format(answeringPrice.monthly)} per month</dd></div>
+              <div><dt>Annual, setup included</dt><dd>{pounds.format(answeringPrice.annual)} per year</dd></div>
             </dl>
           </div>
         </section>
@@ -108,10 +96,10 @@ export default function Home() {
 
         <section className="nmc-closing nmc-shell">
           <div>
-            <h2>Cover the calls your team can’t get to.</h2>
-            <p>Tell us how your business answers the phone. We’ll talk through the simplest setup.</p>
+            <h2>What could your missed calls be worth?</h2>
+            <p>Tell us which calls you miss and we’ll work it out with you.</p>
           </div>
-          <a className="nmc-button" href="#setup">Request a setup <ArrowUpRight aria-hidden="true" size={19} /></a>
+          <a className="nmc-button" href="#setup">Get my missed-call estimate <ArrowUpRight aria-hidden="true" size={19} /></a>
         </section>
       </main>
       <Footer />

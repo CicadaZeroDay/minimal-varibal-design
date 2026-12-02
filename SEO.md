@@ -28,6 +28,8 @@ The guides use the target terms naturally in the page title, copy and relevant i
 
 Every industry guide puts the WhatsApp action near the opening, including on small screens. The home page and all ten guides show the caller, the questions the AI receptionist asks and what a customer or business can do next. The home page also lets visitors choose a service, from call answering to conditional payments. The WhatsApp message includes the page and any selected industry and service. The visitor can add a callback number or email when they want the team to use a different contact.
 
+The home page and plumber guide lead with a missed-call estimate. Their calculators show the first month with the setup fee, the ongoing monthly cost and the number of additional paid jobs needed to cover each. Visitors can include their figures in the WhatsApp draft.
+
 The design matches the action to the visitor’s intent and asks for contact details only when useful. [Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), [Google landing page guidance](https://support.google.com/google-ads/answer/6238826?hl=en), [GOV.UK form design](https://www.gov.uk/service-manual/design/form-structure)
 
 | Stage | Where to measure |
@@ -39,4 +41,4 @@ The design matches the action to the visitor’s intent and asks for contact det
 | WhatsApp opened | Vercel Analytics `whatsapp_enquiry_open` |
 | Enquiry received | Messages in the WhatsApp inbox, grouped using the page line where present |
 
-Custom analytics events contain the page and selected industry or service slug where available. The WhatsApp open event also records whether the visitor added a contact. The actual contact stays in the WhatsApp message. Count received messages separately from chat opens when assessing conversion. [Vercel custom events](https://vercel.com/docs/analytics/custom-events)
+Custom events contain the page and selected industry or service slug where available. The WhatsApp open event records whether the form included a contact and distinguishes estimate requests from the hero and calculator. Contact details and calculation inputs stay in the WhatsApp draft. Count received messages separately from chat opens when assessing conversion. [Vercel custom events](https://vercel.com/docs/analytics/custom-events)
