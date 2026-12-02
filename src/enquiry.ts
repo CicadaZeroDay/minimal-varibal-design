@@ -6,6 +6,11 @@ export interface EnquiryIndustry {
   name: string;
 }
 
+export interface EnquiryService {
+  slug: string;
+  name: string;
+}
+
 export function normaliseContact(value: string) {
   const contact = value.trim();
   if (contact.length > 160) return null;
@@ -16,10 +21,14 @@ export function normaliseContact(value: string) {
   return /^(?:\+\d{8,15}|0\d{9,10})$/.test(phone) ? phone : null;
 }
 
-export function enquiryMessage(source: string, contact?: string, industry?: string) {
+export function enquiryMessage(
+  source: string,
+  { contact, industry, service }: { contact?: string; industry?: EnquiryIndustry; service?: EnquiryService },
+) {
   return [
     "Hi, I'm interested in setting up an AI receptionist for my business.",
-    ...(industry ? [`Industry: ${industry}`] : []),
+    ...(industry ? [`Industry: ${industry.name}`] : []),
+    ...(service ? [`Service: ${service.name}`] : []),
     ...(contact ? [`My contact details are ${contact}.`] : []),
     `Page: ${source}`,
   ].join('\n');

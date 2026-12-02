@@ -1,3 +1,5 @@
+import { moreCallFlowIndustries } from './call-flow-more-industries';
+
 export interface CallFlowRoute {
   label: string;
   question: string;
@@ -127,4 +129,5 @@ export const callFlowIndustries: CallFlowIndustry[] = [
       team: 'The branch has the property postcode and can arrange the valuation.',
     },
   },
+  ...moreCallFlowIndustries,
 ];

@@ -3,16 +3,21 @@ import type { FormEvent } from 'react';
 import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import { track } from '@vercel/analytics';
 import { enquiryMessage, normaliseContact, salesEmail, whatsAppLink } from '../src/enquiry';
-import type { EnquiryIndustry } from '../src/enquiry';
+import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
 
-export default function SetupEnquiry({ source, industry }: { source: string; industry?: EnquiryIndustry }) {
+export default function SetupEnquiry({ source, industry, service }: {
+  source: string;
+  industry?: EnquiryIndustry;
+  service?: EnquiryService;
+}) {
   const inputId = useId();
   const hintId = useId();
   const errorId = useId();
   const contactDetails = useRef<HTMLDetailsElement>(null);
   const [contact, setContact] = useState('');
   const [error, setError] = useState(false);
-  const directLink = whatsAppLink(enquiryMessage(source, undefined, industry?.name));
+  const directMessage = enquiryMessage(source, { industry, service });
+  const directLink = whatsAppLink(directMessage);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -24,12 +29,13 @@ export default function SetupEnquiry({ source, industry }: { source: string; ind
       return;
     }
 
-    const message = enquiryMessage(source, validContact ?? undefined, industry?.name);
+    const message = enquiryMessage(source, { contact: validContact ?? undefined, industry, service });
     const href = whatsAppLink(message);
     if (!href) return;
     track('whatsapp_enquiry_open', {
       page: source,
       ...(industry ? { industry: industry.slug } : {}),
+      ...(service ? { service: service.slug } : {}),
       contact_added: Boolean(validContact),
     });
     window.location.assign(href);
@@ -41,7 +47,7 @@ export default function SetupEnquiry({ source, industry }: { source: string; ind
       <h2 id="setup-heading">Request a setup</h2>
       {directLink ? (
         <>
-          <p>Tell us which calls you miss. We’ll show you what the AI receptionist could handle.</p>
+          <p>{service ? <>Ask us about <strong>{service.name.toLowerCase()}</strong> for your business.</> : 'Tell us which calls you miss. We’ll show you what the AI receptionist could handle.'}</p>
           <form onSubmit={handleSubmit} className="nmc-enquiry-form">
             <button className="nmc-button" type="submit" aria-describedby={hintId}>
               Continue in WhatsApp <ArrowUpRight aria-hidden="true" size={19} />
@@ -71,7 +77,7 @@ export default function SetupEnquiry({ source, industry }: { source: string; ind
           <a className="nmc-enquiry-noscript" href={directLink}>Open WhatsApp to ask about setup</a>
         </>
       ) : (
-        <p>Email <a href={`mailto:${salesEmail}`}>{salesEmail}</a> to ask about your call setup.</p>
+        <p>Email <a href={`mailto:${salesEmail}?body=${encodeURIComponent(directMessage)}`}>{salesEmail}</a> to ask about your call setup.</p>
       )}
     </section>
   );

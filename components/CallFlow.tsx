@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import {
   ArrowRight,
@@ -35,6 +35,7 @@ interface CallFlowProps {
 }
 
 export default function CallFlow({ source, initialIndustry, onIndustryChange }: CallFlowProps) {
+  const industryInputId = useId();
   const consoleElement = useRef<HTMLDivElement>(null);
   const hasEntered = useRef(false);
   const [industry, setIndustry] = useState(initialIndustry ?? callFlowIndustries[0]);
@@ -144,19 +145,37 @@ export default function CallFlow({ source, initialIndustry, onIndustryChange }: 
         {initialIndustry ? (
           <p className="nmc-flow-example-label">{industry.name} call example</p>
         ) : (
-          <div className="nmc-flow-picker" role="group" aria-label="Choose your industry">
-            {callFlowIndustries.map((option) => (
-              <button
-                key={option.slug}
-                type="button"
+          <>
+            <div className="nmc-flow-picker" role="group" aria-label="Choose your industry">
+              {callFlowIndustries.map((option) => (
+                <button
+                  key={option.slug}
+                  type="button"
+                  disabled={!ready}
+                  aria-pressed={option.slug === industry.slug}
+                  onClick={() => selectIndustry(option)}
+                >
+                  {option.name}
+                </button>
+              ))}
+            </div>
+            <div className="nmc-flow-mobile-picker">
+              <label htmlFor={industryInputId}>Choose your industry</label>
+              <select
+                id={industryInputId}
                 disabled={!ready}
-                aria-pressed={option.slug === industry.slug}
-                onClick={() => selectIndustry(option)}
+                value={industry.slug}
+                onChange={(event) => {
+                  const option = callFlowIndustries.find((item) => item.slug === event.target.value);
+                  if (option) selectIndustry(option);
+                }}
               >
-                {option.name}
-              </button>
-            ))}
-          </div>
+                {callFlowIndustries.map((option) => (
+                  <option key={option.slug} value={option.slug}>{option.name}</option>
+                ))}
+              </select>
+            </div>
+          </>
         )}
         <button className="nmc-flow-playback" disabled={!ready} type="button" onClick={togglePlayback}>
           <PlaybackIcon aria-hidden="true" size={15} />

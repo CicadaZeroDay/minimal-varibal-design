@@ -15,6 +15,7 @@ export default function Footer() {
             <p>AI call answering for UK businesses.</p>
           </div>
           <nav aria-label="Footer navigation">
+            <a href="/#services">Services</a>
             <a href="/#how-it-works">How it works</a>
             <a href="/industries">Industry guides</a>
             <a href="/blog">Blog</a>

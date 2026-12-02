@@ -27,6 +27,7 @@ export default function Navbar() {
           {mobileOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
         <nav id="site-menu" className={mobileOpen ? 'nmc-menu nmc-menu-open' : 'nmc-menu'} aria-label="Main navigation">
+          <a href={home ? '#services' : '/#services'} onClick={() => setMobileOpen(false)}>Services</a>
           <a href={home ? '#how-it-works' : '/#how-it-works'} onClick={() => setMobileOpen(false)}>How it works</a>
           <a href="/industries" aria-current={pathname === '/industries' ? 'page' : undefined}>Industries</a>
           <a href={home ? '#pricing' : '/#pricing'} onClick={() => setMobileOpen(false)}>Pricing</a>

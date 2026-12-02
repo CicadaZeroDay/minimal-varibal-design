@@ -6,7 +6,8 @@ import SetupEnquiry from '../components/SetupEnquiry';
 import IndustryLinks from '../components/IndustryLinks';
 import ContributionCalculator from '../components/ContributionCalculator';
 import CallFlow from '../components/CallFlow';
-import type { EnquiryIndustry } from '../src/enquiry';
+import Services from '../components/Services';
+import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
 
 const setupSteps = [
   { icon: PhoneCall, heading: 'Choose when we pick up', copy: 'Keep the business number your customers already know. Divert calls when you are busy, closed or unable to answer. Your team can continue picking up as usual.' },
@@ -23,6 +24,7 @@ const questions = [
 
 export default function Home() {
   const [interestedIndustry, setInterestedIndustry] = useState<EnquiryIndustry>();
+  const [interestedService, setInterestedService] = useState<EnquiryService>();
 
   return (
     <div className="nmc-site">
@@ -36,7 +38,7 @@ export default function Home() {
               <p className="nmc-intro">Keep your business number. When you’re busy or closed, the AI receptionist answers, captures what the caller needs and sends the details to your team.</p>
               <a className="nmc-quiet-link" href="#how-it-works"><Play aria-hidden="true" size={16} /> Watch the call flow</a>
             </div>
-            <SetupEnquiry source="/" industry={interestedIndustry} />
+            <SetupEnquiry source="/" industry={interestedIndustry} service={interestedService} />
           </div>
         </section>
 
@@ -57,7 +59,9 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="nmc-band" id="profit">
+        <Services onSelect={setInterestedService} />
+
+        <section id="profit">
           <div className="nmc-section nmc-shell nmc-profit-grid">
             <div className="nmc-section-heading">
               <h2>What are missed calls worth to your business?</h2>

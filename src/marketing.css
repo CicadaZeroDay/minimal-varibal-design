@@ -9,7 +9,7 @@
 
 .nmc-site { background: var(--nmc-bg); color: #fff; }
 .nmc-shell { width: min(100% - 3rem, var(--nmc-width)); margin-inline: auto; }
-.nmc-site :is(a, button, input, summary):focus-visible, .nmc-header :is(a, button):focus-visible, .nmc-footer a:focus-visible { outline: 3px solid var(--nmc-lime); outline-offset: 4px; }
+.nmc-site :is(a, button, input, select, summary):focus-visible, .nmc-header :is(a, button):focus-visible, .nmc-footer a:focus-visible { outline: 3px solid var(--nmc-lime); outline-offset: 4px; }
 .nmc-site [id] { scroll-margin-top: 5.75rem; }
 .nmc-header { position: sticky; top: 0; z-index: 50; background: #0a0a0bf7; border-bottom: 1px solid var(--nmc-border); color: #fff; }
 .nmc-header-inner { display: flex; min-height: 4.5rem; align-items: center; justify-content: space-between; gap: 1rem; }
@@ -54,6 +54,12 @@
 .nmc-steps { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2rem; gap: 1.25rem; }
 .nmc-steps > div { padding: 1.4rem; background: var(--nmc-panel); border: 1px solid var(--nmc-border); border-radius: .9rem; }
 .nmc-steps svg { color: var(--nmc-lime); margin-bottom: 1rem; }
+.nmc-service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin-top: 2rem; }
+.nmc-service-grid article { display: flex; flex-direction: column; align-items: start; padding: clamp(1.15rem, 2.4vw, 1.55rem); border: 1px solid var(--nmc-border); border-radius: .85rem; background: #141b20; }
+.nmc-service-icon { display: grid; width: 2.45rem; aspect-ratio: 1; place-items: center; margin-bottom: .95rem; border: 1px solid #56705e; border-radius: .58rem; color: var(--nmc-lime); background: #223329; }
+.nmc-service-grid article p { margin-block: .58rem 1rem; color: var(--nmc-muted); line-height: 1.55; }
+.nmc-service-grid article a { margin-top: auto; }
+.nmc-service-grid article a svg { flex: none; }
 .nmc-band { background: #11141d; border-block: 1px solid var(--nmc-border); }
 .nmc-profit-grid, .nmc-price, .nmc-faq { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
 .nmc-footnote { font-size: .83rem; }
@@ -107,6 +113,7 @@
 
 @media (max-width: 52rem) {
   .nmc-hero-grid, .nmc-profit-grid, .nmc-price, .nmc-faq, .nmc-guide-grid { grid-template-columns: 1fr; }
+  .nmc-service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nmc-guide { padding-top: 1.2rem; }
   .nmc-guide .nmc-breadcrumb { margin-bottom: 1.1rem; }
   .nmc-guide-heading { gap: 1rem; }
@@ -123,7 +130,7 @@
 
 @media (max-width: 37rem) {
   .nmc-shell { width: calc(100% - 2rem); }
-  .nmc-steps, .nmc-footer-main { grid-template-columns: 1fr; }
+  .nmc-steps, .nmc-service-grid, .nmc-footer-main { grid-template-columns: 1fr; }
   .nmc-industry-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nmc-closing { flex-direction: column; align-items: flex-start; }
 }
