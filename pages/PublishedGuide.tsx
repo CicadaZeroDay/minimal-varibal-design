@@ -40,8 +40,19 @@ export default function PublishedGuide({ article }: { article: GuideArticle }) {
             <p className="nmc-guide-byline">No Missed Calls · <time dateTime={article.publishedAt}>{dateFormat.format(new Date(article.publishedAt))}</time></p>
           </header>
 
-          {article.sections.map(({ heading, paragraphs, items }) => (
-            <section className="nmc-guide-section" key={heading}>
+          <details className="nmc-guide-contents">
+            <summary>In this guide</summary>
+            <nav aria-label="In this guide">
+              <ul>
+                {article.sections.map(({ heading }, index) => (
+                  <li key={heading}><a href={`#guide-section-${index + 1}`}>{heading}</a></li>
+                ))}
+              </ul>
+            </nav>
+          </details>
+
+          {article.sections.map(({ heading, paragraphs, items }, index) => (
+            <section className="nmc-guide-section" id={`guide-section-${index + 1}`} key={heading}>
               <h2>{heading}</h2>
               {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               {items?.length ? <ul>{items.map((item) => <li key={item}>{item}</li>)}</ul> : null}

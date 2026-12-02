@@ -13,6 +13,30 @@
   color: var(--nmc-muted);
 }
 
+.nmc-guide-contents {
+  margin-top: 1.4rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--nmc-border);
+  border-radius: .65rem;
+  background: var(--nmc-panel);
+}
+
+.nmc-guide-contents summary {
+  padding-block: .75rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.nmc-guide-contents ul { padding-bottom: .65rem; }
+
+.nmc-guide-contents a {
+  display: block;
+  padding-block: .35rem;
+  color: var(--nmc-lime);
+}
+
+.nmc-guide-contents a:hover { text-decoration: underline; }
+
 .nmc-published-guide .nmc-guide-section ul {
   margin: .7rem 0 0 1.25rem;
   list-style: disc;

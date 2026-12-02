@@ -5,16 +5,16 @@ import type { EnquiryIndustry, EnquiryService } from '../src/enquiry';
 import '../src/offer.css';
 
 const previewSteps = [
-  { name: 'Call forwarded', icon: PhoneForwarded, duration: 1050 },
-  { name: 'Details captured', icon: ClipboardCheck, duration: 1350 },
-  { name: 'Callback ready', icon: Check, duration: 750 },
+  { name: 'Call forwarded', icon: PhoneForwarded, duration: 1050, title: 'Incoming call', detail: 'Forwarded from your number' },
+  { name: 'Details captured', icon: ClipboardCheck, duration: 1350, title: 'Boiler service', detail: 'RG1 · Callback requested' },
+  { name: 'Callback ready', icon: Check, duration: 750, title: 'Boiler service', detail: 'RG1 · Sent to your team' },
 ];
 const finalStep = previewSteps.length - 1;
 const reducedMotion = '(prefers-reduced-motion: reduce)';
 
 function CallPreview() {
   const element = useRef<HTMLElement>(null);
-  const [stage, setStage] = useState(0);
+  const [stage, setStage] = useState(finalStep);
   const [playing, setPlaying] = useState(false);
   const [paused, setPaused] = useState(false);
   const [ready, setReady] = useState(false);
@@ -38,7 +38,10 @@ function CallPreview() {
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
       observer.disconnect();
-      if (!preference.matches) setPlaying(true);
+      if (!preference.matches) {
+        setStage(0);
+        setPlaying(true);
+      }
     }, { threshold: 0.45 });
     observer.observe(figure);
 
@@ -69,6 +72,7 @@ function CallPreview() {
   }
 
   const PlaybackIcon = playing ? Pause : paused ? Play : RotateCcw;
+  const { icon: StatusIcon, title, detail } = previewSteps[stage];
 
   return (
     <figure className="nmc-offer-motion" ref={element} data-offer-motion="" data-stage={stage} data-playing={playing}>
@@ -90,10 +94,10 @@ function CallPreview() {
       <div className="nmc-offer-motion-result">
         <img src="/plumber-call-flow.webp" width="900" height="675" loading="lazy" decoding="async" alt="" />
         <div>
-          <strong>Boiler service</strong>
-          <span>RG1 · Callback requested</span>
+          <strong>{title}</strong>
+          <span>{detail}</span>
         </div>
-        <Check aria-hidden="true" className="nmc-offer-motion-check" size={20} />
+        <StatusIcon aria-hidden="true" className="nmc-offer-motion-check" size={20} />
       </div>
     </figure>
   );
