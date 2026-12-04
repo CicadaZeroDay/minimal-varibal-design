@@ -1,0 +1,81 @@
+{
+  "slug": "electrician-eicr-booking-call-checklist",
+  "title": "An EICR booking call checklist for electricians",
+  "description": "A practical EICR booking call checklist for electricians: capture the right details, handle multiple addresses and pass the enquiry to the electrician to confirm.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What an EICR booking call checklist should capture",
+      "paragraphs": [
+        "An EICR booking call checklist is a short list of details your team takes on the first call so an electrician can quote and schedule an Electrical Installation Condition Report without ringing the customer back for basics. The aim is a complete enquiry, not a confirmed booking. The electrician still confirms scope, price and availability.",
+        "NICEIC describes an EICR as a report on the safety and condition of an electrical installation. Keep technical questions for the electrician rather than answering them on the call.",
+        "The ICO advises collecting and holding only the personal data needed for a specific purpose. Keep the checklist to what your staff need to act on the enquiry."
+      ]
+    },
+    {
+      "heading": "A caller example with several addresses",
+      "paragraphs": [
+        "Example: a letting agent calls about EICRs for three flats in one building and a separate office unit. A weak call notes one address and a vague request. A better call captures each property separately, who is authorised to approve the work, and when access is possible.",
+        "This example is invented to show the workflow. It is not a customer case study.",
+        "With several addresses, treat each one as its own line on the enquiry so the electrician can confirm scope and price per property."
+      ],
+      "items": [
+        "Property address for each site, including postcode and any access notes",
+        "Number of properties and whether they are domestic, commercial or mixed",
+        "Requested timing, such as a preferred week or a deadline the caller mentions",
+        "Authorised contact name, phone and email, plus who can approve the work",
+        "Any known access limits, such as keys, parking or occupied hours"
+      ]
+    },
+    {
+      "heading": "The call workflow",
+      "paragraphs": [
+        "Open by confirming the caller wants an EICR and how many properties are involved. Read the checklist items back as you go so addresses and contact details are correct.",
+        "If the caller asks technical questions, say the electrician will confirm the scope. Do not promise a pass, a price or a date on the call.",
+        "End by telling the caller what happens next: the electrician will review the details and confirm scope, price and availability. A captured enquiry is not a confirmed booking."
+      ],
+      "items": [
+        "Confirm the purpose: EICR enquiry",
+        "Capture each address and the number of properties",
+        "Record requested timing and any access notes",
+        "Take the authorised contact and approval route",
+        "Repeat back the details and explain the next step"
+      ]
+    },
+    {
+      "heading": "Where an AI receptionist fits",
+      "paragraphs": [
+        "No Missed Calls handles forwarded calls with an AI receptionist, captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected.",
+        "For an electrician, that means an out-of-hours EICR enquiry can be logged with the addresses, timing and authorised contact, then passed to you to confirm scope, price and availability. A captured enquiry is not a confirmed booking, payment or sale.",
+        "Set clear rules for what the receptionist may capture and when to transfer a call. Keep the script limited to the checklist so personal data collection stays purposeful."
+      ]
+    },
+    {
+      "heading": "Quick checklist before you call back",
+      "paragraphs": [
+        "Before you ring the enquirer, check the enquiry has enough detail to act on. If something is missing, ask for it at the start of the call rather than midway through."
+      ],
+      "items": [
+        "Every property address is recorded",
+        "Number of properties is clear",
+        "Requested timing and access notes are noted",
+        "Authorised contact and approval route are confirmed",
+        "Technical questions are flagged for the electrician",
+        "The caller has been told the enquiry is not yet a booking"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NICEIC guide to Electrical Installation Condition Reports",
+      "url": "https://niceic.com/householders/electrical-services/electrical-installation-condition-reports/"
+    },
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "industry": "electricians",
+  "publishedAt": "2026-12-04",
+  "publication": "daily"
+}
