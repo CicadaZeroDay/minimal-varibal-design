@@ -1,0 +1,81 @@
+{
+  "slug": "locksmith-callout-enquiry-checklist",
+  "title": "A locksmith call-out enquiry checklist",
+  "description": "A practical checklist for locksmiths taking call-out enquiries: triage the job type, area, callback and availability before you confirm attendance.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a locksmith call-out enquiry checklist should capture",
+      "paragraphs": [
+        "A call-out enquiry checklist is a short set of questions your team or receptionist asks before a locksmith calls the customer back. Its job is to sort enquiries into broad job types, collect only the details needed to act, and set up a callback where the locksmith confirms eligibility, attendance and price. It is not a quote and not a booking.",
+        "The checklist should never ask for or record details of how to bypass a lock or gain entry. Keep the conversation at the level of job type, location, contact details and timing. The customer's own description of their situation is enough to triage.",
+        "The MLA advises customers to check whom they are dealing with and clarify charges. That makes a clean callback the natural place for quote discussion, handled by the locksmith or their approved pricing."
+      ]
+    },
+    {
+      "heading": "The four core questions",
+      "paragraphs": [
+        "Keep intake limited to what staff need to act, in line with ICO advice on collecting personal data for a specific purpose. Four questions cover most enquiries."
+      ],
+      "items": [
+        "Job type: is this a lockout, a routine lock repair, a broken lock or something else?",
+        "Area: which town or postcode district is the job in?",
+        "Callback: best number and a safe time to call.",
+        "Availability: when does the customer need attendance, and are they on site?"
+      ]
+    },
+    {
+      "heading": "Example: a routine lock repair",
+      "paragraphs": [
+        "A customer calls to say a front door lock has become stiff and the key is hard to turn. This is an example, not a real call. The intake notes the job as a routine lock repair, records the area and callback number, and asks when someone is available.",
+        "No diagnosis is attempted on the phone. The locksmith calls back, confirms the job is one they cover, agrees a visit window and discusses price directly. The captured enquiry is not a confirmed booking until the locksmith confirms it."
+      ]
+    },
+    {
+      "heading": "Example: a lockout",
+      "paragraphs": [
+        "A caller says they are locked out of their home. This is an invented example. The intake records the job as a lockout, the area, a callback number and whether the caller is on site. It does not ask for entry methods or lock details.",
+        "The locksmith calls back to confirm eligibility, attendance and price. If the relevant tools and rules are connected, a service such as No Missed Calls can take appointment requests, transfer calls or send payment links, but a captured enquiry is not a confirmed booking, payment or sale."
+      ]
+    },
+    {
+      "heading": "A callback workflow you can follow",
+      "paragraphs": [
+        "A consistent order keeps callbacks quick and reduces repeat questions."
+      ],
+      "items": [
+        "Read the intake note and check the job type and area against your coverage.",
+        "Call back within the window you promised the customer.",
+        "Confirm the job is one you can attend and agree a visit time.",
+        "Discuss price directly or use your approved pricing.",
+        "Record the outcome as confirmed, declined or needs follow-up."
+      ]
+    },
+    {
+      "heading": "Data and handover points to check",
+      "paragraphs": [
+        "Review intake notes regularly and keep only the personal data needed for the purpose it was collected for. If a caller asks for advice on gaining entry, keep the conversation to booking a locksmith callback.",
+        "Make sure whoever takes calls knows which job types you cover and which you pass on. A short written script and a shared note template are usually enough."
+      ],
+      "items": [
+        "Store callback details securely and limit access to staff who act on them.",
+        "Delete or anonymise notes once the enquiry is closed.",
+        "Label every captured enquiry as unconfirmed until the locksmith agrees attendance.",
+        "Keep quote discussion with the locksmith or approved pricing."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Master Locksmiths Association guide to choosing a locksmith",
+      "url": "https://www.locksmiths.co.uk/faq/choosing-a-locksmith/"
+    },
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "industry": "locksmiths",
+  "publishedAt": "2026-12-05",
+  "publication": "daily"
+}
