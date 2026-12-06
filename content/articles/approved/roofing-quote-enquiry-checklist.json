@@ -1,0 +1,71 @@
+{
+  "slug": "roofing-quote-enquiry-checklist",
+  "title": "A phone checklist for roofing quote enquiries",
+  "description": "A practical phone checklist for roofers taking quote enquiries, covering leak reports, planned replacements and survey requests.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a roofing quote enquiry checklist should capture",
+      "paragraphs": [
+        "A roofing quote enquiry checklist is a short set of questions your team asks on the first call so the enquiry can be turned into a useful survey request. It is not a quote and it is not a diagnosis. The aim is to record the facts a surveyor needs: the area involved, the property type, what the caller has observed and when they are available.",
+        "The NFRC advises homeowners on choosing a contractor and understanding what is covered in a quote. Your intake should collect facts for a later survey or written quote, not attempt to price the job over the phone. The ICO advises collecting and holding only the personal data needed for a specific purpose, so keep the script limited to what staff need to act."
+      ]
+    },
+    {
+      "heading": "Start by separating the two kinds of enquiry",
+      "paragraphs": [
+        "Most calls fall into one of two groups, and they need different handling. An observed leak is a report of something the caller can see or smell: a damp patch, a drip, water staining a ceiling. A planned replacement is a decision to renew a roof or a section of it, often after years of patching.",
+        "Ask which one it is early, because it shapes the rest of the call. A leak enquiry may need a prompt survey visit; a replacement enquiry may need a longer conversation about scope and timing. Neither should be treated as a confirmed booking until your team has agreed a date and confirmed it back to the caller."
+      ]
+    },
+    {
+      "heading": "The intake checklist",
+      "paragraphs": [
+        "Use the same questions every time so nothing important is missed. A captured enquiry is not a confirmed booking, payment or sale, so record what the caller tells you and leave pricing and diagnosis to the survey."
+      ],
+      "items": [
+        "Property type and approximate age, such as a Victorian terraced house or a 1990s semi-detached home",
+        "The area involved: main roof, flat roof, porch, extension, garage or chimney",
+        "What the caller has observed, in their own words, without suggesting a cause",
+        "Whether the issue is active now or has happened before",
+        "Access notes: parking, loft access, height or any known restrictions",
+        "Caller name, best contact number and preferred contact method",
+        "Availability for a survey visit, including weekdays or weekends"
+      ]
+    },
+    {
+      "heading": "Example call flow for an observed leak",
+      "paragraphs": [
+        "Example: a caller says water is coming through a bedroom ceiling after heavy rain. The script should record the room, when the staining first appeared, whether it is spreading and whether anything is currently catching drips. Do not offer a view on the cause or a likely repair.",
+        "Then ask about access and availability, and explain that a surveyor will need to inspect the roof and loft before any written quote is prepared. Confirm the contact details back to the caller and tell them when they can expect to hear from your team. If the call is handled by an AI receptionist, it can capture these agreed details, take an appointment request or transfer the call when your rules allow."
+      ]
+    },
+    {
+      "heading": "Example call flow for a planned replacement",
+      "paragraphs": [
+        "Example: a caller wants a price for replacing a flat roof on an extension. Record the approximate size if the caller knows it, the current covering if they can describe it, and whether they have had previous work done. Ask what prompted the decision now, such as age or repeated repairs.",
+        "Keep the conversation on facts and logistics. Explain that the survey will establish the scope and that the written quote will set out what is covered. The NFRC's guidance on understanding what a quote covers is a useful reference to point callers towards."
+      ]
+    },
+    {
+      "heading": "Keep the script short and the records tidy",
+      "paragraphs": [
+        "A checklist only works if staff can use it while listening. Keep it to one screen, with the two enquiry types clearly separated. Review it when your team finds a question that is regularly skipped or misunderstood.",
+        "Store captured details only where your team can act on them, and follow your own policy on how long to keep them. The ICO's advice on holding data for a specific purpose is a sensible starting point. The result is a cleaner survey request, fewer repeat calls and a better first impression."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NFRC guide to choosing a roofing contractor",
+      "url": "https://www.nfrc.co.uk/find-a-member/choosing-a-roofing-contractor/advice-on-choosing-a-contractor.html"
+    },
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "industry": "roofers",
+  "publishedAt": "2026-12-06",
+  "publication": "daily"
+}
