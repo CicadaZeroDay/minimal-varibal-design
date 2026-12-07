@@ -1,0 +1,81 @@
+{
+  "slug": "letting-agent-viewing-enquiry-script",
+  "title": "A viewing enquiry call script for letting agents",
+  "description": "A practical viewing enquiry call script for letting agents: capture the property reference, two time windows and contact details, then route the request.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a letting agent viewing enquiry call script should capture",
+      "paragraphs": [
+        "A viewing enquiry call script is a short, repeatable set of questions your team uses when an applicant rings about a property. Its job is to capture enough detail for someone to act, without turning reception into a full qualification interview.",
+        "For most lettings teams the essentials are the property reference, two time windows when the applicant can view, and contact details. Propertymark's guidance on the tenant viewing journey supports using a clear property reference and a planned follow-up, so the script should always end with who will confirm the slot and when.",
+        "Keep the first call focused on arranging a viewing. Financial details, affordability checks and referencing belong later in the process, handled by the staff member responsible for them. The ICO's principle of collecting only the personal data needed for a specific purpose supports keeping intake limited to what your team needs to act on the request."
+      ]
+    },
+    {
+      "heading": "The script, step by step",
+      "paragraphs": [
+        "Use the same order every time so any team member can pick up a call. The wording below is an example you can adapt to your own tone."
+      ],
+      "items": [
+        "Open: \"Good morning, [agency name], how can I help?\"",
+        "Property: \"Which property are you enquiring about? Do you have the reference or the address?\"",
+        "Availability: \"Which two time windows would suit you for a viewing?\"",
+        "Contact: \"What is your name, best phone number and email address?\"",
+        "Confirm next step: \"I will pass this to [team member], who will confirm the exact slot with you.\"",
+        "Close: \"Is there anything else about the property you would like us to check?\""
+      ]
+    },
+    {
+      "heading": "When the property is no longer available",
+      "paragraphs": [
+        "Applicants often call about a listing that has just been let or withdrawn. The script should handle this without losing the enquiry.",
+        "Example: an applicant asks about a two-bedroom flat that was let last week. The call handler confirms the property is no longer available, captures the applicant's requirements and contact details, and asks whether they would like to hear about similar properties. This keeps the enquiry useful without promising a viewing that cannot happen.",
+        "Do not guess at availability. If the status is unclear, say you will check and call back, and record the property reference so the follow-up is straightforward."
+      ]
+    },
+    {
+      "heading": "Who confirms each slot",
+      "paragraphs": [
+        "The script should make clear that a captured enquiry is not a confirmed booking. Reception captures the request; the person responsible for that property confirms the time.",
+        "Agree internally who owns confirmation for each property, and note it on the enquiry record. If the applicant asks for an immediate answer, explain that the team will confirm shortly and give a realistic timeframe.",
+        "This matters when calls are forwarded to an AI receptionist such as No Missed Calls. It can capture the agreed details for your team and take appointment requests, but a captured enquiry is not a confirmed booking, payment or sale. Confirmation still sits with your staff."
+      ]
+    },
+    {
+      "heading": "A short checklist for every call",
+      "paragraphs": [
+        "Run through this before ending the call so nothing is missed."
+      ],
+      "items": [
+        "Property reference or full address recorded",
+        "Two viewing time windows noted",
+        "Name, phone and email captured",
+        "Property status checked or flagged for follow-up",
+        "Named team member responsible for confirming the slot",
+        "Applicant told when and how they will hear back",
+        "Financial and referencing questions left for the appropriate stage"
+      ]
+    },
+    {
+      "heading": "Keeping intake clean and consistent",
+      "paragraphs": [
+        "Review a handful of enquiry records each week against the script. Look for missing time windows, unclear property references and notes that stray into financial detail too early.",
+        "If you use call forwarding or an AI receptionist, connect only the tools and rules you need, such as appointment requests or call transfers, and check that captured details match your script. Small corrections to the script are easier to make than corrections to a diary full of unclear bookings."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Propertymark guide to rental property viewings",
+      "url": "https://www.propertymark.co.uk/professional-standards/consumer-guides/tenants/rental-property-viewings.html"
+    },
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "industry": "estate-agents",
+  "publishedAt": "2026-12-07",
+  "publication": "daily"
+}
