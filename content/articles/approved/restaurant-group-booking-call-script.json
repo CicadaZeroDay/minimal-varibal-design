@@ -1,0 +1,86 @@
+{
+  "slug": "restaurant-group-booking-call-script",
+  "title": "A group booking call script for restaurants",
+  "description": "A practical group booking call script for restaurants, showing how to separate standard reservations from events and capture details staff can act on.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a group booking call script should do",
+      "paragraphs": [
+        "A group booking call script gives whoever answers the phone a consistent way to handle larger enquiries. It should separate a standard table request from a group dinner or event, capture the details staff need to act, and flag anything that needs a manager's decision rather than a promise on the call.",
+        "The aim is not to read a rigid speech. It is to make sure the date, time, party size and contact details are taken down correctly, and that questions about deposits or accessibility are passed to the right person. Keep intake limited to what staff actually need, in line with ICO guidance on collecting personal data for a specific purpose."
+      ]
+    },
+    {
+      "heading": "Opening the call",
+      "paragraphs": [
+        "Start by finding out which kind of booking it is. A simple question does most of the work.",
+        "Example wording: \"Thanks for calling. Are you looking to book a standard table, or is this for a larger group or event?\"",
+        "If the caller says it is a standard table, hand over to your normal reservation process. If they mention a group, birthday, work dinner or celebration, move to the group script below."
+      ]
+    },
+    {
+      "heading": "The group booking script",
+      "paragraphs": [
+        "Work through these points in order and write the answers down. Read the contact details back to the caller before ending the call.",
+        "Example wording: \"So I can pass this to the team, could I take a few details? What date and time are you thinking, and roughly how many people?\"",
+        "Then ask for a name and the best phone number or email. Confirm what you have written before you finish."
+      ],
+      "items": [
+        "Date and time requested",
+        "Number of guests, and whether children are included",
+        "Name of the person organising",
+        "Best contact number and email",
+        "Any occasion or special request mentioned",
+        "Whether they have dined with you before"
+      ]
+    },
+    {
+      "heading": "Separating standard tables from events",
+      "paragraphs": [
+        "A group that wants a set menu, a private area or a longer sitting is closer to an event than a normal reservation. Note which it is so the team knows who should follow up.",
+        "Example: a caller asks for a table for eight on a Friday at 7pm with no other requests. That is likely a standard group table. A caller asking about a three-course set menu for twenty in a separate room is an event enquiry.",
+        "Do not confirm availability, menus or minimum spend on the call unless your restaurant has already agreed those rules. Say the team will come back to them."
+      ]
+    },
+    {
+      "heading": "Flagging deposits and accessibility",
+      "paragraphs": [
+        "Deposits, cancellation terms and accessibility needs should be flagged for staff, not settled on the spot.",
+        "Example wording: \"I'll note your question about a deposit and ask the team to confirm the details with you.\"",
+        "For accessibility, ask what the caller needs and record it plainly, such as step-free access or space for a wheelchair. Do not guess at what the venue can provide. Pass the question to someone who knows the building.",
+        "Do not speculate about allergens or dietary requirements on the call. Note what the caller says and let kitchen or management respond."
+      ]
+    },
+    {
+      "heading": "A short checklist before you hang up",
+      "paragraphs": [
+        "Run through this list at the end of every group call so nothing is missed."
+      ],
+      "items": [
+        "Group or standard table identified",
+        "Date, time and party size written down",
+        "Name and contact details taken and read back",
+        "Deposit or accessibility questions flagged for staff",
+        "Caller told what happens next and when to expect a reply",
+        "Notes passed to the right person, not left on a pad"
+      ]
+    },
+    {
+      "heading": "Where call handling tools fit",
+      "paragraphs": [
+        "If calls are missed at busy service times, a call handling service such as No Missed Calls can answer forwarded calls, capture the agreed details and pass them to your team. It can also take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected.",
+        "A captured enquiry is not a confirmed booking, payment or sale. Your team still needs to check availability and confirm the details with the caller. The script and the notes are there to make that follow-up quicker and more accurate."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "industry": "restaurants",
+  "publishedAt": "2026-12-08",
+  "publication": "daily"
+}
