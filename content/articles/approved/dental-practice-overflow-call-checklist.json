@@ -1,0 +1,75 @@
+{
+  "slug": "dental-practice-overflow-call-checklist",
+  "title": "An overflow call checklist for dental practices",
+  "description": "A practical checklist for dental practice managers to capture overflow appointment requests safely and route them to trained staff.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What is a dental practice overflow call booking checklist?",
+      "paragraphs": [
+        "A dental practice overflow call booking checklist is a short set of steps the team follows when the front desk is too busy to answer every call. Its job is to capture the caller's request, record only the details staff need to act, and hand the enquiry to a trained person. It is an administrative tool, not a clinical one.",
+        "The checklist matters because a caller who cannot get through may simply try another practice. A consistent process also keeps data collection limited to what is needed for the purpose, in line with ICO guidance on holding personal data.",
+        "Use the checklist for routine appointment requests and general enquiries. Urgent calls should always follow the practice's approved urgent process, which reflects the NHS distinction between urgent dental help and ordinary appointments."
+      ]
+    },
+    {
+      "heading": "The overflow call checklist",
+      "paragraphs": [
+        "Keep the checklist visible at reception and in any written call-handling notes. Each step should be quick enough to complete during a short call."
+      ],
+      "items": [
+        "Confirm the caller's name and a contact number, and read the number back",
+        "Ask what the call is about in general terms, such as a routine appointment request or a question about an existing booking",
+        "Record the preferred day or time window, without promising a slot",
+        "Note any agreed access needs the caller chooses to share",
+        "Mark whether the caller wants a callback or is happy to hold",
+        "Log the time of the call and who captured it",
+        "Pass the enquiry to a trained team member using the agreed handoff method"
+      ]
+    },
+    {
+      "heading": "Keep intake limited to what staff need",
+      "paragraphs": [
+        "The ICO advises collecting and holding only the personal data needed for a specific purpose. For an overflow call, that usually means a name, contact number and the reason for the call in broad terms.",
+        "Avoid asking for symptom details or clinical history during overflow capture. If a caller starts describing symptoms, explain that a trained team member will speak with them and follow the practice's approved process.",
+        "Example: a caller asks for a routine check-up next week. The checklist captures their name, number, preferred days and the words 'routine check-up request'. It does not record anything about their teeth or health."
+      ]
+    },
+    {
+      "heading": "Route urgent calls through the approved process",
+      "paragraphs": [
+        "The NHS separates urgent dental help from ordinary dental appointments. Your practice will have its own approved route for urgent enquiries, and the overflow checklist should point to it rather than attempt any assessment.",
+        "Make the route obvious on the checklist, for example 'urgent calls: follow the practice urgent process and transfer to the duty team'. Staff should not decide urgency themselves beyond recognising that the caller has asked for urgent help.",
+        "Example: a caller says they need urgent help. The checklist tells the receptionist to follow the practice's urgent process and hand the call to the trained person named in that process, without asking further clinical questions."
+      ]
+    },
+    {
+      "heading": "Handoff to trained staff",
+      "paragraphs": [
+        "A captured enquiry is not a confirmed booking. The handoff step should make clear who will call the person back, by when, and where the details are stored.",
+        "If your practice uses a service such as No Missed Calls, forwarded calls can be answered by an AI receptionist that captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. The team still confirms any booking or payment.",
+        "Example: the receptionist logs the enquiry in the shared inbox and flags it for the practice coordinator, who calls the person back the same day. The coordinator confirms the appointment and updates the record."
+      ]
+    },
+    {
+      "heading": "Review the checklist regularly",
+      "paragraphs": [
+        "Set a short review every few months. Check that the fields still match what staff need, that the urgent route is current, and that captured enquiries are being followed up.",
+        "Ask the team which steps cause delay and remove anything that is not needed for the purpose. Keep the checklist short enough to use during a busy period."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "ICO guidance on collecting only necessary information",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    },
+    {
+      "label": "NHS guidance on urgent dental help",
+      "url": "https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/"
+    }
+  ],
+  "industry": "dental-practices",
+  "publishedAt": "2026-12-09",
+  "publication": "daily"
+}
