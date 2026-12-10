@@ -1,0 +1,66 @@
+{
+  "slug": "out-of-hours-answering-service-for-small-businesses",
+  "title": "How to choose out-of-hours call answering for a small business",
+  "description": "Compare voicemail, staffed cover and an AI receptionist for out-of-hours calls, with buying questions and a coverage decision table.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What an out-of-hours answering service does for a small business",
+      "paragraphs": [
+        "An out-of-hours answering service takes calls that arrive when your team is closed. The practical question is what happens to the enquiry next: is it recorded, passed to the right person and followed up, or does it sit in a mailbox until morning?",
+        "Options range from voicemail on your existing line to staffed cover or an AI receptionist. Each changes your phone setup differently and gives you different control over follow-up.",
+        "No Missed Calls handles forwarded calls with an AI receptionist, captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale."
+      ]
+    },
+    {
+      "heading": "Three buying questions to ask before you choose",
+      "paragraphs": [
+        "Use these questions to compare providers on the things that affect your evenings and weekends, not just the headline feature list."
+      ],
+      "items": [
+        "What happens to the enquiry? Ask whether the caller's details are captured in a consistent format, where they are sent and who owns the follow-up. Voicemail leaves the caller to leave a message; staffed and AI options can capture agreed details for your team.",
+        "When are you actually covered? Confirm the exact hours, including bank holidays and weekends, and what happens if a call arrives outside them. Check whether calls can be transferred to a person when your rules allow it.",
+        "How does it fit my phone system? Ask whether callers keep your existing number and how calls are forwarded. BT Cloud Voice, for example, has separate forwarding options for busy, unanswered and all calls, though exact controls depend on the phone system and line."
+      ]
+    },
+    {
+      "heading": "Coverage decision table",
+      "paragraphs": [
+        "Use this plain comparison as a starting point. Treat it as an example of how the options differ, then check the detail with each provider."
+      ],
+      "items": [
+        "Voicemail: callers keep your number; cover is limited to a recorded message; the enquiry is a message you must listen to and act on; setup is usually a setting on your existing line.",
+        "Staffed answering: a person answers within agreed hours; the enquiry is noted and passed on; you need to agree what details are taken and how they reach you; check how calls are forwarded from your line.",
+        "AI receptionist: forwarded calls are answered out of hours; agreed details are captured for the team; appointment requests, transfers or payment links are possible only when the relevant tools and rules are connected; a captured enquiry is not a confirmed booking, payment or sale.",
+        "No cover: calls go to voicemail or ring out; simplest setup, but the caller decides whether to leave details and you have no out-of-hours capture."
+      ]
+    },
+    {
+      "heading": "A simple workflow to test before you commit",
+      "paragraphs": [
+        "Run a short trial with your own phone before choosing. This example workflow shows what to check.",
+        "First, decide which calls should be forwarded out of hours and set that up on your line. Second, call your own number after hours and note what the caller hears. Third, check where the captured details land and who is responsible for following up. Fourth, review a week of enquiries and adjust the rules.",
+        "Keep the follow-up owned by a named person. An answering service captures the enquiry; your team still decides what happens next."
+      ]
+    },
+    {
+      "heading": "What to confirm about setup and cost",
+      "paragraphs": [
+        "Ask how calls are forwarded and whether callers keep your existing number. The site explains that callers keep the existing number and forwarded calls can be answered.",
+        "Published monthly service is £399 and setup is £450. Annual service is £2,500 with setup included. Integrations depend on the agreed configuration, so confirm what is included for your setup before you decide."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BT Business call forwarding for Cloud Voice",
+      "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/forward-calls-in-cloud-voice-call-forwarding/"
+    },
+    {
+      "label": "No Missed Calls service and pricing",
+      "url": "https://nomissedcalls.uk/"
+    }
+  ],
+  "publishedAt": "2026-12-10",
+  "publication": "daily"
+}
