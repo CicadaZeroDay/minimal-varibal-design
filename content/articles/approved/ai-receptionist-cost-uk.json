@@ -1,0 +1,84 @@
+{
+  "slug": "ai-receptionist-cost-uk",
+  "title": "What does an AI receptionist cost in the UK?",
+  "description": "Understand AI receptionist costs in the UK: setup, monthly and annual plans, usage caps and integrations, plus a worked break-even example.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What does an AI receptionist cost in the UK?",
+      "paragraphs": [
+        "For a UK small business, the clearest way to budget is to separate the one-off setup from the ongoing service fee. On the current first-party plans, monthly service is £399 and setup is £450. The annual option is £2,500 with setup included.",
+        "That gives you two simple figures to compare: £849 for the first month on the monthly plan, or £2,500 for a year on the annual plan. Both assume you keep your existing number and forward calls to the service.",
+        "The plan price is not the whole budget. Integrations depend on the agreed configuration, so ask what is included before you commit. The sections below show how to compare the options and check the numbers against your own business."
+      ]
+    },
+    {
+      "heading": "Compare the two plans on first-year cost",
+      "paragraphs": [
+        "Put both plans on the same footing by looking at a full year. The monthly plan is £399 times 12, plus £450 setup, which comes to £5,238 in year one. The annual plan is £2,500 with setup included.",
+        "The difference is not a saving you can bank until you know what each plan covers. Check whether usage caps apply, what happens if you go over them, and whether the annual plan locks you in.",
+        "Example: a two-person plumbing firm expects around 60 calls a month. It should ask how many calls or minutes the plan includes before treating either figure as its final cost."
+      ]
+    },
+    {
+      "heading": "Ask about usage caps and call handling rules",
+      "paragraphs": [
+        "A monthly fee can hide a usage limit. Before signing, ask what counts towards any cap: answered calls, minutes, transfers or messages taken.",
+        "Then agree the rules the receptionist follows. No Missed Calls handles forwarded calls with an AI receptionist, captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected.",
+        "A captured enquiry is not a confirmed booking, payment or sale. Build your budget around enquiries handled, not revenue assumed."
+      ],
+      "items": [
+        "What is included in the monthly or annual fee?",
+        "Do usage caps apply to calls, minutes or transfers?",
+        "How are extra calls or minutes charged?",
+        "What notice period applies to the monthly plan?",
+        "What happens to setup if you cancel early?"
+      ]
+    },
+    {
+      "heading": "Integration questions to settle before you pay",
+      "paragraphs": [
+        "Integrations depend on the agreed configuration, so list what you need before comparing quotes. A receptionist that cannot reach your diary or payment tool will create admin rather than remove it.",
+        "Example: a mobile dog groomer wants appointment requests logged in a booking calendar and payment links sent to callers. She should confirm both connections are in the agreed configuration before paying setup."
+      ],
+      "items": [
+        "Which calendar or booking tool do you use?",
+        "Which payment tool should send links?",
+        "Where should captured details be sent?",
+        "Which calls should transfer to a person?",
+        "Who checks the captured details?"
+      ]
+    },
+    {
+      "heading": "Work out your break-even",
+      "paragraphs": [
+        "Break-even tells you how many completed paid jobs the service must help you win to cover its cost. Use your own profit per job, not turnover.",
+        "Example (invented figures): a locksmith makes £90 profit per completed paid job. On the annual plan at £2,500, break-even is about 28 jobs a year, or roughly three a month. On the monthly plan, the first month costs £849, so break-even is about 10 jobs in that month.",
+        "These are illustrative numbers only. Substitute your own profit per job and check them against your call volume."
+      ]
+    },
+    {
+      "heading": "A simple budgeting checklist",
+      "paragraphs": [
+        "Use this checklist before you choose a plan. It keeps setup, service and integration questions in one place."
+      ],
+      "items": [
+        "Write down your profit per completed paid job.",
+        "Estimate how many calls you miss in a typical week.",
+        "Calculate break-even jobs for £849 in month one and £2,500 for the year.",
+        "Ask which integrations are included in the agreed configuration.",
+        "Confirm usage caps and what happens when you exceed them.",
+        "Decide whether the annual commitment suits your cash flow.",
+        "Review captured enquiries monthly against completed paid jobs."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "No Missed Calls service and pricing",
+      "url": "https://nomissedcalls.uk/"
+    }
+  ],
+  "publishedAt": "2026-12-11",
+  "publication": "daily"
+}
