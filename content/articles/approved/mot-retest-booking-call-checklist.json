@@ -1,0 +1,74 @@
+{
+  "slug": "mot-retest-booking-call-checklist",
+  "title": "An MOT retest enquiry checklist for garages",
+  "description": "A practical MOT retest booking call checklist for garage receptionists, covering registration, previous test details, repair status and callback.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "Answer the retest question first",
+      "paragraphs": [
+        "An MOT retest booking call checklist helps a receptionist take a clear retest request and pass it to a service adviser without guessing. The checklist is a way to capture details, not to decide the outcome. A service adviser should check what can be booked, using the previous test and repair circumstances.",
+        "Use the checklist when someone calls about a vehicle that failed its MOT and was repaired elsewhere. The aim is to collect enough detail for the adviser to review the request and call the customer back."
+      ]
+    },
+    {
+      "heading": "What to ask on the call",
+      "paragraphs": [
+        "Keep the questions short and in a sensible order. Read each one back to the caller so the details are right."
+      ],
+      "items": [
+        "Vehicle registration number, plus make and model if offered",
+        "Date of the previous MOT test and the test centre or garage that carried it out",
+        "What the vehicle failed on, as described by the caller",
+        "Whether the vehicle was left at the test centre for repair or taken away",
+        "Where the repair was done and whether it is finished",
+        "Best callback number and a suitable time to call"
+      ]
+    },
+    {
+      "heading": "Example call flow",
+      "paragraphs": [
+        "The following is an invented example, not a real customer call. A caller says their car failed its MOT last week, they took it to another garage for repairs, and they now want a retest booked.",
+        "The receptionist asks for the registration and repeats it back. They ask for the previous test date and centre, then whether the car stayed at the centre or was taken away. The caller says it was taken away and repaired elsewhere, and the work is finished.",
+        "The receptionist notes the repair status and asks for a callback number and time. They explain that a service adviser will review the request and confirm what can be booked. No date, fee or outcome is promised on the call."
+      ]
+    },
+    {
+      "heading": "What not to say",
+      "paragraphs": [
+        "Do not give retest deadlines, fees, eligibility rules or vehicle safety advice. Those points need a service adviser to review the previous test and repair circumstances. If the caller asks, say the adviser will check and call back.",
+        "Avoid confirming a booking slot on the spot. A captured enquiry is not a confirmed booking. The adviser decides what can be offered once the details are reviewed."
+      ]
+    },
+    {
+      "heading": "Passing the enquiry to the adviser",
+      "paragraphs": [
+        "Write the notes in a fixed order so nothing is lost between reception and the service desk. Use the same fields every time."
+      ],
+      "items": [
+        "Registration and vehicle details",
+        "Previous test date and centre",
+        "Repair location and whether the work is finished",
+        "Whether the vehicle was left at the test centre or taken away",
+        "Callback number and preferred time",
+        "Name of the person who took the call"
+      ]
+    },
+    {
+      "heading": "Using call handling tools",
+      "paragraphs": [
+        "If calls are forwarded to an AI receptionist, it can capture the agreed details for the team and take appointment requests. It can also transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale, so the service adviser still reviews the request.",
+        "Check the captured notes against the checklist before calling the customer back. That keeps the retest request clear and avoids repeat questions."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "GOV.UK guide to retesting after an MOT repair",
+      "url": "https://www.gov.uk/getting-an-mot/retests"
+    }
+  ],
+  "industry": "garages",
+  "publishedAt": "2026-12-12",
+  "publication": "daily"
+}
