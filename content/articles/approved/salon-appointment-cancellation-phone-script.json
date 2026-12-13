@@ -1,0 +1,70 @@
+{
+  "slug": "salon-appointment-cancellation-phone-script",
+  "title": "A salon phone script for cancellations and rebooking",
+  "description": "A practical salon phone script for cancellations and rebooking, with steps to find the appointment, record new time windows and confirm the diary update.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "Answer the question first: what should a cancellation script do?",
+      "paragraphs": [
+        "A salon appointment cancellation phone script should do four things in order: find the booking, work out whether the client wants to cancel or move it, capture alternative time windows if they want to rebook, and confirm what has changed in the diary. Keep the wording calm and neutral, especially during busy periods when the phone is ringing between clients.",
+        "The script should not quote cancellation fees, explain policy or promise a new slot. Those details depend on how each booking is set up. Square UK describes configurable cancellation and rescheduling windows in its booking product, so the timing rules belong to the individual booking setup rather than to a general script.",
+        "A simple opening sets the tone: “Thanks for calling. I can help with a change to your appointment. Can I take your name and the date you’re booked in for?” That gives the team the two details needed to find the booking quickly."
+      ]
+    },
+    {
+      "heading": "Step 1: Find the appointment before discussing changes",
+      "paragraphs": [
+        "Search the diary while the client is on the phone. Ask for the name the booking is under, the date and, if helpful, the service. Repeat the details back so the client can correct you before anything is changed.",
+        "If the booking cannot be found, say so plainly and ask whether it may be under a different name or date. Do not guess at a booking or promise to sort it out later without recording the enquiry.",
+        "Example: a client says she is booked for a colour on Friday. The team member repeats the name, date and service, checks the diary and confirms the booking before asking what needs to change."
+      ]
+    },
+    {
+      "heading": "Step 2: Separate a cancellation from a request to move",
+      "paragraphs": [
+        "Clients often say “I need to change my appointment” when they mean either cancel or move it. Ask a direct question: “Would you like to cancel this appointment, or move it to another time?” This avoids removing a booking when the client actually wants to rebook.",
+        "If the client wants to cancel, record the cancellation and confirm it. If they want to move it, keep the original booking visible until the new arrangement is agreed, so the diary does not lose the slot by mistake.",
+        "Do not discuss fees or policy on the call unless your own booking setup gives you clear wording to use. The script’s job is to capture the request accurately, not to negotiate it."
+      ]
+    },
+    {
+      "heading": "Step 3: Record alternative time windows",
+      "paragraphs": [
+        "When a client wants to move an appointment, ask for more than one option. “Which days or times usually work for you? Giving me two or three options helps us find something suitable.” Record the windows exactly as the client says them.",
+        "Repeat the windows back before ending the call. This reduces the chance of a callback to clarify. If the client is unsure, note that and agree how and when the team will respond.",
+        "Example: a client asks to move a Saturday appointment. The team member records “Saturday mornings, or weekday after 5pm” and reads it back. That is a captured request, not a confirmed booking."
+      ]
+    },
+    {
+      "heading": "Step 4: Confirm the diary update and next step",
+      "paragraphs": [
+        "Before the call ends, confirm what has changed. For a cancellation, say that the appointment has been cancelled and note the date. For a move request, say that the request has been recorded and explain what happens next.",
+        "Avoid promising a specific slot unless it has been checked and agreed. A captured enquiry is not a confirmed booking, payment or sale.",
+        "Close with a short summary: “I’ve recorded that you’d like to move your Friday colour to a Saturday morning or a weekday evening. The team will check availability and come back to you.”"
+      ]
+    },
+    {
+      "heading": "A short checklist for busy periods",
+      "paragraphs": [],
+      "items": [
+        "Ask for the name, date and service before searching the diary.",
+        "Repeat the booking details back to the client.",
+        "Ask directly whether they want to cancel or move the appointment.",
+        "Record two or three alternative time windows for a move request.",
+        "Read the recorded details back before ending the call.",
+        "Confirm what has changed and what happens next.",
+        "Keep policy and fee questions for the team member responsible for the booking setup."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Square UK appointment cancellation and rescheduling features",
+      "url": "https://squareup.com/gb/en/appointments/features/cancellation-policy"
+    }
+  ],
+  "industry": "beauty-salons",
+  "publishedAt": "2026-12-13",
+  "publication": "daily"
+}
