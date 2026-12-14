@@ -1,0 +1,61 @@
+{
+  "slug": "ev-chargepoint-quote-call-checklist",
+  "title": "An EV chargepoint quote enquiry checklist for electricians",
+  "description": "A practical checklist for electricians taking EV chargepoint quote enquiries by phone, covering postcode, parking, vehicle and survey availability.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What should an EV chargepoint quote call checklist cover?",
+      "paragraphs": [
+        "A useful EV chargepoint quote call checklist helps you gather enough detail to arrange a survey without quoting a price or giving installation advice on the phone. The aim is to capture the basics, agree a callback and let a qualified installer verify feasibility on site.",
+        "Keep the call short and factual. Ask about location, parking, the vehicle and when a survey might suit. Avoid confirming that a chargepoint can be fitted, discussing funding or permissions, or estimating cost until someone qualified has assessed the property.",
+        "The Energy Saving Trust separates home charging from public charging and describes driveway or garage parking as part of the home chargepoint context. That makes parking arrangements a sensible question to ask early, without drawing conclusions from the answer."
+      ]
+    },
+    {
+      "heading": "A no-price phone script you can adapt",
+      "paragraphs": [
+        "Use a script as a prompt rather than a rigid form. The example below is invented for illustration and should be adjusted to your own process.",
+        "\"Thanks for calling about a home chargepoint. I can take a few details and ask an installer to call you back to arrange a survey. Could I start with your postcode?\" Then ask where the car is normally parked, what vehicle it is, and what type of property it is. Finish with: \"When would suit you for a survey visit?\"",
+        "Do not promise a date, a price or a successful installation during the call. A captured enquiry is not a confirmed booking. The installer should verify feasibility and any next steps directly with the customer."
+      ]
+    },
+    {
+      "heading": "Checklist for the first call",
+      "paragraphs": [],
+      "items": [
+        "Postcode and the address where charging is wanted, if the caller is willing to share it",
+        "Broad parking situation, such as driveway, garage, allocated space or on-street parking",
+        "Vehicle make and model, or the type of vehicle if not yet chosen",
+        "Property type, such as house, flat or rented home",
+        "Whether the caller owns or rents the property, if they volunteer it",
+        "Preferred days or times for a survey visit",
+        "Best phone number and email for the callback"
+      ]
+    },
+    {
+      "heading": "Keep the boundaries clear",
+      "paragraphs": [
+        "Some questions sound helpful but drift into advice. Avoid telling a caller whether their supply is suitable, what equipment they need, whether they need permission, or what funding might apply. Those points belong with a qualified installer or the relevant body.",
+        "If a caller asks for a price, explain that the survey comes first and that the installer will discuss options afterwards. If they ask about permissions or grants, point them to the installer or an official source rather than guessing.",
+        "This keeps the call focused on capturing accurate details and setting up a useful callback, which is more helpful than a premature answer that may not fit the property."
+      ]
+    },
+    {
+      "heading": "Where call handling fits in",
+      "paragraphs": [
+        "If calls arrive while you are on site, a service such as No Missed Calls can handle forwarded calls with an AI receptionist. It captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected.",
+        "A captured enquiry is not a confirmed booking, payment or sale. Treat it as a lead for the installer to review and follow up. The checklist above gives that follow-up call a clear starting point without crossing into advice or pricing."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Energy Saving Trust guide to charging electric vehicles",
+      "url": "https://energysavingtrust.org.uk/advice/charging-electric-vehicles/"
+    }
+  ],
+  "industry": "electricians",
+  "publishedAt": "2026-12-14",
+  "publication": "daily"
+}
