@@ -1,0 +1,74 @@
+{
+  "slug": "restaurant-waitlist-callback-script",
+  "title": "A phone script for adding callers to a restaurant waitlist",
+  "description": "How a restaurant team can use a waitlist callback script to log flexible callers, take party details and confirm any table that frees up.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a restaurant waitlist callback script is for",
+      "paragraphs": [
+        "A restaurant waitlist callback script helps your team log callers who want a table at a slot that is already full, without promising a time or a seat. The caller is added to a waitlist, and your team contacts them only if a suitable table frees up. OpenTable describes a dedicated restaurant waitlist that holds party information and sends notifications, separate from actually seating the party.",
+        "The script below is for that first call. It captures the party size, a workable time window and callback details. It does not estimate waits or confirm availability. A captured enquiry is not a confirmed booking, so the caller should leave the call knowing they are on a list and that someone will ring them if a table opens."
+      ]
+    },
+    {
+      "heading": "The script: opening and capturing the request",
+      "paragraphs": [
+        "Use this when the requested slot is full. Keep it short and read it in your own words.",
+        "Example wording: “Thanks for calling. That time is fully booked at the moment. I can add you to our waitlist and call you if a table frees up. Would you like me to do that?” If they say yes, move through the details below in order."
+      ],
+      "items": [
+        "Party size: “How many people would be dining?”",
+        "Time window: “What’s the earliest and latest you could arrive?”",
+        "Flexibility: “Would a slightly earlier or later sitting work for you?”",
+        "Callback details: “What’s the best number, and is there a name I should use?”",
+        "Any notes: “Is there anything the team should know, such as a high chair or accessibility need?”"
+      ]
+    },
+    {
+      "heading": "Closing the call without promising a table",
+      "paragraphs": [
+        "End by setting expectations clearly. Example wording: “I’ve added you to the waitlist for a table for four between six and seven thirty. We’ll call this number if something opens up. It isn’t a booking yet, so please don’t set off until we’ve spoken.”",
+        "Avoid phrases such as “you’ll definitely get a call” or “it’s usually about twenty minutes”. If the caller pushes for a time, repeat that you cannot promise availability and that the team will ring if a table frees up.",
+        "If the caller cannot be flexible, say so plainly. Example: “If you need exactly seven o’clock, I can’t add you to the waitlist for that, but I can take your details for another day.”"
+      ]
+    },
+    {
+      "heading": "Who checks the waitlist and who confirms",
+      "paragraphs": [
+        "Decide before the shift who owns the waitlist. One person, such as the host or duty manager, should check it when a table frees up and make the callback. A second person should confirm the table only after the caller has agreed to the time offered.",
+        "Example workflow: the host checks the waitlist when a table is released, rings the caller, offers the time, and marks the entry as contacted. If the caller accepts, the host confirms the booking in your reservation system and tells the caller it is now held. If there is no answer, leave a short message and try the next suitable entry.",
+        "Keep a simple log so two people do not ring the same caller. Record the time of each attempt and whether the caller accepted, declined or did not answer."
+      ]
+    },
+    {
+      "heading": "Waitlist checklist for the team",
+      "paragraphs": [],
+      "items": [
+        "Confirm the requested slot is full before offering the waitlist.",
+        "Capture party size, time window, flexibility and callback number.",
+        "Read the details back to the caller.",
+        "State clearly that it is not a booking and no time is promised.",
+        "Name the person who checks the waitlist and the person who confirms.",
+        "Log each callback attempt and the outcome.",
+        "Confirm the table in your reservation system only after the caller agrees."
+      ]
+    },
+    {
+      "heading": "Where an AI receptionist fits",
+      "paragraphs": [
+        "If your phone is busy during service, No Missed Calls can handle forwarded calls with an AI receptionist. It captures agreed details for your team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected.",
+        "A captured enquiry is not a confirmed booking, payment or sale. Your team still checks the waitlist and confirms any table that frees up, using the same script and checklist above."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenTable UK restaurant waitlist features",
+      "url": "https://www.opentable.co.uk/restaurant-solutions/products/features/opentable-waitlist/"
+    }
+  ],
+  "industry": "restaurants",
+  "publishedAt": "2026-12-15",
+  "publication": "daily"
+}
