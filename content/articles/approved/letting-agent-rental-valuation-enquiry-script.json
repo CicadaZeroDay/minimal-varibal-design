@@ -1,0 +1,71 @@
+{
+  "slug": "letting-agent-rental-valuation-enquiry-script",
+  "title": "A rental valuation enquiry script for letting agents",
+  "description": "A practical phone script for letting agents to capture landlord rental valuation enquiries, separate them from tenant calls and pass details to the valuer.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "How to handle a rental valuation enquiry by phone",
+      "paragraphs": [
+        "A rental valuation enquiry needs a different response from a tenant asking to view a property. The caller is usually a landlord or property owner who wants to know what their property could rent for. Your job on the phone is not to value it yourself or quote a figure. It is to capture the right details and pass them to the branch valuer.",
+        "The first question should establish which type of call this is. Ask whether the caller is looking to rent a property or wants a valuation of a property they own. That single question stops a landlord enquiry being logged as a viewing request and keeps the two workflows separate.",
+        "Once you know it is a valuation enquiry, work through the details in a set order. The valuer needs enough information to prioritise the callback and prepare, but the caller should not be left feeling interrogated. Keep the tone conversational and explain why each detail helps."
+      ]
+    },
+    {
+      "heading": "A simple script you can adapt",
+      "paragraphs": [
+        "Use this as a guide rather than a word-for-word recital. Adapt the wording to your branch and the tools you have connected."
+      ],
+      "items": [
+        "Opening: Thanks for calling. Are you looking to rent a property, or would you like a valuation on one you own?",
+        "If valuation: I can take a few details and pass them to our valuer, who will call you back. Can I start with the postcode or address of the property?",
+        "Property type: Is it a house or a flat, and how many bedrooms does it have?",
+        "Current position: Is the property currently empty, tenanted or occupied by you?",
+        "Callback: What days and times suit you best for the valuer to call?",
+        "Contact: What is the best number and email for the valuer to reach you on?",
+        "Close: I have noted those details and passed them to the valuer. They will call you within the window you gave. I cannot confirm a visit or give a rental figure today."
+      ]
+    },
+    {
+      "heading": "Keep the valuation request separate from an agreed visit",
+      "paragraphs": [
+        "A valuation enquiry is not a booked appointment. The caller may ask for a visit, and it is fine to note that they would like one, but the valuer should confirm the time and date. Say clearly that you are passing on the request and that the valuer will be in touch.",
+        "Do not quote rental figures, fee percentages or likely timescales on the call. Those are for the valuer to discuss after they have seen the property details. If the caller pushes for a number, explain that the valuer will give a considered view rather than a guess.",
+        "If your phone system uses an AI receptionist, it can capture the agreed details and take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is still not a confirmed booking, payment or sale. The valuer or branch team should confirm any visit."
+      ]
+    },
+    {
+      "heading": "Checklist for the branch valuer handover",
+      "paragraphs": [
+        "Before you end the call, check that the valuer has everything needed to make a useful callback. A short checklist keeps the handover consistent."
+      ],
+      "items": [
+        "Caller is a landlord or owner, not a prospective tenant",
+        "Property postcode or address recorded",
+        "Property type and number of bedrooms noted",
+        "Current occupancy status noted",
+        "Preferred callback days and times recorded",
+        "Best contact number and email confirmed",
+        "Caller told the valuer will call back and no figure was quoted"
+      ]
+    },
+    {
+      "heading": "Example of a clean handover",
+      "paragraphs": [
+        "Example: a caller says they own a two-bedroom flat and want to know what it could rent for. You confirm it is a valuation enquiry, take the postcode, note the flat is currently empty, record that they prefer weekday mornings and confirm their mobile number. You tell them the valuer will call back and that you cannot give a rental figure today.",
+        "The note passed to the valuer reads: valuation enquiry, two-bed flat, postcode recorded, currently empty, callback weekday mornings, mobile confirmed. No visit agreed and no figure quoted. That is enough for the valuer to call with context and arrange the next step.",
+        "Keeping the enquiry and the visit separate protects the landlord from a false expectation and gives the valuer a cleaner starting point. The same discipline applies whether the call is answered by a person or by an AI receptionist capturing agreed details."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Foxtons property valuation enquiry form",
+      "url": "https://www.foxtons.co.uk/valuations"
+    }
+  ],
+  "industry": "estate-agents",
+  "publishedAt": "2026-12-16",
+  "publication": "daily"
+}
