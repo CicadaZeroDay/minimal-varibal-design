@@ -1,0 +1,72 @@
+{
+  "slug": "missed-call-callback-list-for-trades",
+  "title": "How to organise a missed-call callback list for trades",
+  "description": "How a small trades business can run a daytime missed-call callback queue, with an example row, a clear owner and a colleague check for overdue callbacks.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "How to organise a missed-call callback list for trades",
+      "paragraphs": [
+        "A missed-call callback list for trades is a simple daytime queue: every missed call gets one row, one owner and a promised callback window. The aim is that no caller waits without someone knowing about it. Keep the list where the team can see it during the working day, and make sure one person is responsible for checking it.",
+        "The list is not a booking system. A row records that someone called and needs a reply; the job is only done when the callback has happened and the outcome is noted. That keeps expectations clear for both the team and the customer."
+      ]
+    },
+    {
+      "heading": "What each row should hold",
+      "paragraphs": [
+        "Keep the columns few and useful. The ICO guidance says personal data should be adequate, relevant and limited to what is necessary for the purpose, so record what you need to call back and no more. A workable row looks like this example, which is invented for illustration:"
+      ],
+      "items": [
+        "Call time: 10:42",
+        "Short reason: boiler not heating, wants a visit",
+        "Callback contact: name and the number they left",
+        "Owner: the person who will ring back",
+        "Promised window: today, 12:00 to 13:00",
+        "Status: open or complete"
+      ]
+    },
+    {
+      "heading": "Assigning an owner and a window",
+      "paragraphs": [
+        "Every row needs a named owner before it leaves the intake step. An unowned row is the one that gets forgotten when the phone rings again. The promised window should be realistic for the day's workload, and the owner should know it is theirs.",
+        "When the callback is made, the owner updates the status and adds a short note on the outcome, such as a visit requested or a quote to follow. If the caller cannot be reached, the row stays open with a new window rather than being quietly closed."
+      ]
+    },
+    {
+      "heading": "The second-colleague check",
+      "paragraphs": [
+        "A second colleague should look at the list partway through the day and again before close. Their job is to spot rows where the promised window has passed and the status is still open. They then ask the owner for an update or reassign the callback if the owner is stuck on a job.",
+        "This check works because it does not rely on the busiest person remembering. Keep it short: scan the open rows, compare the promised window with the time, and confirm each overdue row has a new owner or a new window."
+      ]
+    },
+    {
+      "heading": "A simple daytime workflow",
+      "paragraphs": [
+        "Run the queue in the same order each day so it becomes routine. The steps below are a starting point you can adapt to your team."
+      ],
+      "items": [
+        "Capture the missed call as a row as soon as it is noticed",
+        "Add the short reason and callback contact from what the caller left",
+        "Assign one owner and a promised window",
+        "Make the callback and update the status with a brief outcome",
+        "Have a second colleague check for overdue open rows mid-afternoon and before close",
+        "Reassign or re-window any row that has slipped"
+      ]
+    },
+    {
+      "heading": "Keeping the list tidy",
+      "paragraphs": [
+        "Review the list at the end of the day and clear completed rows into a separate record if you need one. Keep only the details needed to follow up the enquiry. If you use a phone service that captures agreed details, treat the captured enquiry as a starting point for the callback, not as a confirmed booking or sale.",
+        "The test of a good queue is simple: at any point in the day, someone can look at the list and say who is calling whom, by when, and what is still open."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "ICO data minimisation guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/"
+    }
+  ],
+  "publishedAt": "2026-12-17",
+  "publication": "daily"
+}
