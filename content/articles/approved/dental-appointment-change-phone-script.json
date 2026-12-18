@@ -1,0 +1,71 @@
+{
+  "slug": "dental-appointment-change-phone-script",
+  "title": "A dental reception script for changing or cancelling appointments",
+  "description": "A practical phone script for dental reception teams handling appointment changes and cancellations, with a checklist and example call.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "The short answer: what a change-of-appointment script should do",
+      "paragraphs": [
+        "A dental appointment change phone script is a short, structured guide for reception staff taking a request to move or cancel an existing visit. It should confirm the caller's identity using only the identifiers your practice has approved, capture the change they want, and agree a callback or next step. It should not confirm a new slot unless the person taking the call is authorised to change the diary.",
+        "Keep the script administrative. If the caller describes pain, swelling or another symptom, or asks about treatment, eligibility or fees, stop the change script and follow your practice's existing process for that request. The script's job is to route the call correctly, not to advise."
+      ]
+    },
+    {
+      "heading": "The script, step by step",
+      "paragraphs": [
+        "Use the same opening each time so callers know they have reached the right place and staff do not improvise identifiers."
+      ],
+      "items": [
+        "Open: 'Good morning, [practice name], this is [name]. Are you calling to change or cancel an appointment you already have?'",
+        "Identify: ask only for the identifiers your practice approves, such as name, date of birth and the appointment date. Do not ask for clinical details.",
+        "Capture the request: 'Which appointment would you like to move, and what day or time would suit you better?' Note the preferred options rather than promising one.",
+        "Check the diary rules: if you are not authorised to rebook, say so plainly and record the request for an authorised colleague.",
+        "Agree the next step: 'I'll pass this to the team who manage the diary. When is the best number and time to reach you?'",
+        "Close: repeat back the appointment affected, the change requested and the callback details, then confirm what happens next."
+      ]
+    },
+    {
+      "heading": "What to leave out",
+      "paragraphs": [
+        "A change script is not a triage script. Do not ask what the problem is, whether the appointment is still needed clinically, or what a move might cost. Those questions belong to the practice's existing clinical or administrative process, and answering them on the phone can create commitments the practice has not agreed.",
+        "Similarly, do not confirm a cancellation as final until the diary has actually been updated. A captured request is a message to the team, not a completed change."
+      ]
+    },
+    {
+      "heading": "Example call",
+      "paragraphs": [
+        "Example situation, invented for illustration: a caller rings to move a check-up from Thursday to a later week. The receptionist opens with the standard line, confirms the caller's name, date of birth and the Thursday appointment, and notes two preferred days. Because the receptionist is not authorised to rebook, they explain that the diary team will call back, take a mobile number and a suitable time, and read the details back. The caller is told the Thursday slot is not yet released. Nothing clinical is discussed and no fee is mentioned."
+      ]
+    },
+    {
+      "heading": "Checklist before you end the call",
+      "paragraphs": [],
+      "items": [
+        "Existing appointment identified by date and time",
+        "Minimum approved identifiers collected",
+        "Requested change and preferred options recorded",
+        "Callback number and time agreed",
+        "Caller told clearly whether the change is confirmed or pending",
+        "Any symptom, treatment or fee question handed to the existing process",
+        "Notes passed to the authorised person who manages the diary"
+      ]
+    },
+    {
+      "heading": "Where this fits with other call handling",
+      "paragraphs": [
+        "Some practices use a receptionist or an answering service for these calls. No Missed Calls handles forwarded calls with an AI receptionist, captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale, so the same rule applies: the diary change stays with authorised staff.",
+        "For a local administrative example, one NHS dental service directs changes and cancellations to its team by phone or email. Treat that as an example of practice-level routing, not a universal NHS rule; check your own practice's process before adopting a script."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Croydon Health Services NHS Trust dentistry appointment contact details",
+      "url": "https://www.croydonhealthservices.nhs.uk/a-to-z-of-services/service/dentistry-and-maxillofacial-74/"
+    }
+  ],
+  "industry": "dental-practices",
+  "publishedAt": "2026-12-18",
+  "publication": "daily"
+}
