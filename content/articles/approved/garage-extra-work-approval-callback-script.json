@@ -1,0 +1,76 @@
+{
+  "slug": "garage-extra-work-approval-callback-script",
+  "title": "A garage callback script for additional work approval",
+  "description": "A practical callback script for garages handling additional work approval, with a workflow, checklist and example labels for pending and approved jobs.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "How do you get approval for additional work by callback?",
+      "paragraphs": [
+        "Use a short callback script so the person answering the phone can take a clear message when a job needs approval for additional work. The caller should identify the work order, explain that an adviser needs to call back, and say who will confirm the scope, price and approval. The appointment team should not treat the call as approval.",
+        "Keep the handover operational. The Motor Ombudsman notes that additional work can arise after diagnosis, so separate the message from the customer's decision. The script below is an example for a service adviser preparing an update after a change in scope."
+      ]
+    },
+    {
+      "heading": "Example callback script",
+      "paragraphs": [
+        "Caller: “I'm calling about work order [number] for [vehicle registration]. The job needs an adviser callback about additional work. Please record that the scope and price still need to be confirmed.”",
+        "Adviser or receptionist: “I've noted work order [number]. Who should the adviser call, and what is the best number and time? I'll record the request but won't confirm the work or price.”",
+        "Caller: “Please ask [adviser name] to call [customer name] on [number]. [Adviser name] will confirm the scope, price and approval with the customer. The job stays pending until the customer agrees.”",
+        "Receptionist: “I've recorded the callback request. I'll pass it to [adviser name] and mark the job as pending approval.”"
+      ]
+    },
+    {
+      "heading": "Workflow for the handover",
+      "paragraphs": [],
+      "items": [
+        "Identify the work order, vehicle registration and customer name before discussing the change in scope.",
+        "Record why an adviser callback is needed without giving a diagnosis or repair instruction.",
+        "Capture the customer's preferred number and callback time, plus any agreed details the team needs.",
+        "State that the adviser will confirm scope, price and approval; do not describe the job as approved.",
+        "Pass the message to the named adviser and mark the job as pending approval until the customer agrees.",
+        "If the customer agrees later, record the approval against the work order and update the label to approved."
+      ]
+    },
+    {
+      "heading": "Example labels for the job record",
+      "paragraphs": [
+        "Use plain labels so everyone can see where the job stands. These are examples, not a required system."
+      ],
+      "items": [
+        "Pending approval: callback requested; scope and price to be confirmed by the adviser.",
+        "Callback booked: adviser to call the customer at the agreed time.",
+        "Approved: customer has agreed the additional work and the adviser has recorded it.",
+        "Not approved: customer has declined or the job is on hold; record the reason given."
+      ]
+    },
+    {
+      "heading": "Checklist before ending the call",
+      "paragraphs": [],
+      "items": [
+        "Work order and vehicle identified.",
+        "Callback reason recorded as additional work approval.",
+        "Customer name, number and preferred time captured.",
+        "Named adviser and confirmation responsibility stated.",
+        "Job label set to pending approval, not approved.",
+        "Message passed to the adviser or appointment team."
+      ]
+    },
+    {
+      "heading": "Where an AI receptionist fits",
+      "paragraphs": [
+        "If calls are forwarded, an AI receptionist can capture the agreed details for the team and take appointment requests. It can transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale, and it does not approve additional work.",
+        "Keep the same discipline: the caller identifies the work order, the message records that an adviser callback is needed, and the adviser confirms scope, price and approval with the customer."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Motor Ombudsman customer guidance on additional work",
+      "url": "https://www.themotorombudsman.org/knowledge/garage-say-they-need-to-do-more-work-than-was-agreed/"
+    }
+  ],
+  "industry": "garages",
+  "publishedAt": "2026-12-19",
+  "publication": "daily"
+}
