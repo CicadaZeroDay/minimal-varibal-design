@@ -1,0 +1,60 @@
+{
+  "slug": "business-phone-hunt-group-handover-checklist",
+  "title": "A business phone hunt group handover checklist",
+  "description": "A practical checklist for sharing one business number across staff phones, covering ring order, no-answer ownership, lunchtime testing and provider sign-off.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What a hunt group handover checklist should cover",
+      "paragraphs": [
+        "A business phone hunt group lets one business number ring several staff phones in turn, so a call can be answered by whoever is free. BT Business documents a hunt group as one way to share calls from a single business number among staff phones, and notes that features depend on the provider and product.",
+        "The handover checklist is about people as much as settings. Before anyone changes the routing, agree who owns the main line, the order staff phones ring in, who deals with a call nobody answers, how lunchtime cover is tested, and who confirms the final setup with the provider.",
+        "This guide is for multi-person cover of one number. It is not about forwarding a single busy line to one other phone."
+      ]
+    },
+    {
+      "heading": "Example: front desk first, backup team second",
+      "paragraphs": [
+        "Consider an example of a small office with a front desk and a backup team. The main line is the published number. The front desk phone rings first, then two backup team phones in a set order. If nobody picks up, the call goes to a named no-answer owner rather than disappearing.",
+        "The no-answer owner might be the office manager during the morning and a backup team lead in the afternoon. The point is that a person, not a group inbox, is responsible for checking missed calls and deciding what happens next.",
+        "At lunchtime, the front desk may be away from the phone. The checklist should say who covers that period and how the team will test that the backup phones actually ring. This is an invented example, not a report of a real business."
+      ]
+    },
+    {
+      "heading": "Handover checklist",
+      "paragraphs": [],
+      "items": [
+        "Name the main business number and the person responsible for it.",
+        "List staff phones in ringing order, with a named owner for each position.",
+        "Name the no-answer owner for each part of the day and say how they will follow up missed calls.",
+        "Agree who covers lunchtime and other known absences.",
+        "Write down how the team will test routing, including a lunchtime test call.",
+        "Name the person who confirms the final routing with the provider.",
+        "Record where the agreed setup is stored so new starters can find it."
+      ]
+    },
+    {
+      "heading": "Testing lunchtime cover",
+      "paragraphs": [
+        "A lunchtime test is a simple way to check that the handover works when the first phone is not being answered. Agree a time, call the main number from another phone, and note which phones ring and in what order.",
+        "If the call reaches the no-answer owner, confirm that they know what to do with it. If it does not, record the gap and ask the provider contact to review the routing. Keep the test factual: what rang, what did not, and who was meant to answer.",
+        "Do not assume that a feature available on one provider's product works the same way on another. Check the current setup with the provider before changing responsibilities."
+      ]
+    },
+    {
+      "heading": "Confirming the routing with the provider",
+      "paragraphs": [
+        "One person should own the conversation with the provider. They can confirm the main line, the staff order, the no-answer destination and any lunchtime arrangement in plain language.",
+        "After confirmation, update the checklist and tell the team what changed. A captured enquiry or a test call is not a confirmed booking or sale; it is simply evidence that the routing behaved as expected during the test."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BT Business guide to Cloud Voice Hunt Groups",
+      "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/manage-calls-on-bt-cloud-voice/hunt-groups-for-bt-cloud-voice-and-how-to-use-them/"
+    }
+  ],
+  "publishedAt": "2026-12-20",
+  "publication": "daily"
+}
