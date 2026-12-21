@@ -1,0 +1,64 @@
+{
+  "slug": "letting-agent-maintenance-report-phone-checklist",
+  "title": "A letting agent phone checklist for routine maintenance reports",
+  "description": "A practical phone checklist for letting agents taking routine maintenance reports from tenants, with a worked example and follow-up workflow.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "How should a letting agent take routine maintenance calls?",
+      "paragraphs": [
+        "Use a short, repeatable phone checklist so every routine maintenance call is captured the same way. The aim is an accurate administrative record for the property team, not a diagnosis or a decision about repairs. Ask for the property reference, what the tenant has noticed, a callback number and when access might be convenient.",
+        "Keep urgent concerns separate. If a caller describes something that sounds urgent or unsafe, stop the routine checklist and direct them to your agency's approved urgent reporting route. Do not advise on repairs, access rights or legal matters on the call.",
+        "For routine reports, confirm the details back to the caller before ending the call. A captured enquiry is not a confirmed booking, payment or sale, and it does not commit the agency to a particular repair or timescale."
+      ]
+    },
+    {
+      "heading": "The routine maintenance phone checklist",
+      "paragraphs": [],
+      "items": [
+        "Property reference and tenant name, plus a callback number and best time to call.",
+        "A plain description of what the tenant has observed, in their own words.",
+        "How long it has been noticeable and whether it has changed recently.",
+        "Convenient access windows, and any notes the tenant wants passed on about access.",
+        "Whether the tenant has already reported it, and any reference they were given.",
+        "Read the details back and confirm the agency will pass them to the property team."
+      ]
+    },
+    {
+      "heading": "Worked example: a stiff cupboard door",
+      "paragraphs": [
+        "Example situation: a tenant calls about a kitchen cupboard door that is stiff but still opens and closes. It is a routine report, so the checklist applies. The tenant gives the property reference, says the door has been stiff for about a week and that it still works, and offers weekday morning access windows.",
+        "Record the observation as the tenant described it, for example: 'Kitchen cupboard door stiff to open and close; still usable; noticed about a week ago.' Note the callback number and the access windows. Do not add a cause, a fix or a promise about when someone will attend.",
+        "If the call is handled by an AI receptionist, it can capture these agreed details for the team and take an appointment request if your rules allow it. The property team then decides what happens next."
+      ]
+    },
+    {
+      "heading": "Recording the issue and following up",
+      "paragraphs": [
+        "Log the call against the property reference the same day. Keep the tenant's wording separate from any internal notes so the original report stays clear. If the tenant also puts the concern in writing, attach or cross-reference it to the phone record.",
+        "Send a short acknowledgment confirming what was recorded and that it has been passed to the property team. Avoid promising a visit date unless one has actually been agreed.",
+        "When the property team reviews the report, they can decide whether to arrange access, ask the tenant for more detail or route it elsewhere. Update the record with the outcome so the next person who speaks to the tenant can see the history."
+      ]
+    },
+    {
+      "heading": "Quick review before you end the call",
+      "paragraphs": [],
+      "items": [
+        "Property reference matches the record.",
+        "Observation is in the tenant's words, with no diagnosis added.",
+        "Callback number and access windows are confirmed.",
+        "Urgent concerns have been sent to the approved route instead.",
+        "The tenant knows what happens next and that the report is not a confirmed appointment."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "GOV.UK guide for tenants on reporting repairs in England",
+      "url": "https://www.gov.uk/government/publications/how-to-rent-a-safe-home/how-to-rent-a-safe-home"
+    }
+  ],
+  "industry": "estate-agents",
+  "publishedAt": "2026-12-21",
+  "publication": "daily"
+}
