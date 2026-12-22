@@ -1,0 +1,63 @@
+{
+  "slug": "trade-voicemail-callback-message-script",
+  "title": "A voicemail message script for returning trade enquiries",
+  "description": "A short, practical script for tradespeople leaving a voicemail when returning an enquiry, with a checklist and example message.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What to say when your return call goes to voicemail",
+      "paragraphs": [
+        "If you are returning a trade enquiry and the caller does not answer, leave a short voicemail that makes it easy for them to call you back. Say who you are, give your business name and callback number, and tell them what to do next. Keep it neutral: do not mention the customer's address, the job details or anything you have not agreed.",
+        "BT Business documents voicemail as a route when incoming calls are unavailable or unanswered on its phone system. That makes a clear return-call message useful, because the caller may hear it later when they are away from their phone or busy on site."
+      ]
+    },
+    {
+      "heading": "A simple return-call script",
+      "paragraphs": [
+        "Use this as a starting point and adjust the wording to sound like you. The aim is a message the caller can act on without needing to replay it several times."
+      ],
+      "items": [
+        "Hello, this is [your name] from [business name]. I am returning your call about a trade enquiry.",
+        "Please call me back on [callback number]. If I miss you, I will try again [expected second attempt, for example tomorrow morning].",
+        "If it is easier, you can reply to the number I called from or send a text with your name and the best time to reach you.",
+        "Thanks for your call. I look forward to speaking with you."
+      ]
+    },
+    {
+      "heading": "Keep private details out of the message",
+      "paragraphs": [
+        "A voicemail can be heard by someone else, so avoid saying the customer's address, the type of job, access details or anything that identifies the property. Instead, refer generally to 'your enquiry' or 'your call'. If you need to confirm details, do that when you speak to the customer directly.",
+        "Do not promise a visit, a start date or a price in the message unless you have already agreed it with the customer. A return call is simply an attempt to make contact, not a confirmed booking."
+      ]
+    },
+    {
+      "heading": "Checklist before you hang up",
+      "paragraphs": [
+        "Pause for a moment before recording. A few seconds spent checking the basics can make the difference between a callback and a missed opportunity."
+      ],
+      "items": [
+        "Say your name and business name clearly.",
+        "Give one callback number and repeat it slowly.",
+        "State when you will try again, if you plan to.",
+        "Offer one simple action, such as calling back or texting.",
+        "Leave out addresses, job details and unagreed promises.",
+        "Keep the message under about 30 seconds."
+      ]
+    },
+    {
+      "heading": "Example message for an unanswered return call",
+      "paragraphs": [
+        "Here is an example of a neutral message. It is invented for illustration and contains no private job details: 'Hello, this is Sam from Greenway Trades. I am returning your call about a trade enquiry. Please call me back on 01234 567890. If I miss you, I will try again tomorrow morning. If it is easier, you can send a text with your name and the best time to reach you. Thanks for your call.'",
+        "If your phone system or reception service captures the enquiry instead of connecting you, remember that a captured enquiry is not a confirmed booking, payment or sale. The same neutral approach applies: record what the caller agreed to share, and follow up directly."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "BT Business guide to Cloud Voice voicemail",
+      "url": "https://business.bt.com/help/guides/guide-to-bt-cloud-voice/use-voicemail/using-voicemail-on-bt-cloud-voice/"
+    }
+  ],
+  "publishedAt": "2026-12-22",
+  "publication": "daily"
+}
