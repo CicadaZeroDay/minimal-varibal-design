@@ -1,0 +1,76 @@
+{
+  "slug": "vet-new-client-registration-phone-checklist",
+  "title": "A phone checklist for new vet client registration enquiries",
+  "description": "A practical phone checklist for vet practices handling new client registration enquiries, including branch choice, pet type and callback details.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What to capture on a new client registration call",
+      "paragraphs": [
+        "The first job is to find out which practice the owner wants to join. Someone choosing between branches may ring the wrong one, so confirm the intended practice early. Medivet, for example, starts new client registration by asking people to choose a local practice and use that practice page. Treat that as one example of branch-specific administration rather than a universal rule.",
+        "Once the branch is clear, capture the pet type, the owner's name and a callback number. These are the basics your team needs to route the enquiry. Keep the call focused on registration administration and avoid drifting into clinical discussion."
+      ],
+      "items": [
+        "Intended practice or branch, confirmed back to the caller",
+        "Pet type, such as dog, cat, rabbit or other",
+        "Owner's full name",
+        "Best callback number and a suitable time to call",
+        "Whether the owner is already registered at another branch of your practice"
+      ]
+    },
+    {
+      "heading": "A simple workflow for the call",
+      "paragraphs": [
+        "Use the same sequence every time so nothing is missed. The aim is a clean handover to whoever confirms registration, not a completed booking on the first call.",
+        "Example: an owner rings saying they are deciding between two branches and have a new puppy. You confirm which branch they mean, note the pet type, take their name and callback number, and tell them the team will confirm the registration route and availability. The enquiry is then passed on rather than marked complete."
+      ],
+      "items": [
+        "Greet the caller and ask which practice they are considering",
+        "Confirm the intended branch and repeat it back",
+        "Record pet type, owner name and callback details",
+        "Check your practice's registration route and current availability",
+        "Tell the caller what happens next and when to expect a callback",
+        "Mark the enquiry complete only once staff have confirmed the route and availability"
+      ]
+    },
+    {
+      "heading": "Checklist before marking an enquiry complete",
+      "paragraphs": [
+        "A captured enquiry is not a confirmed registration, booking or sale. Keep that distinction clear in your notes and in what you tell the caller.",
+        "Use this checklist at the end of each call to confirm the handover is ready."
+      ],
+      "items": [
+        "Intended practice recorded and confirmed with the caller",
+        "Pet type and owner name captured",
+        "Callback number checked digit by digit",
+        "Registration route confirmed by the relevant branch",
+        "Availability checked before any next step is promised",
+        "Caller told what will happen next",
+        "Enquiry passed to the right person or team"
+      ]
+    },
+    {
+      "heading": "Keeping the call on track",
+      "paragraphs": [
+        "New client calls can wander into questions about symptoms, history, treatment, emergencies, records transfers, payment or medication. Those topics sit outside this checklist. Acknowledge the question, note that the team will help with it, and return to the registration details.",
+        "If a caller describes something urgent, follow your practice's own escalation route rather than continuing the registration checklist. The checklist is for routine registration administration only."
+      ]
+    },
+    {
+      "heading": "Using an AI receptionist for forwarded calls",
+      "paragraphs": [
+        "If calls are forwarded to an AI receptionist, it can capture the agreed details for your team and take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. The same limits apply: a captured enquiry is not a confirmed booking, payment or sale.",
+        "Set the receptionist to collect the branch, pet type, name and callback number, then route the enquiry to staff for confirmation. Review captured details against this checklist before anyone treats the enquiry as complete."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Medivet new client registration guide",
+      "url": "https://www.medivetgroup.com/client-registration/"
+    }
+  ],
+  "industry": "vets",
+  "publishedAt": "2026-12-23",
+  "publication": "daily"
+}
