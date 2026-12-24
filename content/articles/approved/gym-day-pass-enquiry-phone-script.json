@@ -1,0 +1,65 @@
+{
+  "slug": "gym-day-pass-enquiry-phone-script",
+  "title": "A gym reception script for day pass enquiries",
+  "description": "A practical reception script for gym day pass enquiries, covering the details to capture and how to confirm the local pass process.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "How to handle a gym day pass enquiry",
+      "paragraphs": [
+        "A gym day pass enquiry needs a clear, friendly response that captures the details your team needs to follow up. The caller usually wants to know whether they can visit a particular club on a particular date, so start by confirming which gym and day they have in mind. Do not promise admission or quote a price until your local pass process has been checked.",
+        "Keep the conversation separate from a membership tour. A day pass enquiry is about a one-off visit, not a sales appointment. Ask what they want to use during the visit and note any facility they would like staff to check, such as a studio, pool or changing area. Avoid recommending activities or commenting on who is eligible to use the pass."
+      ]
+    },
+    {
+      "heading": "A simple phone script",
+      "paragraphs": [
+        "Use this as a guide rather than a word-for-word script. Adapt it to your club's tone and make sure the person answering knows where to record the details.",
+        "Example opening: “Thanks for calling [club name]. Are you asking about a day pass for a one-off visit?” If the caller is unsure which club they mean, ask for the town or branch name and read back the location you have noted.",
+        "Example questions: “Which date are you hoping to visit?” “Would you like us to check a particular facility before you come?” “What is the best number and time to call you back?” Confirm the spelling of the caller's name and repeat the date and club back to them.",
+        "Example close: “I've noted your enquiry for [club] on [date]. I can't confirm the pass yet, but our team will check the local process and call you back on [number].”"
+      ]
+    },
+    {
+      "heading": "What to capture on every call",
+      "paragraphs": [],
+      "items": [
+        "Caller's name and best callback number",
+        "Preferred callback time",
+        "Intended club or location",
+        "Preferred visit date",
+        "Facility the caller wants staff to check",
+        "Whether the caller is asking about a day pass or a membership tour",
+        "Any question the caller wants answered before they visit"
+      ]
+    },
+    {
+      "heading": "Confirm the local process before promising anything",
+      "paragraphs": [
+        "Day pass arrangements can differ by club, so treat the enquiry as a request for information rather than a booking. Check your own local process before telling the caller they can come in. The Gym Group describes day passes for a chosen gym and date, which is a useful reminder to capture both details at the first point of contact.",
+        "If your club uses an AI receptionist such as No Missed Calls, it can answer forwarded calls, capture agreed details and take appointment requests when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale, so your team should still review it and confirm the local pass process before replying."
+      ]
+    },
+    {
+      "heading": "Reception checklist for day pass calls",
+      "paragraphs": [],
+      "items": [
+        "Greet the caller and ask whether this is a day pass or membership enquiry",
+        "Confirm the intended club and preferred visit date",
+        "Note any facility the caller wants checked",
+        "Record name, callback number and preferred time",
+        "Explain that the local pass process will be confirmed",
+        "Pass the enquiry to the person responsible for that club",
+        "Call back with the confirmed process rather than a promise of admission"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Gym Group UK day pass information",
+      "url": "https://www.thegymgroup.com/gym-memberships/day-passes/"
+    }
+  ],
+  "publishedAt": "2026-12-24",
+  "publication": "daily"
+}
