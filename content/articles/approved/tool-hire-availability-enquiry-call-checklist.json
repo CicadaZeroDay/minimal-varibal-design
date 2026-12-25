@@ -1,0 +1,73 @@
+{
+  "slug": "tool-hire-availability-enquiry-call-checklist",
+  "title": "A tool hire availability enquiry checklist",
+  "description": "A practical checklist for tool hire desks taking availability enquiries by phone, with a script, capture fields and clear handover rules.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "Answer the availability question first",
+      "paragraphs": [
+        "A tool hire availability enquiry call checklist helps you capture what the caller wants without promising stock you have not checked. The aim is a clean enquiry record: the equipment name as the caller gives it, the hire dates, the branch or delivery area and a callback number. Availability, price and any hold are confirmed later by the desk.",
+        "This matters because a quote request is not an order. Some hire marketplaces let customers request a quote before ordering and route enquiries to an operations team to check details with sellers. Your desk should work the same way: capture, then verify."
+      ]
+    },
+    {
+      "heading": "A short script for the hire desk",
+      "paragraphs": [
+        "Use plain questions and read the details back. Do not advise on which machine suits the job, how to operate it or what identification is needed.",
+        "Example script: “Thanks for calling. Which item are you looking for, and what dates would you need it? Is that collection from a branch or delivery to an address or area? And what is the best number to call you back on?” Then: “I’ve noted [item] for [dates] at [branch or area]. I’ll pass this to the hire desk to check availability and call you back.”"
+      ],
+      "items": [
+        "Equipment name exactly as the caller says it, plus any size or attachment they mention",
+        "Hire start date and return date, including whether collection or delivery is needed",
+        "Branch name or delivery area, not a full address unless your process requires it",
+        "Caller name and callback number, plus a good time to call",
+        "Whether the caller wants a quote, a stock check or to place a hire later"
+      ]
+    },
+    {
+      "heading": "Keep three things separate",
+      "paragraphs": [
+        "Availability, quote and confirmed hire are different stages. Mixing them up causes disputes. A caller asking “have you got one?” needs a stock check, not a price. A caller asking “how much?” needs a quote. A caller ready to book needs the desk to confirm dates, terms and payment.",
+        "Label each enquiry clearly in your notes. Write “availability enquiry – not held” rather than “booked”. If the desk cannot confirm stock, say so and offer a callback. Never imply a machine is reserved until the desk has recorded the hold under your own rules."
+      ]
+    },
+    {
+      "heading": "Capture checklist for every call",
+      "paragraphs": [
+        "Run through this list before ending the call. It takes under a minute and prevents the most common callbacks."
+      ],
+      "items": [
+        "Item name as provided by the caller",
+        "Start and end dates, with times if your branch uses them",
+        "Collection branch or delivery area",
+        "Callback name and number",
+        "Enquiry type: availability, quote or booking request",
+        "Any deadline the caller mentions, such as a job starting Monday",
+        "Who will call back and by when"
+      ]
+    },
+    {
+      "heading": "Handover and callback rules",
+      "paragraphs": [
+        "Pass the enquiry to the person or team who checks stock and dates. Give them the raw details, not a summary that loses the caller’s wording. If the caller used an unusual name for a tool, keep it and add a plain description only if the caller gave one.",
+        "Set a callback expectation you can keep. “We’ll call you back within the hour” is only useful if someone will. If the desk is busy, say when the caller can expect a call and log it.",
+        "If you use a call answering service, make sure it captures the same fields and does not quote prices, confirm stock or take payment details. A captured enquiry is not a confirmed booking, payment or sale."
+      ]
+    },
+    {
+      "heading": "Example enquiry record",
+      "paragraphs": [
+        "Example only: a caller asks for a “petrol breaker” for Friday to Monday, collection from the local branch, callback on a mobile number. The note reads: availability enquiry, petrol breaker as stated, Fri–Mon, branch collection, callback number recorded, desk to check stock and call back. No price quoted, no hold promised."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "HSS ProService marketplace quote workflow",
+      "url": "https://www.hssproservice.com/features/quotes"
+    }
+  ],
+  "publishedAt": "2026-12-25",
+  "publication": "daily"
+}
