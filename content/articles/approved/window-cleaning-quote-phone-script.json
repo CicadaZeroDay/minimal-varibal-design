@@ -1,0 +1,74 @@
+{
+  "slug": "window-cleaning-quote-phone-script",
+  "title": "A window cleaning quote phone script",
+  "description": "A practical phone script for taking domestic window cleaning quote enquiries, separating first cleans from ongoing rounds and capturing the right details.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What your window cleaning quote phone script needs to do",
+      "paragraphs": [
+        "A good window cleaning quote phone script captures enough detail to decide the next step without turning the call into a survey. The aim is to take a clear enquiry, not to price the job on the phone. Ask for the postcode, property type, approximate window count, whether the customer wants a one-off or recurring clean, and a callback number.",
+        "Treat the first clean and an ongoing round as different enquiries. A first clean may need more time or a site visit, while a regular round is usually about access, frequency and expectations. Your script should make that distinction early so the team knows what to arrange.",
+        "The fields below are a practical intake example, not a rule for every cleaner. A Northamptonshire provider asks for postcode, property type and approximate windows and doors in its quote enquiry, which shows how simple the basics can be."
+      ]
+    },
+    {
+      "heading": "Opening the call",
+      "paragraphs": [
+        "Start with a short, friendly greeting and confirm you are taking details for a quote. Example: “Thanks for calling. I can take a few details so the team can arrange your window cleaning quote. Is this for a first clean or a regular round?”",
+        "If the caller is unsure, ask whether they want a one-off clean or a recurring service. Do not promise a price, a slot or a visit time during this call."
+      ]
+    },
+    {
+      "heading": "The questions to ask",
+      "paragraphs": [
+        "Keep the questions in a fixed order so nothing is missed. Read them back at the end and confirm the callback number."
+      ],
+      "items": [
+        "Postcode and property type, such as terraced, semi-detached, detached or flat.",
+        "Approximate number of windows and doors to be cleaned.",
+        "One-off clean or recurring round, and any preferred frequency.",
+        "Access notes the caller wants to share, such as parking or gate details.",
+        "Callback number and the best time to call.",
+        "Whether the caller has used a window cleaner before, if relevant to the enquiry."
+      ]
+    },
+    {
+      "heading": "What not to ask or say on the call",
+      "paragraphs": [
+        "Do not ask for photographs that show identifying information, such as house numbers, faces or vehicle registration plates. If a photo would help later, the team can request it separately with clear guidance.",
+        "Do not give work-at-height advice or comment on ladders, poles, roofs or safety equipment. That is for the team to assess. Do not quote prices or suggest what the job should cost.",
+        "Avoid promising that a captured enquiry is a confirmed booking. A captured enquiry is not a confirmed booking, payment or sale. The team decides what to inspect or quote."
+      ]
+    },
+    {
+      "heading": "Closing the call",
+      "paragraphs": [
+        "Summarise the details back to the caller and explain what happens next. Example: “I’ve noted a semi-detached house, about twelve windows, a regular round and your callback number. The team will review the details and contact you to discuss the quote.”",
+        "If your setup uses an AI receptionist, it can handle forwarded calls, capture agreed details for the team and take appointment requests when the relevant tools and rules are connected. It can also transfer calls or send payment links where those are set up. Keep the script clear that the team still decides what to inspect or quote."
+      ]
+    },
+    {
+      "heading": "Quick checklist for the team",
+      "paragraphs": [
+        "Use this checklist after each enquiry to keep the handover consistent."
+      ],
+      "items": [
+        "Postcode and property type recorded.",
+        "Approximate window and door count noted.",
+        "First clean or ongoing round identified.",
+        "Callback number and best time confirmed.",
+        "No price, booking or work-at-height advice given.",
+        "Enquiry passed to the person who will decide the next step."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Clear Glass domestic window cleaning quote form",
+      "url": "https://clearglass-windowcleaning.co.uk/contact/"
+    }
+  ],
+  "publishedAt": "2026-12-27",
+  "publication": "daily"
+}
