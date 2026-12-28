@@ -1,0 +1,74 @@
+{
+  "slug": "parcel-collection-enquiry-phone-checklist",
+  "title": "A parcel collection enquiry checklist for a courier desk",
+  "description": "A practical phone checklist for courier desks taking parcel collection enquiries, with a workflow, example and what to route to dispatch.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What to capture on a parcel collection enquiry call",
+      "paragraphs": [
+        "A parcel collection enquiry phone checklist should capture enough detail to assess the request before anyone quotes or confirms. The aim is a complete, accurate record the dispatch team can act on, not a booking made on the call.",
+        "Work through the checklist below in order. If the caller does not know an answer, record that it is unknown rather than guessing, and agree who will confirm it and when."
+      ],
+      "items": [
+        "Pickup address in full, including business name and pickup postcode",
+        "Proposed collection date, plus any time window the caller needs",
+        "Parcel count, and whether any item is unusually large or heavy",
+        "Caller name, phone number and email for follow-up",
+        "Whether a booking reference already exists, and its number if so",
+        "Any access notes for the business address, such as a loading bay or reception"
+      ]
+    },
+    {
+      "heading": "Run the call as a short workflow",
+      "paragraphs": [
+        "Open by confirming you are taking details for a collection enquiry, not confirming a pickup. Then work through the checklist while repeating key details back, especially the postcode and date.",
+        "Close by telling the caller what happens next: dispatch will review the request and contact them. Note the time of the call and who took it so the handover is clear."
+      ],
+      "items": [
+        "Confirm the enquiry is for a collection, not a delivery or a complaint",
+        "Take the pickup address and postcode first, then the proposed date",
+        "Record parcel count and any access notes",
+        "Capture contact details and any existing booking reference",
+        "Read back the postcode, date and parcel count",
+        "Tell the caller dispatch will review and respond, and log the call"
+      ]
+    },
+    {
+      "heading": "Example: a small shop requesting a business-address pickup",
+      "paragraphs": [
+        "Example situation: a shop owner calls to ask for parcels to be collected from the shop address on a proposed date. The desk records the shop name, full address and pickup postcode, the proposed date, the parcel count, the owner's phone and email, and whether a booking reference already exists.",
+        "The desk does not quote a price or promise a collection slot. It notes that the request is for a business address and passes the record to dispatch to assess suitability and respond. This keeps the enquiry accurate without committing the business to anything on the call."
+      ]
+    },
+    {
+      "heading": "What to route to dispatch rather than answer",
+      "paragraphs": [
+        "Some questions need dispatch or the relevant team, not a desk decision. Route these rather than improvising an answer.",
+        "This matters for suitability, delivery promises and anything involving pricing, restricted goods or safe-place instructions. A captured enquiry is not a confirmed booking, payment or sale, so avoid language that suggests otherwise."
+      ],
+      "items": [
+        "Whether the collection is suitable for the address or parcel type",
+        "Delivery timescales or promises",
+        "Pricing or quotes",
+        "Restricted or prohibited goods questions",
+        "Safe-place or leave-with-neighbour requests"
+      ]
+    },
+    {
+      "heading": "A note on booking the pickup separately",
+      "paragraphs": [
+        "Royal Mail gives customers a separate process to arrange a parcel collection from an address. That is a useful reminder that arranging a pickup can sit apart from postage, so a desk should not assume a collection request is already booked.",
+        "If a caller mentions an existing booking reference, record it and pass it on. Do not treat the reference as proof of a confirmed collection without dispatch checking it."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Royal Mail Parcel Collect booking process",
+      "url": "https://www.royalmail.com/collection"
+    }
+  ],
+  "publishedAt": "2026-12-28",
+  "publication": "daily"
+}
