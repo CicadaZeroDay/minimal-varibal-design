@@ -1,0 +1,61 @@
+{
+  "slug": "home-removals-survey-booking-phone-script",
+  "title": "A phone script for booking a home removals survey",
+  "description": "A practical phone script for removals firms taking survey enquiries: capture postcodes, move date and survey times, and set expectations clearly.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What should the phone script capture before booking a removals survey?",
+      "paragraphs": [
+        "The script should capture four essentials: the origin postcode, the destination postcode, an approximate move date and two or three times when the customer can be available for a survey. It should also explain that the survey will be confirmed separately, and that a survey request is not a quote or a confirmed moving date.",
+        "A simple opening works well: \"Thanks for calling. I can take your details so we can arrange a survey. Can I start with the postcode you're moving from?\" Then work through destination, move timing and availability. Keep the tone conversational rather than reading a form aloud.",
+        "Example: a caller says they are moving from a three-bedroom house in Leeds to a flat in Bristol in early autumn. You note both postcodes, \"early autumn, flexible\", and that they can do Tuesday evening or Saturday morning. You then explain that the team will confirm whether the survey is remote or in person."
+      ]
+    },
+    {
+      "heading": "A short script you can adapt",
+      "paragraphs": [
+        "Use this as a structure, not a word-for-word recital. The aim is to capture agreed details accurately and set expectations, not to quote on the call.",
+        "\"Thanks for calling [company]. I can take your details so we can arrange a survey. Which postcode are you moving from?\" Then: \"And the destination postcode?\" Then: \"Do you have an approximate move date, or is it still flexible?\" Then: \"When would suit you for a survey? We usually confirm whether it will be remote or in person separately.\"",
+        "Close with: \"I've noted those details. Someone will confirm the survey time and format with you. This isn't a quote yet, and your moving date isn't confirmed until we've spoken further.\" That final sentence prevents misunderstandings later."
+      ]
+    },
+    {
+      "heading": "How do you explain remote and in-person surveys without overpromising?",
+      "paragraphs": [
+        "Keep the explanation factual. Some firms offer a scheduled virtual pre-move survey, where a consultant guides the customer through a walkthrough before a quote is prepared. Others send someone to the property. The person taking the call should not promise which one will happen unless the business has a clear rule.",
+        "Example wording: \"Depending on your move, we may offer a remote survey where a consultant guides you through the property, or an in-person visit. The team will confirm which applies and agree a time with you.\"",
+        "Avoid saying \"we'll come out on Tuesday\" unless that is genuinely booked. The script captures a request; confirmation comes later."
+      ]
+    },
+    {
+      "heading": "Checklist for every survey enquiry call",
+      "paragraphs": [],
+      "items": [
+        "Confirm the origin postcode and destination postcode, reading them back.",
+        "Note the approximate move date and whether it is fixed or flexible.",
+        "Capture two or three suitable survey times, including whether weekends or evenings work.",
+        "Ask for a contact name, phone number and email, and confirm the best way to reach them.",
+        "Explain that the survey will be confirmed separately as remote or in person.",
+        "State clearly that a survey request is not a quote or a confirmed moving date.",
+        "Record any access notes, such as parking or stairs, that could affect the survey."
+      ]
+    },
+    {
+      "heading": "What should happen after the call?",
+      "paragraphs": [
+        "The details should reach the person who arranges surveys promptly, with the customer's availability and any access notes. A captured enquiry is not a confirmed booking, so the team should still contact the customer to agree the survey time and format.",
+        "If calls are often missed during busy periods, a call-handling service can capture the same details using an agreed script and pass them to your team. It can take appointment requests, transfer calls or send payment links where the relevant tools and rules are connected, but the survey still needs confirming by your staff.",
+        "Review the script every few months. If customers regularly ask about parking, packing or storage, add a short prompt so the team captures that information at the first call."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bournes virtual removals survey booking",
+      "url": "https://www.bournesmoves.com/en/book-a-video-survey"
+    }
+  ],
+  "publishedAt": "2026-12-29",
+  "publication": "daily"
+}
