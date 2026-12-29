@@ -1,3 +1,4 @@
+import { track } from '@vercel/analytics';
 import { ArrowUpRight } from 'lucide-react';
 import Footer from '../components/Footer';
 import GuideLinks from '../components/GuideLinks';
@@ -12,7 +13,8 @@ const dateFormat = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZon
 export default function PublishedGuide({ article }: { article: GuideArticle }) {
   const source = guidePath(article.slug);
   const industry = industries.find((item) => item.slug === article.industry);
-  const related = guideArticles.filter((item) => item.slug !== article.slug).slice(0, 3);
+  const related = guideArticles.filter((item) => item.slug !== article.slug)
+    .sort((a, b) => Number(b.category === article.category) - Number(a.category === article.category)).slice(0, 3);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -62,7 +64,7 @@ export default function PublishedGuide({ article }: { article: GuideArticle }) {
           <aside className="nmc-guide-section nmc-guide-action" aria-label="Get help with business calls">
             <p>Keep your number. We answer forwarded calls and send the details to your team.</p>
             <SetupEnquiry estimate source={source} industry={industry} />
-            <a className="nmc-quiet-link" href={industry ? industryPath(industry.slug) : '/#how-it-works'}>
+            <a className="nmc-quiet-link" onClick={() => track('guide_service_click', { source, service: industry?.slug ?? 'how-it-works' })} href={industry ? industryPath(industry.slug) : '/#how-it-works'}>
               {industry ? `See how it works for ${industry.name.toLowerCase()}` : 'See a call example'}
               <ArrowUpRight aria-hidden="true" size={16} />
             </a>

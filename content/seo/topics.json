@@ -728,6 +728,355 @@
           "note": "This commercial provider asks about site address, floor area, frequency and access times and describes its site visit as part of preparing a written quote."
         }
       ]
+    },
+    {
+      "query": "receptionist phone script",
+      "title": "Receptionist phone scripts for three calls you get every day",
+      "slug": "receptionist-phone-script",
+      "intent": "Train a new receptionist to handle a first enquiry without overpromising.",
+      "category": "Reception scripts",
+      "angle": "Train a new receptionist to handle a first enquiry without overpromising. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to receptionist phone script.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        },
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "what is an auto attendant in a phone system",
+      "title": "What is an auto attendant? A two-option menu for a small team",
+      "slug": "auto-attendant-phone-system",
+      "intent": "Choose between a recorded menu, a queue and a person answering calls.",
+      "category": "Phone systems",
+      "angle": "Choose between a recorded menu, a queue and a person answering calls. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to what is an auto attendant in a phone system.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+          "label": "Microsoft Learn on Teams auto attendants and call queues",
+          "note": "Microsoft distinguishes a menu or routing decision handled by an auto attendant from a queue holding callers until a member of the team answers. Describe possible design choices, not universal features or licensing."
+        },
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "missed call text back",
+      "title": "Missed call text back examples for busy service teams",
+      "slug": "missed-call-text-back",
+      "intent": "Reply to a missed enquiry without promising a callback the team cannot make.",
+      "category": "Following up",
+      "angle": "Reply to a missed enquiry without promising a callback the team cannot make. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to missed call text back.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        },
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "how to transfer a call in teams",
+      "title": "How to transfer a call in Teams without losing the enquiry",
+      "slug": "transfer-call-in-teams",
+      "intent": "Move a caller to the right colleague or agree a fallback.",
+      "category": "Phone systems",
+      "angle": "Move a caller to the right colleague or agree a fallback. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to how to transfer a call in teams.",
+      "sources": [
+        {
+          "url": "https://support.microsoft.com/en-us/teams/calls-devices/transfer-a-call-in-microsoft-teams",
+          "label": "Microsoft Support on transferring a call",
+          "note": "In Microsoft Teams a direct transfer and consulting a colleague before transferring are different options. Consult then transfer is unavailable in the web version. Avoid implying availability for every plan or device."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "appointment confirmation text template",
+      "title": "Appointment confirmation text templates for new and changed bookings",
+      "slug": "appointment-confirmation-text",
+      "intent": "Give customers a clear written record only after a slot is confirmed.",
+      "category": "Appointments",
+      "angle": "Give customers a clear written record only after a slot is confirmed. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to appointment confirmation text template.",
+      "sources": [
+        {
+          "url": "https://squareup.com/gb/en/appointments/features/reminders",
+          "label": "Square UK on appointment reminders",
+          "note": "Square describes text and email reminders for appointments. Treat this as an example of a scheduling tool, without assuming integrations, specific pricing or availability of editable text."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "business voicemail greeting examples",
+      "title": "Business voicemail greetings that make it easier to call back",
+      "slug": "business-voicemail-greeting-examples",
+      "intent": "Replace a generic recorded greeting with a useful invitation to leave a message.",
+      "category": "Reception scripts",
+      "angle": "Replace a generic recorded greeting with a useful invitation to leave a message. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to business voicemail greeting examples.",
+      "sources": [
+        {
+          "url": "https://support.apple.com/en-gb/guide/iphone/ipha113f4a15/ios",
+          "label": "Apple Support on changing a voicemail greeting",
+          "note": "Apple describes custom voicemail greetings on supported iPhones. Availability depends on the network provider and region. Scripts in the guide are original examples rather than provider instructions."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "call queue teams",
+      "title": "How a Teams call queue works when everyone is busy",
+      "slug": "call-queue-teams",
+      "intent": "Decide who can answer waiting calls and where overflow should go.",
+      "category": "Phone systems",
+      "angle": "Decide who can answer waiting calls and where overflow should go. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to call queue teams.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+          "label": "Microsoft Learn on Teams auto attendants and call queues",
+          "note": "Microsoft distinguishes a menu or routing decision handled by an auto attendant from a queue holding callers until a member of the team answers. Describe possible design choices, not universal features or licensing."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "telephone message template",
+      "title": "A telephone message template for the colleague who calls back",
+      "slug": "telephone-message-template",
+      "intent": "Give a colleague one accurate note after answering the phone on their behalf.",
+      "category": "Handover and records",
+      "angle": "Give a colleague one accurate note after answering the phone on their behalf. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to telephone message template.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        },
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "how to set up call forwarding on iphone",
+      "title": "How to set up call forwarding on an iPhone used for work",
+      "slug": "iphone-business-call-forwarding",
+      "intent": "Send incoming calls to a trusted work number while away from the desk.",
+      "category": "Phone systems",
+      "angle": "Send incoming calls to a trusted work number while away from the desk. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to how to set up call forwarding on iphone.",
+      "sources": [
+        {
+          "url": "https://support.apple.com/en-gb/guide/iphone/iph7405291c4/ios",
+          "label": "Apple Support on forwarding calls on iPhone",
+          "note": "Apple describes a forwarding option in Settings, Apps, Phone on supported networks. For Dual SIM choose the line. Use a trusted number only. Check conditional forwarding with the network provider."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "sorry i missed your call email template",
+      "title": "Sorry I missed your call email templates for work",
+      "slug": "missed-call-email-template",
+      "intent": "Follow up by email when the contact has already supplied an address.",
+      "category": "Following up",
+      "angle": "Follow up by email when the contact has already supplied an address. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to sorry i missed your call email template.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "how to answer the phone in a restaurant",
+      "title": "How to answer the phone in a restaurant during service",
+      "slug": "restaurant-answer-phone",
+      "intent": "Handle ordinary calls during a busy service without interrupting the floor.",
+      "category": "Reception scripts",
+      "angle": "Handle ordinary calls during a busy service without interrupting the floor. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to how to answer the phone in a restaurant.",
+      "sources": [
+        {
+          "url": "https://nomissedcalls.uk/industries/restaurants",
+          "label": "No Missed Calls for restaurants",
+          "note": "No Missed Calls shows a restaurant call-handling example. If a reservation needs confirmation, make clear who checks availability before confirming. Do not promise an automatic booking."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29",
+      "industry": "restaurants"
+    },
+    {
+      "query": "call routing flow chart",
+      "title": "A call routing flow chart for a business with two teams",
+      "slug": "business-call-routing-flow-chart",
+      "intent": "Sketch a first call routing map before configuring a phone system.",
+      "category": "Phone systems",
+      "angle": "Sketch a first call routing map before configuring a phone system. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to call routing flow chart.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+          "label": "Microsoft Learn on Teams auto attendants and call queues",
+          "note": "Microsoft distinguishes a menu or routing decision handled by an auto attendant from a queue holding callers until a member of the team answers. Describe possible design choices, not universal features or licensing."
+        },
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "appointment reminder text message examples",
+      "title": "Appointment reminder texts for the day before a visit",
+      "slug": "appointment-reminder-text-examples",
+      "intent": "Remind existing customers about an agreed appointment without disclosing sensitive details.",
+      "category": "Appointments",
+      "angle": "Remind existing customers about an agreed appointment without disclosing sensitive details. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to appointment reminder text message examples.",
+      "sources": [
+        {
+          "url": "https://squareup.com/gb/en/appointments/features/reminders",
+          "label": "Square UK on appointment reminders",
+          "note": "Square describes text and email reminders for appointments. Treat this as an example of a scheduling tool, without assuming integrations, specific pricing or availability of editable text."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "phone call log template",
+      "title": "A phone call log template for the end of a shift",
+      "slug": "phone-call-log-template",
+      "intent": "Track the status of a whole shift of calls and outstanding callbacks.",
+      "category": "Handover and records",
+      "angle": "Track the status of a whole shift of calls and outstanding callbacks. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to phone call log template.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "out of office phone message examples",
+      "title": "Out of office phone messages for holidays and temporary closures",
+      "slug": "out-of-office-phone-message",
+      "intent": "Temporarily cover an office closure without leaving obsolete instructions.",
+      "category": "Reception scripts",
+      "angle": "Temporarily cover an office closure without leaving obsolete instructions. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to out of office phone message examples.",
+      "sources": [
+        {
+          "url": "https://support.apple.com/en-gb/guide/iphone/ipha113f4a15/ios",
+          "label": "Apple Support on changing a voicemail greeting",
+          "note": "Apple describes custom voicemail greetings on supported iPhones. Availability depends on the network provider and region. Scripts in the guide are original examples rather than provider instructions."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+          "label": "Microsoft Learn on Teams auto attendants and call queues",
+          "note": "Microsoft distinguishes a menu or routing decision handled by an auto attendant from a queue holding callers until a member of the team answers. Describe possible design choices, not universal features or licensing."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "how to handle difficult customers over the phone",
+      "title": "How to handle a difficult customer call and agree the next step",
+      "slug": "difficult-customer-phone-call",
+      "intent": "Pass a complaint to the right person without asking the customer to start again.",
+      "category": "Following up",
+      "angle": "Pass a complaint to the right person without asking the customer to start again. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to how to handle difficult customers over the phone.",
+      "sources": [
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "phone answering etiquette business",
+      "title": "Business phone etiquette for holds, interruptions and handovers",
+      "slug": "business-phone-etiquette",
+      "intent": "Coach staff on what to say when a call cannot continue smoothly.",
+      "category": "Reception scripts",
+      "angle": "Coach staff on what to say when a call cannot continue smoothly. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to phone answering etiquette business.",
+      "sources": [
+        {
+          "url": "https://support.microsoft.com/en-us/teams/calls-devices/transfer-a-call-in-microsoft-teams",
+          "label": "Microsoft Support on transferring a call",
+          "note": "In Microsoft Teams a direct transfer and consulting a colleague before transferring are different options. Consult then transfer is unavailable in the web version. Avoid implying availability for every plan or device."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
+    },
+    {
+      "query": "virtual receptionist for small business",
+      "title": "How to test a virtual receptionist for a small business",
+      "slug": "virtual-receptionist-small-business-checklist",
+      "intent": "Decide what to ask a provider before handing over calls.",
+      "category": "Choosing call cover",
+      "angle": "Decide what to ask a provider before handing over calls. Give a worked example with sample wording and one test a small team can do before taking live calls. Keep this specific to virtual receptionist for small business.",
+      "sources": [
+        {
+          "url": "https://nomissedcalls.uk/",
+          "label": "How No Missed Calls handles business enquiries",
+          "note": "No Missed Calls can answer calls forwarded from an existing business number and hand agreed enquiry details to the team. A request still needs confirmation. Do not promise any price, conversion rate, service level or integration."
+        },
+        {
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/",
+          "label": "ICO guidance on data minimisation",
+          "note": "The ICO explains that personal data should be relevant and limited to the stated purpose. Keep example notes short and fictional. Do not offer legal advice."
+        }
+      ],
+      "researchDate": "2026-12-29"
     }
   ]
 }
