@@ -1,0 +1,59 @@
+{
+  "slug": "self-storage-unit-size-enquiry-checklist",
+  "title": "A self-storage phone checklist for unit size enquiries",
+  "description": "A practical phone checklist for self-storage staff handling unit size enquiries, covering volume, location, move-in date, duration and access needs.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What should you ask on a self-storage unit size enquiry call?",
+      "paragraphs": [
+        "The aim of the call is to understand what the caller needs to store and when, so you can check which units are actually available before proposing anything. Ask about approximate volume or the types of objects, preferred location, move-in date, expected duration and any access needs. Then confirm the details back to the caller and tell them when you will call back once you have checked availability.",
+        "For example, a caller might say they are clearing a garage and need somewhere for boxes, a sofa and a motorbike, ideally near their home, from the end of the month for around six months, with evening access. Those details give you enough to search your unit list and flag any access questions for the branch manager. This is an example only, not a real enquiry."
+      ]
+    },
+    {
+      "heading": "The phone enquiry checklist",
+      "paragraphs": [],
+      "items": [
+        "Approximate volume or main object types: ask what is being stored and roughly how much, without guessing a unit size on the call.",
+        "Preferred location: confirm which branch or area suits the caller, especially if they are comparing sites.",
+        "Move-in date: note the earliest date they need access and whether it is flexible.",
+        "Expected duration: ask how long they expect to store, and whether that could change.",
+        "Access needs: check for requirements such as vehicle access, loading space, lift use, step-free access or out-of-hours entry.",
+        "Contact details and callback preference: record the best number and time to reach them.",
+        "Anything unusual: note items or access needs that need a manager to confirm before you propose a unit."
+      ]
+    },
+    {
+      "heading": "How should staff check the details before calling back?",
+      "paragraphs": [
+        "Once the call ends, check your current unit list against the caller's volume, location and move-in date. Access Self Storage notes that selected size and duration are among the factors for a storage enquiry, so treat both as part of the check rather than relying on size alone. If the caller's preferred branch has no suitable unit, check nearby branches or alternative dates before calling back.",
+        "Access requirements often need a separate check. Confirm whether the loading area, lifts or entry times can accommodate what the caller described. If a detail is unclear, ask the branch manager or check the site information rather than assuming.",
+        "Keep a short written note of what you checked and what you found. That makes the callback easier and avoids asking the caller the same questions twice."
+      ]
+    },
+    {
+      "heading": "What should the callback cover?",
+      "paragraphs": [
+        "Call back when you said you would, even if the answer is that nothing suitable is currently available. Summarise the caller's requirements, then describe the unit or units you have checked and any access points that still need confirming. Be clear about what is confirmed and what is not.",
+        "If the caller wants to proceed, explain the next step, such as a viewing or a visit to the branch. A captured enquiry is not a confirmed booking, so avoid implying that a unit is reserved until your normal process has been completed.",
+        "If no unit fits, say so plainly and offer to keep the details on file or check again for a later date, depending on your branch's practice."
+      ]
+    },
+    {
+      "heading": "What should you avoid saying on the call?",
+      "paragraphs": [
+        "Do not calculate a unit size, quote a price or promise availability before you have checked. Do not advise on restricted goods or give storage advice beyond your branch's published guidance; refer those questions to a manager.",
+        "Also avoid repeating the caller's details back as a confirmed booking. Use plain language: say what you have noted, what you will check and when you will respond."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Access Self Storage UK information on storage size and duration",
+      "url": "https://www.accessstorage.com/self-storage/self-storage-prices"
+    }
+  ],
+  "publishedAt": "2026-12-30",
+  "publication": "daily"
+}
