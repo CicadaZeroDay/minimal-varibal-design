@@ -1,0 +1,71 @@
+{
+  "slug": "hotel-accessibility-enquiry-phone-script",
+  "title": "A hotel reception script for accessibility enquiries",
+  "description": "A practical phone script for hotel receptionists taking accessibility enquiries, with a checklist for recording requests and checking facilities before confirming.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What should a hotel receptionist say on an accessibility enquiry?",
+      "paragraphs": [
+        "Answer the caller warmly, then say plainly that you will take down what they need and check it with the hotel before anything is confirmed. A short opening works well: “I can take the details of what you need and check with the property, then call you back to confirm what is actually available.” This sets an honest expectation from the first sentence.",
+        "The aim is to record the hotel, the dates, a callback number and the access features the caller asks for, in their own words. You are not assessing their needs or deciding whether a room is suitable. You are gathering a clear request so the right person can check the exact facilities.",
+        "For example, a caller might say they need a step-free route from the car park to the room and a bathroom with grab rails. Write that down as they said it, rather than translating it into a category or guessing which room type fits.",
+        "Keep the tone practical and unhurried. If the caller offers medical information, you can say you do not need those details and that you only need to know which facilities to check."
+      ]
+    },
+    {
+      "heading": "A simple script you can adapt",
+      "paragraphs": [
+        "Use the script as a guide, not a word-for-word recital. The bracketed parts are prompts for you to fill in.",
+        "“Thanks for calling [hotel]. I understand you are asking about access facilities. I will take the details and check with the property, then come back to you. Which dates are you looking at?”",
+        "“Can you tell me, in your own words, what you need from the room and the route to it? I will note it exactly as you describe it.”",
+        "“What is the best number and time to call you back? I will confirm what has been checked and what is available before any booking is made.”"
+      ]
+    },
+    {
+      "heading": "What should you record on the enquiry sheet?",
+      "paragraphs": [
+        "A consistent record stops details being lost between shifts. Keep it factual and short, and avoid adding your own interpretation of the caller’s needs."
+      ],
+      "items": [
+        "Hotel or property the caller is asking about",
+        "Arrival and departure dates, plus number of guests if relevant",
+        "Callback name, number and preferred time",
+        "Access features requested, written in the caller’s own words",
+        "Any question the caller wants answered, such as parking or entrance route",
+        "Who took the call and when, so a colleague can follow up"
+      ]
+    },
+    {
+      "heading": "How do you check the exact facilities before confirming?",
+      "paragraphs": [
+        "Once the enquiry is recorded, pass it to the person who can check the property. Premier Inn notes that exact facilities can vary by hotel and recommends checking with the property about specific facility availability. Treat that as the standard approach: check the individual hotel, not a general brand description.",
+        "Ask the property to confirm each requested feature against the actual room and route, and to say what is not available. If a feature cannot be confirmed, tell the caller that plainly rather than implying it will be there.",
+        "Only after that check should you call back with a clear answer. A captured enquiry is not a confirmed booking, so avoid language that sounds like a reservation until the property has confirmed availability and the booking is actually made."
+      ]
+    },
+    {
+      "heading": "What should you avoid saying?",
+      "paragraphs": [
+        "Do not ask for diagnosis, medication or medical history. Do not advise on legal rights or what the hotel is obliged to provide. Do not promise that a feature is available before the property has checked it.",
+        "If the caller asks a question outside your remit, note it and say a colleague will respond. For example: “I will add that to the enquiry and ask the property to confirm it when they call you back.”"
+      ]
+    },
+    {
+      "heading": "A quick workflow for the shift",
+      "paragraphs": [
+        "Use the same steps every time so nothing depends on memory.",
+        "Take the call and set the expectation of a callback. Record the hotel, dates, callback and requested features in the caller’s words. Pass the enquiry to the property for a facility check. Call back with what was confirmed and what was not. Only then move to booking.",
+        "If your phone system forwards calls or an AI receptionist captures the enquiry, make sure the agreed details reach the same enquiry sheet. A captured enquiry still needs the property check before anyone confirms a room."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Premier Inn guidance on checking accessible facilities",
+      "url": "https://www.premierinn.com/gb/en/terms/disabled-access.html"
+    }
+  ],
+  "publishedAt": "2026-12-31",
+  "publication": "daily"
+}
