@@ -1,0 +1,61 @@
+{
+  "slug": "print-shop-quote-phone-checklist",
+  "title": "A print shop phone checklist for quoting custom jobs",
+  "description": "A practical phone checklist for print shops taking custom quote enquiries, using short-run event flyers as the worked example.",
+  "category": "Call Handling Guides",
+  "sections": [
+    {
+      "heading": "What should a print shop capture on the phone before quoting?",
+      "paragraphs": [
+        "Before anyone quotes a custom print job, the person answering the phone should capture six things: finished size, stock or material, finish, quantity, artwork readiness and the customer's requested deadline. Get these down in writing and pass them to whoever prepares the quote. The aim is a complete brief, not a price.",
+        "Take short-run event flyers as an example. A customer rings wanting 500 A5 flyers for a school fair. On the phone you note A5, a stock they have in mind (or 'not sure'), any finish such as matt lamination, 500 copies, whether artwork is print-ready or still being designed, and the date they need them. That is a brief the production team can check.",
+        "Keep the call short by asking the six questions in a fixed order, then reading the details back. If the customer is unsure about stock or finish, record that as 'to advise' rather than guessing. A note that says 'customer unsure on stock' is more useful than a wrong assumption."
+      ]
+    },
+    {
+      "heading": "Phone checklist for a custom quote enquiry",
+      "paragraphs": [],
+      "items": [
+        "Finished size: ask for the trimmed size, not just 'flyer' or 'poster'.",
+        "Stock or material: note what the customer asked for, or that they need advice.",
+        "Finish: lamination, folding, binding or none, as stated by the customer.",
+        "Quantity: the exact number requested, and whether they might want more later.",
+        "Artwork readiness: print-ready file, needs checking, or still being designed.",
+        "Requested deadline: the date the customer wants them, recorded as their request.",
+        "Contact details and how they want the quote sent."
+      ]
+    },
+    {
+      "heading": "How do you separate a requested deadline from a confirmed turnaround?",
+      "paragraphs": [
+        "Record the customer's date as a requested deadline, not a promise. On the call, say something like: 'I've noted you'd like them by the 14th; the team will confirm whether that's achievable when they send the quote.' That keeps the request and the commitment separate.",
+        "The production team then checks the requested date against artwork readiness, stock availability and their current workload before confirming a turnaround. If artwork is not yet print-ready, the clock cannot really start until the file is approved.",
+        "This matters for event flyers. A customer who needs them for a Saturday fair may be working back from the event date. If the requested date looks tight, the team can say so in the quote and offer an alternative, rather than the phone handler implying it will be fine."
+      ]
+    },
+    {
+      "heading": "What does the production team check before quoting?",
+      "paragraphs": [
+        "Once the brief reaches production, they check the specification is workable and complete. For the flyer example, that means confirming A5 is a standard size they can produce, whether the requested stock suits the job, whether the finish is available at that quantity, and whether 500 is a sensible run.",
+        "They also check artwork. Is the file the right size with bleed? Are fonts embedded? If the customer is still designing, the team notes what file they will need and when. Only then does someone prepare the quote, including any assumptions and a confirmed turnaround.",
+        "The phone handler should not quote charges. Passing a clean brief to the team is the job; pricing and turnaround confirmation sit with whoever prepares the quote."
+      ]
+    },
+    {
+      "heading": "How can call handling keep the handover clean?",
+      "paragraphs": [
+        "A simple written handover, whether on paper or in a shared system, stops details getting lost between the phone and the quote. Use the same six fields every time so nothing is missed and the production team can scan the brief quickly.",
+        "If calls are often missed during busy periods, a call answering service can capture the agreed details and pass them to the team. No Missed Calls handles forwarded calls with an AI receptionist, captures agreed details for the team and can take appointment requests, transfer calls or send payment links when the relevant tools and rules are connected. A captured enquiry is not a confirmed booking, payment or sale.",
+        "Whichever route you use, the test is the same: can the production team read the brief and know exactly what to check before quoting? If yes, the handover is doing its job."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Print Zoo custom print quotation form",
+      "url": "https://www.printzoo.uk/pages/custom-print-quote"
+    }
+  ],
+  "publishedAt": "2027-01-01",
+  "publication": "daily"
+}
